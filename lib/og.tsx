@@ -101,7 +101,7 @@ async function render(element: React.ReactNode, width: number, height: number): 
   return new Response(new Uint8Array(jpeg), {
     headers: {
       "Content-Type": "image/jpeg",
-      "Cache-Control": "public, max-age=0, s-maxage=86400, stale-while-revalidate=604800",
+      "Cache-Control": "public, max-age=0, s-maxage=2592000, stale-while-revalidate=2592000",
     },
   });
 }

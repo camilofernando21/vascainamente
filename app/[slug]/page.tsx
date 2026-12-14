@@ -17,7 +17,9 @@ import { BYLINE, OG_DEFAULTS, SITE_NAME, absoluteUrl } from "@/lib/site";
 import { formatDateFull, formatDateShort, readingTime } from "@/lib/time";
 import { cn } from "@/lib/utils";
 
-export const revalidate = 60;
+// the article only changes through a robot commit, and every commit redeploys the site:
+// regenerating it every minute only burned Vercel CPU (free plan paused in dez/2026)
+export const revalidate = 86400;
 
 export async function generateStaticParams() {
   return getAllPosts().map((post) => ({ slug: post.slug }));

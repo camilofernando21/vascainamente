@@ -17,7 +17,9 @@ import { OG_DEFAULTS } from "@/lib/site";
 import JsonLd from "@/components/JsonLd";
 import { breadcrumbSchema } from "@/lib/schema";
 
-export const revalidate = 60;
+// the article only changes through a robot commit, and every commit redeploys the site:
+// regenerating it every minute only burned Vercel CPU (free plan paused in dez/2026)
+export const revalidate = 86400;
 export const dynamicParams = false;
 
 const PER_PAGE = 20;

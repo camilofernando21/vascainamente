@@ -25,7 +25,8 @@ import MobileHeroPlayer from "@/components/home/MobileHeroPlayer";
 import { organizationSchema, websiteSchema } from "@/lib/schema";
 import type { Metadata } from "next";
 
-export const revalidate = 60;
+// live blocks (games, Vasco TV) refresh every 5 min; every minute was too costly in Vercel CPU
+export const revalidate = 300;
 
 export const metadata: Metadata = {
   alternates: { canonical: "/" },
