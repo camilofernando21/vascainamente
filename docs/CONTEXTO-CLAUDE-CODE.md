@@ -213,3 +213,10 @@ Motivo: depois de um jogo ou de uma manhã parada, o robô não achava notícia 
 - Gerador no repositório: `scripts/social_art/arte_info.py` (story e feed a partir de um JSON, exemplo em `scripts/social_art/exemplos/`). O postador automático do Instagram continua só com artes de notícia; as artes de informação são geradas sob demanda.
 - Pendência: pedir ao Camilo os logos de Bragantino e Premiere se quiser nas artes.
 - O Cobalt deve ler `docs/PADRAO-ARTES.md` antes de criar qualquer arte de informação.
+
+## Retomada e postagem automática (23/12/2026)
+- O robô de notícias ficou sem publicar desde 28/11, por falta de crédito na Anthropic. Camilo recarregou Anthropic e X em 23/12 e o robô voltou (14 matérias na primeira rodada).
+- Instagram: `INSTAGRAM_MODE=auto`. Primeiro post automático em 23/12 às 11h32. Até 3 por dia, nota 4 ou 5, sem transferências.
+- X: `SOCIAL_MODE=auto`. Primeiro post automático em 23/12 às 11h46. Post SEM link (US$ 0,015 em vez de US$ 0,20). Até 6 por dia, sem transferências.
+- A arte automática (feed e X) segue o modelo dos cards de notícia (`docs/PADRAO-ARTES.md`), não mais o quadro em caixa alta.
+- Pendências: conferir o gasto real da Anthropic e do X por volta de 02/01/2027; decidir se a triagem (`TRIAGE_MODE`) passa de `shadow` para `on`; decidir se contratações confirmadas podem sair sozinhas.
