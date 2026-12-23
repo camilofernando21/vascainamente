@@ -68,7 +68,9 @@ jobs:
           for f in ../img/ig/*.jpg; do
             [ "$(basename "$f" | cut -c1-10)" \< "$limite" ] && git -C ../img rm -qf "ig/$(basename "$f")" || true
           done
-          git -C ../img add ig
+          # sem isto a Vercel tenta montar o site neste ramo (que só tem imagens) e manda e-mail de erro
+          echo '{"git":{"deploymentEnabled":false},"ignoreCommand":"exit 0"}' > ../img/vercel.json
+          git -C ../img add ig vercel.json
           git -C ../img diff --staged --quiet && exit 0
           git -C ../img commit -q -m "chore(social): arte do Instagram $(date +'%d/%m %H:%M')"
           for attempt in 1 2 3 4 5; do
