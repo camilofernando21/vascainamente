@@ -120,8 +120,8 @@ def save_state(state: dict) -> None:
 
 def build_text(article: dict) -> str:
     title = " ".join(article["title"].split())
-    url = f"{SITE_URL}/{article['slug']}"
-    return f"{title}\n\n{url}\n\n{HASHTAG}"
+    # sem link: post com link custa US$ 0,20 na API do X, sem link US$ 0,015
+    return f"{title}\n\n{HASHTAG}"
 
 
 def tweet_length(text: str) -> int:

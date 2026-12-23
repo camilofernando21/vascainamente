@@ -51,7 +51,7 @@ class Assinatura(unittest.TestCase):
 class Texto(unittest.TestCase):
     def test_modelo(self):
         t = sp.build_text({"title": "Vasco vence", "slug": "2026-11-17-teste"})
-        self.assertEqual(t, "Vasco vence\n\nhttps://www.vascainamente.com.br/2026-11-17-teste\n\n#Vasco")
+        self.assertEqual(t, "Vasco vence\n\n#Vasco")
 
     def test_titulo_normal_passa(self):
         a = materia()

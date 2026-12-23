@@ -44,6 +44,16 @@ body.x{width:1600px;height:900px}
 .x #info{left:64px;top:720px;width:1472px;padding-top:20px}
 .x #info .mono{font-size:26px}
 .x #foot{left:64px;right:64px;bottom:34px;font-size:22px}
+/* x: mesmo modelo do card de notícia */
+.x #head{left:80px;right:80px;top:60px;justify-content:flex-start;gap:22px}
+.x #head .l{gap:0} .x #head .l span{display:none}
+.x #head img{height:60px}
+.x #cat{color:var(--mut);font-size:28px}
+.x #panel{left:80px;top:160px;width:1440px;height:600px;border:0;box-shadow:none;background:transparent;padding:0}
+.x #title{font-family:IS,serif;text-transform:none;line-height:1.12}
+.x #info{display:none}
+.x #foot{left:80px;right:80px;bottom:56px;font-size:28px;color:var(--mut);text-transform:none}
+.x #date{text-transform:uppercase}
 </style></head><body>
 <div id="head" class="mono"><div class="l"><img src="../../public/images/escudo-1-cruz.png" alt=""><span>Vascainamente</span></div><span id="cat"></span></div>
 <div id="panel"><h1 id="title"></h1></div>
@@ -56,7 +66,7 @@ function fill(d){
   document.getElementById('cat').textContent=d.cat;
   document.getElementById('src').textContent='Fonte · '+d.source;
   document.getElementById('date').textContent=d.date;
-  if(d.fmt==='feed'){ // rodapé igual ao dos cards do perfil
+  { // rodapé igual ao dos cards do perfil
     document.getElementById('site').textContent='vascainamente';
     document.getElementById('date').textContent=d.date.replace('.','');
   }
@@ -64,7 +74,7 @@ function fill(d){
   t.textContent=d.title;
   const cs=getComputedStyle(p);
   const maxH=p.clientHeight-parseFloat(cs.paddingTop)-parseFloat(cs.paddingBottom)-12;
-  let lo=40,hi=d.fmt==='feed'?124:130;
+  let lo=40,hi=124;
   while(lo<hi){const m=Math.ceil((lo+hi)/2);t.style.fontSize=m+'px';if(t.scrollHeight<=maxH)lo=m;else hi=m-1;}
   t.style.fontSize=lo+'px';
 }
