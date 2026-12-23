@@ -25,6 +25,18 @@ body.x{width:1600px;height:900px}
 .feed #info{left:56px;top:1090px;width:968px;padding-top:22px}
 .feed #info .mono{font-size:26px}
 .feed #foot{left:56px;right:56px;bottom:46px;font-size:22px}
+/* feed: mesmo modelo dos cards de notícia do perfil (docs/PADRAO-ARTES.md) */
+.feed #head{left:72px;right:72px;top:80px}
+.feed #head .l span{display:none}
+.feed #head .l{gap:0}
+.feed #head{justify-content:flex-start;gap:22px}
+.feed #head img{height:60px}
+.feed #cat{color:var(--mut);font-size:26px}
+.feed #panel{left:72px;top:220px;width:936px;height:900px;border:0;box-shadow:none;background:transparent;padding:0}
+.feed #title{font-family:IS,serif;text-transform:none;line-height:1.12}
+.feed #info{display:none}
+.feed #foot{left:72px;right:72px;bottom:76px;font-size:26px;color:var(--mut);text-transform:none}
+.feed #date{text-transform:uppercase}
 /* x 1600x900 */
 .x #head{left:64px;right:64px;top:50px}
 .x #head img{height:52px} .x #head .mono{font-size:26px}
@@ -36,7 +48,7 @@ body.x{width:1600px;height:900px}
 <div id="head" class="mono"><div class="l"><img src="../../public/images/escudo-1-cruz.png" alt=""><span>Vascainamente</span></div><span id="cat"></span></div>
 <div id="panel"><h1 id="title"></h1></div>
 <div id="info"><span class="mono" id="src"></span><span class="mono">Leia no site</span></div>
-<div id="foot" class="mono"><span>vascainamente.com.br</span><span id="date"></span></div>
+<div id="foot" class="mono"><span id="site">vascainamente.com.br</span><span id="date"></span></div>
 <div class="grain"></div>
 <script>
 function fill(d){
@@ -44,22 +56,16 @@ function fill(d){
   document.getElementById('cat').textContent=d.cat;
   document.getElementById('src').textContent='Fonte · '+d.source;
   document.getElementById('date').textContent=d.date;
+  if(d.fmt==='feed'){ // rodapé igual ao dos cards do perfil
+    document.getElementById('site').textContent='vascainamente';
+    document.getElementById('date').textContent=d.date.replace('.','');
+  }
   const t=document.getElementById('title'), p=document.getElementById('panel');
   t.textContent=d.title;
   const cs=getComputedStyle(p);
   const maxH=p.clientHeight-parseFloat(cs.paddingTop)-parseFloat(cs.paddingBottom)-12;
-  let lo=40,hi=d.fmt==='feed'?150:130;
+  let lo=40,hi=d.fmt==='feed'?124:130;
   while(lo<hi){const m=Math.ceil((lo+hi)/2);t.style.fontSize=m+'px';if(t.scrollHeight<=maxH)lo=m;else hi=m-1;}
   t.style.fontSize=lo+'px';
-  if(d.fmt==='feed'){ // quadro justo ao texto e o conjunto centralizado entre o topo e o rodapé
-    const pad=parseFloat(cs.paddingTop)+parseFloat(cs.paddingBottom);
-    const h=Math.min(880,Math.max(720,Math.ceil(t.scrollHeight+pad+12)));
-    p.style.height=h+'px';
-    const info=document.getElementById('info'), foot=document.getElementById('foot'), head=document.getElementById('head');
-    const top0=head.getBoundingClientRect().bottom, bot0=foot.getBoundingClientRect().top;
-    const block=h+12+60+info.offsetHeight;
-    const y=top0+Math.max(30,(bot0-top0-block)/2);
-    p.style.top=y+'px'; info.style.top=(y+h+60)+'px';
-  }
 }
 </script></body></html>
