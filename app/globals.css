@@ -1992,13 +1992,28 @@ html.vm-cursor body:not(.is-touch) *::after {
 }
 
 @media (max-width: 767px) {
+  /* numbers on their own line, big enough for a thumb; previous and next below */
   .vm-pagination {
-    gap: 1rem;
-    font-size: 0.75rem;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 1.25rem 1rem;
+    font-size: 0.8rem;
     letter-spacing: 0.12em;
   }
   .vm-pagination ol {
-    gap: 0.75rem;
+    order: -1;
+    flex: 1 0 100%;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.25rem 0.5rem;
+  }
+  .vm-page-num,
+  .vm-page-step {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 40px;
+    min-height: 44px;
   }
 }
 
