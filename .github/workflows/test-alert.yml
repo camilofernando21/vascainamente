@@ -19,6 +19,8 @@ jobs:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
+      - name: Wait, so the phone can be locked first
+        run: sleep 150
       - name: Open the test request
         working-directory: scripts
         env:
