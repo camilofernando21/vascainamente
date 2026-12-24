@@ -4,8 +4,8 @@ import SiteTopBar from "@/components/SiteTopBar";
 import SiteFooter from "@/components/home/SiteFooter";
 import JsonLd from "@/components/JsonLd";
 import { breadcrumbSchema } from "@/lib/schema";
-import { getChances, type Scenario, type TeamChance } from "@/lib/chances";
-import { zoneOf } from "@/lib/competitions";
+import { MIN_ROUNDS, getChances, type Scenario, type TeamChance } from "@/lib/chances";
+import { getCompetitions, zoneOf, type LeagueTable } from "@/lib/competitions";
 import { OG_DEFAULTS, OG_IMAGE_DEFAULT, SITE_NAME, absoluteUrl } from "@/lib/site";
 
 // recomputed at most every 10 minutes (the data under it is cached for 10 minutes to an hour)
@@ -41,9 +41,106 @@ function Bar({ t, kind }: { t: TeamChance; kind: "g6" | "sula" | "z4" }) {
   );
 }
 
+const plural = (n: number, one: string, many: string) => `${n} ${n === 1 ? one : many}`;
+
+// the championship is over: no odds left to give, so the page shows how it ended until the next one starts
+function FinalSeason({ table, head }: { table: LeagueTable; head: React.ReactNode }) {
+  const { vasco, rows, season } = table;
+  return (
+    <main className="relative min-h-screen">
+      {head}
+      <SiteTopBar />
+      <article className="vm-ch">
+        <header className="vm-ch-head">
+          <p className="vm-label vm-ch-kicker">Brasileirão {season} · encerrado</p>
+          <h1 className="vm-ch-title">
+            <span>Vasco termina</span>
+            <em>em {vasco.pos}º.</em>
+          </h1>
+          <p className="vm-ch-lede">
+            O Vasco fechou o Brasileirão {season} em {vasco.pos}º lugar, com {plural(vasco.pts, "ponto", "pontos")}. As chances voltam
+            quando o Brasileirão {season + 1} chegar à {MIN_ROUNDS}ª rodada.
+          </p>
+          <p className="vm-ch-updated">Classificação com dados públicos da ESPN.</p>
+        </header>
+
+        <section className="vm-ch-cards" aria-label={`Campanha do Vasco no Brasileirão ${season}`}>
+          <div className="vm-ch-card">
+            <p className="vm-label">Posição final</p>
+            <p className="vm-ch-big">
+              {vasco.pos}
+              <sup>º</sup>
+            </p>
+            <p className="vm-ch-sub">Entre {rows.length} times.</p>
+          </div>
+          <div className="vm-ch-card">
+            <p className="vm-label">Pontos</p>
+            <p className="vm-ch-big">{vasco.pts}</p>
+            <p className="vm-ch-sub">Em {plural(vasco.j, "jogo", "jogos")}.</p>
+          </div>
+          <div className="vm-ch-card">
+            <p className="vm-label">Vitórias</p>
+            <p className="vm-ch-big">{vasco.v}</p>
+            <p className="vm-ch-sub">
+              Mais {plural(vasco.e, "empate", "empates")} e {plural(vasco.d, "derrota", "derrotas")}.
+            </p>
+          </div>
+          <div className="vm-ch-card">
+            <p className="vm-label">Saldo de gols</p>
+            <p className="vm-ch-big">{vasco.sg}</p>
+            <p className="vm-ch-sub">Gols marcados menos gols sofridos.</p>
+          </div>
+        </section>
+
+        <section className="vm-ch-section" aria-labelledby="ch-final">
+          <h2 id="ch-final" className="vm-ch-h2">Classificação final</h2>
+          <div className="vm-ch-tablewrap">
+            <table className="vm-ch-table">
+              <caption className="sr-only">Classificação final do Brasileirão {season}</caption>
+              <thead>
+                <tr>
+                  <th scope="col" className="pos">#</th>
+                  <th scope="col" className="team">Time</th>
+                  <th scope="col" className="n">P</th>
+                  <th scope="col" className="n opt">J</th>
+                  <th scope="col" className="n">V</th>
+                  <th scope="col" className="n">E</th>
+                  <th scope="col" className="n">D</th>
+                  <th scope="col" className="n opt">SG</th>
+                </tr>
+              </thead>
+              <tbody>
+                {rows.map((r) => (
+                  <tr key={r.team.name} data-zone={r.zone} className={r.team.isVasco ? "is-vasco" : undefined} aria-current={r.team.isVasco ? "true" : undefined}>
+                    <td className="pos">{r.pos}</td>
+                    <td className="team">
+                      {/* eslint-disable-next-line @next/next/no-img-element */}
+                      <img src={r.team.logo} alt="" width={22} height={22} loading="lazy" decoding="async" className="vm-ch-logo" />
+                      <span>{r.team.short}</span>
+                    </td>
+                    <td className="n">{r.pts}</td>
+                    <td className="n opt">{r.j}</td>
+                    <td className="n">{r.v}</td>
+                    <td className="n">{r.e}</td>
+                    <td className="n">{r.d}</td>
+                    <td className="n opt">{r.sg}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p className="vm-ch-foot">
+            Veja os <Link href="/jogos">próximos jogos do Vasco</Link>.
+          </p>
+        </section>
+      </article>
+      <SiteFooter />
+    </main>
+  );
+}
+
 export default async function ChancesPage() {
   const data = await getChances();
-  const year = new Date().getFullYear();
 
   const head = (
     <JsonLd
@@ -62,6 +159,9 @@ export default async function ChancesPage() {
   );
 
   if (!data) {
+    const table = (await getCompetitions())?.table ?? null;
+    if (table?.final) return <FinalSeason table={table} head={head} />;
+    const early = !!table && table.vasco.j < MIN_ROUNDS;
     return (
       <main className="relative min-h-screen">
         {head}
@@ -69,7 +169,14 @@ export default async function ChancesPage() {
         <article className="vm-legal">
           <h1 className="vm-legal-title">Chances do Vasco</h1>
           <div className="vm-legal-body">
-            <p>Estamos atualizando os números. Volte em alguns minutos.</p>
+            {early ? (
+              <p>
+                O Brasileirão {table.season} está no começo. As chances aparecem a partir da {MIN_ROUNDS}ª rodada, quando já houver jogos
+                suficientes para o cálculo.
+              </p>
+            ) : (
+              <p>Estamos atualizando os números. Volte em alguns minutos.</p>
+            )}
             <p>
               Enquanto isso, veja a <Link href="/#vm-competicoes">tabela do Brasileirão</Link>.
             </p>
@@ -94,7 +201,7 @@ export default async function ChancesPage() {
       <article className="vm-ch">
         <header className="vm-ch-head">
           <p className="vm-label vm-ch-kicker">
-            Brasileirão {year}
+            Brasileirão {data.season}
             {roundsLeft > 0 ? ` · ${roundsLeft} ${roundsLeft === 1 ? "rodada" : "rodadas"} para o fim` : " · temporada encerrada"}
           </p>
           <h1 className="vm-ch-title">
@@ -113,12 +220,12 @@ export default async function ChancesPage() {
 
         <section className="vm-ch-cards" aria-label="Resumo das chances do Vasco">
           <div className="vm-ch-card">
-            <p className="vm-label">Libertadores 2027</p>
+            <p className="vm-label">Libertadores {data.season + 1}</p>
             <p className="vm-ch-big">{pc(vasco.pG6)}</p>
             <p className="vm-ch-sub">Até o 6º lugar. Vaga direta (G4): {pc(vasco.pG4)}.</p>
           </div>
           <div className="vm-ch-card">
-            <p className="vm-label">Sul-Americana 2027</p>
+            <p className="vm-label">Sul-Americana {data.season + 1}</p>
             <p className="vm-ch-big">{pc(vasco.pSula)}</p>
             <p className="vm-ch-sub">Terminar do 7º ao 12º lugar.</p>
           </div>
@@ -168,7 +275,7 @@ export default async function ChancesPage() {
             <p className="vm-ch-note">
               {next.home ? "Vasco x " : ""}
               {next.opponent.short}
-              {next.home ? "" : " x Vasco"}, {next.dayLabel} às {next.timeLabel}. Refizemos a simulação forçando cada resultado.
+              {next.home ? "" : " x Vasco"}, {next.dayLabel}{next.timeLabel === "a definir" ? ", horário a definir" : ` às ${next.timeLabel}`}. Refizemos a simulação forçando cada resultado.
             </p>
             <div className="vm-ch-tablewrap">
               <table className="vm-ch-scen">
@@ -177,8 +284,8 @@ export default async function ChancesPage() {
                   <tr>
                     <th scope="col">Resultado</th>
                     <th scope="col" className="n">Chance dele</th>
-                    <th scope="col" className="n">Libertadores 2027</th>
-                    <th scope="col" className="n">Sul-Americana 2027</th>
+                    <th scope="col" className="n">Libertadores {data.season + 1}</th>
+                    <th scope="col" className="n">Sul-Americana {data.season + 1}</th>
                     <th scope="col" className="n">Rebaixamento</th>
                     <th scope="col" className="n opt">Pontos</th>
                   </tr>

@@ -20,6 +20,13 @@ export interface HomeItem {
   hasVideo: boolean;
 }
 
+// Photos from reporters' posts on X are often screenshots of documents or art with text, unreadable under a
+// headline (and not theirs to share): only the club's official profile counts. The site's own cover stands in.
+const OFFICIAL_X = "Vasco da Gama (X)";
+export function coverPhoto(post: Pick<Post, "imageUrl" | "source">): string {
+  return post.imageUrl.includes("pbs.twimg.com") && post.source !== OFFICIAL_X ? "" : post.imageUrl;
+}
+
 const SOURCE_SHORT: Record<string, string> = {
   "ge.globo": "GE",
   ge: "GE",
@@ -53,7 +60,7 @@ export function toHomeItem(post: Post): HomeItem {
     urgent: post.category === "urgente",
     source: post.source,
     sourceShort: sourceShort(post.source),
-    imageUrl: post.imageUrl,
+    imageUrl: coverPhoto(post),
     date: post.date,
     ago: timeAgoWords(post.date),
     agoCompact: timeAgoCompact(post.date),
@@ -117,7 +124,7 @@ function bestOf(pool: Post[], now: number): Post | null {
     // a photo makes the section; the newest wins a tie (pool is sorted newest first)
     // and fresher news weighs a little more
     const hoursAgo = (now - new Date(p.date).getTime()) / 3_600_000;
-    const score = importanceOf(p) + (p.imageUrl ? 0.3 : 0) - hoursAgo / 24;
+    const score = importanceOf(p) + (coverPhoto(p) ? 0.3 : 0) - hoursAgo / 24;
     if (score > bestScore) {
       best = p;
       bestScore = score;

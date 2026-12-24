@@ -1,14 +1,14 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { notFound } from "next/navigation";
+import { notFound, redirect } from "next/navigation";
 import SiteTopBar from "@/components/SiteTopBar";
 import SiteFooter from "@/components/home/SiteFooter";
 import JsonLd from "@/components/JsonLd";
 import MatchCountdown from "@/components/match/MatchCountdown";
 import { breadcrumbSchema } from "@/lib/schema";
-import { getMatchPage, getMatchRefs, type FormGame, type KeyPlay, type MatchPage, type RosterPlayer } from "@/lib/match";
+import { getMatchPage, getMatchRefs, movedMatch, type FormGame, type KeyPlay, type MatchPage, type RosterPlayer } from "@/lib/match";
 import type { Scenario } from "@/lib/chances";
-import type { MatchInfo, TeamInfo } from "@/lib/competitions";
+import { brtDay, type MatchInfo, type TeamInfo } from "@/lib/competitions";
 import { formatDateShort } from "@/lib/time";
 import { OG_DEFAULTS, OG_IMAGE_DEFAULT, SITE_NAME, absoluteUrl } from "@/lib/site";
 
@@ -44,7 +44,7 @@ export async function generateMetadata({ params }: { params: { slug: string } })
   const description =
     m.state === "post"
       ? `${m.home.name} ${m.homeScore} x ${m.awayScore} ${m.away.name}, ${ref.competition}${m.phase && m.phase !== "Pontos corridos" ? `, ${m.phase.toLowerCase()}` : ""}. Lances, estatísticas e escalações, com dados públicos e o que o resultado significa para o Vasco.`
-      : `${m.home.name} x ${m.away.name}, ${ref.competition}, ${m.dayLabel} às ${m.timeLabel}${where}. O que está em jogo, histórico de confrontos e o momento dos dois times, com dados públicos e estimativas do ${SITE_NAME}.`;
+      : `${m.home.name} x ${m.away.name}, ${ref.competition}, ${m.dayLabel}${m.timeSet ? ` às ${m.timeLabel}` : ", horário a definir"}${where}. O que está em jogo, histórico de confrontos e o momento dos dois times, com dados públicos e estimativas do ${SITE_NAME}.`;
   return {
     title: t,
     description,
@@ -165,7 +165,7 @@ function LineupCard({
   );
 }
 
-function ScenarioTable({ scenarios, now }: { scenarios: Scenario[]; now: { pG6: number; pSula: number; pZ4: number } }) {
+function ScenarioTable({ scenarios, now, year }: { scenarios: Scenario[]; year: number; now: { pG6: number; pSula: number; pZ4: number } }) {
   const label = { V: "Se vencer", E: "Se empatar", D: "Se perder" } as const;
   return (
     <div className="vm-ch-tablewrap">
@@ -175,8 +175,8 @@ function ScenarioTable({ scenarios, now }: { scenarios: Scenario[]; now: { pG6: 
           <tr>
             <th scope="col">Resultado</th>
             <th scope="col" className="n">Chance dele</th>
-            <th scope="col" className="n">Libertadores 2027</th>
-            <th scope="col" className="n">Sul-Americana 2027</th>
+            <th scope="col" className="n">Libertadores {year}</th>
+            <th scope="col" className="n">Sul-Americana {year}</th>
             <th scope="col" className="n">Rebaixamento</th>
           </tr>
         </thead>
@@ -197,14 +197,14 @@ function ScenarioTable({ scenarios, now }: { scenarios: Scenario[]; now: { pG6: 
 }
 
 // the metric the game moves the most becomes the headline
-function headline(scenarios: Scenario[], now: { pG6: number; pSula: number; pZ4: number }) {
+function headline(scenarios: Scenario[], now: { pG6: number; pSula: number; pZ4: number }, year: number) {
   const v = scenarios.find((s) => s.key === "V");
   const d = scenarios.find((s) => s.key === "D");
   if (!v || !d) return null;
   const options = [
     { label: "Rebaixamento", now: now.pZ4, v: v.pZ4, d: d.pZ4 },
-    { label: "Vaga na Sul-Americana 2027 pelo Brasileiro", now: now.pSula, v: v.pSula, d: d.pSula },
-    { label: "Vaga na Libertadores 2027 pelo Brasileiro", now: now.pG6, v: v.pG6, d: d.pG6 },
+    { label: `Vaga na Sul-Americana ${year} pelo Brasileiro`, now: now.pSula, v: v.pSula, d: d.pSula },
+    { label: `Vaga na Libertadores ${year} pelo Brasileiro`, now: now.pG6, v: v.pG6, d: d.pG6 },
   ];
   return options.sort((a, b) => Math.abs(b.v - b.d) - Math.abs(a.v - a.d))[0];
 }
@@ -213,8 +213,12 @@ function headline(scenarios: Scenario[], now: { pG6: number; pSula: number; pZ4:
 
 export default async function MatchPageRoute({ params }: { params: { slug: string } }) {
   const page = await getMatchPage(params.slug);
-  if (!page) notFound();
-  const { ref, stakes, tie, h2h, form, plays, stats, rosters, rows, related, officialLineup, chancesNow } = page;
+  if (!page) {
+    const moved = await movedMatch(params.slug); // the game changed day, and the old address was shared
+    if (moved) redirect(`/jogo/${moved}`);
+    notFound();
+  }
+  const { ref, stakes, tie, h2h, form, plays, stats, rosters, rows, related, officialLineup, chancesNow, finalRow } = page;
   const m = ref.match;
   const live = m.state === "in";
   const done = m.state === "post";
@@ -227,7 +231,7 @@ export default async function MatchPageRoute({ params }: { params: { slug: strin
   const espnVasco = rosters.find((r) => r.isVasco);
   const espnOpp = rosters.find((r) => !r.isVasco);
   const hasLineups = !!officialLineup || !!espnVasco || !!espnOpp;
-  const head = stakes ? headline(stakes.scenarios, stakes.now) : null;
+  const head = stakes ? headline(stakes.scenarios, stakes.now, m.season + 1) : null;
   const vScen = stakes?.scenarios.find((s) => s.key === "V");
   const dScen = stakes?.scenarios.find((s) => s.key === "D");
 
@@ -235,10 +239,10 @@ export default async function MatchPageRoute({ params }: { params: { slug: strin
   let tieText = "";
   if (tie) {
     const o = tie.other;
-    if (m.leg === 1 && o) tieText = `Jogo de ida da fase "${tie.phase}". A volta será em ${o.dayLabel} às ${o.timeLabel}${o.venue ? `, ${o.venue}` : ""}.`;
+    if (m.leg === 1 && o) tieText = `Jogo de ida da fase "${tie.phase}". A volta será no dia ${o.dayLabel.split(", ")[1]}${o.timeSet ? `, às ${o.timeLabel}` : ", com horário a definir"}.${o.venue ? ` Local: ${o.venue}.` : ""}`;
     else if (m.leg === 2 && o && o.state === "post" && o.homeScore !== null && o.awayScore !== null)
       tieText = `Jogo de volta da fase "${tie.phase}". Na ida, ${o.home.short} ${o.homeScore} x ${o.awayScore} ${o.away.short}.`;
-    else if (phase) tieText = `Fase: ${phase.toLowerCase()}.`;
+    else if (phase) tieText = `Fase: ${phase}.`;
   }
 
   const jsonLd = {
@@ -246,7 +250,8 @@ export default async function MatchPageRoute({ params }: { params: { slug: strin
     "@type": "SportsEvent",
     name: `${m.home.name} x ${m.away.name}`,
     sport: "Soccer",
-    startDate: m.iso,
+    // without an announced time, only the day is given: a made-up hour would reach Google
+    startDate: m.timeSet ? m.iso : brtDay(m.iso),
     eventStatus: "https://schema.org/EventScheduled",
     url: absoluteUrl(`/jogo/${ref.slug}`),
     inLanguage: "pt-BR",
@@ -284,10 +289,10 @@ export default async function MatchPageRoute({ params }: { params: { slug: strin
               {live ? `Ao vivo${m.clock ? `, ${m.clock}` : ""}` : done ? "Encerrado" : "Próximo jogo"}
             </p>
             <time dateTime={m.iso}>
-              {m.dayLabel}, {m.timeLabel} (Brasília)
+              {m.timeSet ? `${m.dayLabel}, ${m.timeLabel} (Brasília)` : `${m.dayLabel}, horário a definir`}
             </time>
-            {m.venue && <p>{m.venue}</p>}
-            {!done && !live && <MatchCountdown iso={m.iso} />}
+            {m.venue ? <p>{m.venue}</p> : !done && !live && <p>Local a definir</p>}
+            {!done && !live && m.timeSet && <MatchCountdown iso={m.iso} />}
             {done && m.note && <p className="vm-mj-note">{m.note}</p>}
           </div>
         </header>
@@ -349,7 +354,7 @@ export default async function MatchPageRoute({ params }: { params: { slug: strin
               <i className="e" style={{ width: `${stakes.pE * 100}%` }} />
               <i className="d" style={{ width: `${stakes.pD * 100}%` }} />
             </span>
-            <ScenarioTable scenarios={stakes.scenarios} now={stakes.now} />
+            <ScenarioTable scenarios={stakes.scenarios} now={stakes.now} year={m.season + 1} />
             <p className="vm-ch-foot">
               Entre parênteses, a diferença em pontos percentuais em relação à chance de hoje. Estimativas do {SITE_NAME} com base na tabela e nos gols da temporada,
               não são dados oficiais. <Link href="/chances#como-calculamos">Como calculamos</Link>.
@@ -366,6 +371,20 @@ export default async function MatchPageRoute({ params }: { params: { slug: strin
           </section>
         )}
 
+        {done && finalRow && (
+          <section className="vm-mj-stakes" aria-labelledby="mj-final">
+            <p className="vm-label vm-mj-stakes-label">
+              Fim do campeonato <Seal>Dados públicos da ESPN</Seal>
+            </p>
+            <h2 id="mj-final" className="vm-mj-stakes-title">
+              O Vasco terminou o Brasileirão {finalRow.season} em {finalRow.pos}º, com {finalRow.pts} pontos.
+            </h2>
+            <p className="vm-mj-stakes-sub">
+              Foram {finalRow.v} vitórias, {finalRow.e} empates e {finalRow.d} derrotas. <Link href="/chances">Ver a classificação final</Link>.
+            </p>
+          </section>
+        )}
+
         {done && (chancesNow || (tie && tie.other)) && (
           <section className="vm-mj-stakes" aria-labelledby="mj-after">
             <p className="vm-label vm-mj-stakes-label">
@@ -377,7 +396,7 @@ export default async function MatchPageRoute({ params }: { params: { slug: strin
                   Hoje, o Vasco está em {chancesNow.vasco.pos}º, com {chancesNow.vasco.pts} pontos.
                 </h2>
                 <p className="vm-mj-stakes-sub">
-                  As chances de hoje: vaga na Sul-Americana 2027, {pc(chancesNow.vasco.pSula)}; rebaixamento, {pc(chancesNow.vasco.pZ4)}. São estimativas do {SITE_NAME}, não dados oficiais.{" "}
+                  As chances de hoje: vaga na Sul-Americana {chancesNow.season + 1}, {pc(chancesNow.vasco.pSula)}; rebaixamento, {pc(chancesNow.vasco.pZ4)}. São estimativas do {SITE_NAME}, não dados oficiais.{" "}
                   <Link href="/chances">Ver todas as chances do Vasco</Link>.
                 </p>
               </>

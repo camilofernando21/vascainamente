@@ -1,0 +1,12 @@
+{
+  "_leia": "Data, hora e local divulgados pela federação para jogos que a ESPN ainda mostra com horário provisório (timeValid = false). A chave é o id do jogo na ESPN. Quando a ESPN confirma o horário, vale o dela. Local vazio = a definir. Conferir em pelo menos duas fontes antes de editar.",
+  "_fonte": "Tabela detalhada da Taça Guanabara 2027, Ferj, 23/12/2026 (conferida em diariodorio.com, supervasco.com e agendadopoder.com.br)",
+  "jogos": {
+    "401937549": { "jogo": "Vasco x Madureira", "data": "2027-01-13T21:30:00-03:00", "local": "Arena da Amazônia, Manaus" },
+    "401937530": { "jogo": "Boavista x Vasco", "data": "2027-01-17T20:30:00-03:00", "local": "Estádio Elcyr Resende, Saquarema" },
+    "401937545": { "jogo": "Vasco x Botafogo", "data": "2027-01-20T19:00:00-03:00", "local": "" },
+    "401937543": { "jogo": "Fluminense x Vasco", "data": "2027-01-23T16:30:00-03:00", "local": "Maracanã, Rio de Janeiro" },
+    "401937519": { "jogo": "Americano x Vasco", "data": "2027-01-31T16:00:00-03:00", "local": "Estádio Kleber Andrade, Cariacica" },
+    "401937537": { "jogo": "Vasco x Portuguesa", "data": "2027-02-07T18:00:00-03:00", "local": "São Januário, Rio de Janeiro" }
+  }
+}

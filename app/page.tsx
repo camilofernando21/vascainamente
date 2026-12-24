@@ -1,4 +1,5 @@
 import HeroSection from "@/components/HeroSection";
+import Loader, { LOADER_HEAD_SCRIPT } from "@/components/effects/Loader";
 import NavTabs from "@/components/NavTabs";
 import ScrollBadge from "@/components/effects/ScrollBadge";
 import HeadlineMarquee from "@/components/home/HeadlineMarquee";
@@ -51,6 +52,10 @@ export default async function Home() {
 
   return (
     <main className="relative min-h-screen">
+      {/* the opening, on the home only. The script comes first: it runs before the loader is painted, so
+          returning visitors never see it (Loader.tsx repeats the check for client-side navigation). */}
+      <script dangerouslySetInnerHTML={{ __html: LOADER_HEAD_SCRIPT }} />
+      <Loader />
       <JsonLd data={[organizationSchema(), websiteSchema()]} />
       <h1 className="sr-only">Vascainamente: notícias do Vasco da Gama</h1>
       {/* hero keeps its own box so the menu stays pinned to the hero, not to the bottom of the page */}

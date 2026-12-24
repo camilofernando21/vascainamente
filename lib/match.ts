@@ -8,9 +8,9 @@ import {
   VASCO_ID,
   brtDay,
   espn,
+  getArchive,
   getCompetitions,
   sp,
-  type CompetitionInfo,
   type CompetitionsData,
   type MatchInfo,
   type TableRow,
@@ -27,20 +27,39 @@ export type MatchRef = {
   match: MatchInfo;
 };
 
-/** Every game of the Vasco this season that the competitions data knows about (played, live and to come). */
+/** Every game of the Vasco with a page on the site: this season (played, live and to come) and the past ones. */
 export async function getMatchRefs(loaded?: CompetitionsData | null): Promise<MatchRef[]> {
-  const data = loaded === undefined ? await getCompetitions() : loaded;
-  if (!data) return [];
+  const [data, archive] = await Promise.all([loaded === undefined ? getCompetitions() : loaded, getArchive()]);
   const out: MatchRef[] = [];
   const seen = new Set<string>();
-  for (const c of data.competitions) {
-    for (const m of [...c.fixtures, ...c.results]) {
+  const add = (c: { slug: string; name: string; short: string }, matches: MatchInfo[]) => {
+    for (const m of matches) {
       if (seen.has(m.id)) continue;
       seen.add(m.id);
       out.push({ slug: m.slug, leagueSlug: c.slug, competition: c.name, competitionShort: c.short, match: m });
     }
-  }
+  };
+  for (const c of data?.competitions ?? []) add(c, [...c.fixtures, ...c.results]);
+  for (const c of archive) add(c, c.matches);
   return out.sort((a, b) => a.match.iso.localeCompare(b.match.iso));
+}
+
+const slugParts = (slug: string) => {
+  const m = slug.match(/^(.+)-(\d{4}-\d{2}-\d{2})$/);
+  return m ? { teams: m[1], day: new Date(`${m[2]}T12:00:00Z`).getTime() } : null;
+};
+
+/** A game that changed day has a new address: finds where an old one points to (same teams, up to 45 days apart). */
+export async function movedMatch(slug: string): Promise<string | null> {
+  const old = slugParts(slug);
+  if (!old) return null;
+  const refs = await getMatchRefs();
+  if (refs.some((r) => r.slug === slug)) return null;
+  const near = refs
+    .map((r) => ({ slug: r.slug, p: slugParts(r.slug) }))
+    .filter((r) => r.p?.teams === old.teams && Math.abs(r.p.day - old.day) <= 45 * 86400_000)
+    .sort((a, b) => Math.abs(a.p!.day - old.day) - Math.abs(b.p!.day - old.day));
+  return near[0]?.slug ?? null;
 }
 
 // ---------- reading the public summary ----------
@@ -286,10 +305,11 @@ function relatedPosts(kickoffIso: string, opponent: string[], state: MatchInfo["
 
 export type TieInfo = { phase: string; leg: number | null; other: MatchInfo | null };
 
-function tieOf(match: MatchInfo, comp: CompetitionInfo | undefined): TieInfo | null {
-  if (!comp || comp.slug === "bra.1") return null;
+function tieOf(match: MatchInfo, leagueSlug: string, refs: MatchRef[]): TieInfo | null {
+  if (leagueSlug === "bra.1") return null;
   const opp = match.home.isVasco ? match.away.name : match.home.name;
-  const same = [...comp.results, ...comp.fixtures].filter(
+  const games = refs.filter((r) => r.leagueSlug === leagueSlug && r.match.season === match.season).map((r) => r.match);
+  const same = games.filter(
     (m) => m.id !== match.id && m.phase === match.phase && (m.home.name === opp || m.away.name === opp),
   );
   return { phase: match.phase, leg: match.leg, other: same[0] ?? null };
@@ -309,6 +329,8 @@ export type MatchPage = {
   tie: TieInfo | null;
   stakes: MatchStakes | null;
   chancesNow: ChancesData | null;
+  /** the season of this league game is over: how the Vasco finished it */
+  finalRow: (TableRow & { season: number }) | null;
   officialLineup: OfficialLineup | null;
   related: RelatedPost[];
   hasSummary: boolean;
@@ -320,7 +342,6 @@ export async function getMatchPage(slug: string): Promise<MatchPage | null> {
   const ref = refs.find((r) => r.slug === slug);
   if (!ref) return null;
   const m = ref.match;
-  const comp = comps?.competitions.find((c) => c.slug === ref.leagueSlug);
   const league = ref.leagueSlug === "bra.1";
   const opp = m.home.isVasco ? m.away : m.home;
   const homeId = m.home.isVasco ? VASCO_ID : "";
@@ -339,15 +360,19 @@ export async function getMatchPage(slug: string): Promise<MatchPage | null> {
     tie: null,
     stakes: null,
     chancesNow: null,
+    finalRow: null,
     officialLineup: null,
     related: [],
     hasSummary: false,
   };
   // without the public summary the page is only the header: nothing else is asked, nothing is guessed
   if (!sm) return empty;
+  // the table on hand may be from another season than the game (last year's final one, in January)
+  const table = league && comps?.table?.season === m.season ? comps.table : null;
+  const running = !!table && !table.final;
   const [stakes, chancesNow] = await Promise.all([
-    league && m.state !== "post" ? getMatchStakes(m.id) : Promise.resolve(null),
-    league && m.state === "post" ? getChances() : Promise.resolve(null),
+    running && m.state !== "post" ? getMatchStakes(m.id) : Promise.resolve(null),
+    running && m.state === "post" ? getChances() : Promise.resolve(null),
   ]);
 
   // the ids of both sides, taken from the summary itself (the match data carries names only)
@@ -356,7 +381,7 @@ export async function getMatchPage(slug: string): Promise<MatchPage | null> {
   const hId = idOf("home") || (homeId ? VASCO_ID : "");
   const aId = idOf("away") || (!homeId ? VASCO_ID : "");
 
-  const rowOf = (t: { name: string }) => comps?.table?.rows.find((r) => r.team.name === t.name) ?? null;
+  const rowOf = (t: { name: string }) => table?.rows.find((r) => r.team.name === t.name) ?? null;
   const opponentNames = [opp.short, opp.name];
 
   return {
@@ -368,9 +393,10 @@ export async function getMatchPage(slug: string): Promise<MatchPage | null> {
     rosters: parseRosters(sm),
     stats: m.state !== "pre" ? parseStats(sm, hId, aId) : [],
     rows: league ? { home: rowOf(m.home), away: rowOf(m.away) } : { home: null, away: null },
-    tie: tieOf(m, comp),
+    tie: tieOf(m, ref.leagueSlug, refs),
     stakes,
     chancesNow,
+    finalRow: table?.final ? { ...table.vasco, season: table.season } : null,
     officialLineup: findOfficialLineup(m.iso, opponentNames),
     related: relatedPosts(m.iso, opponentNames, m.state),
     hasSummary: true,

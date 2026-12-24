@@ -27,8 +27,13 @@ function Logo({ team, size = 28 }: { team: TeamInfo; size?: number }) {
   );
 }
 
-function countdownOf(iso: string, now: number): string {
+function countdownOf(iso: string, now: number, timeSet: boolean): string {
   const ms = new Date(iso).getTime() - now;
+  // no announced time: count days only
+  if (!timeSet) {
+    const days = Math.max(0, Math.round(ms / 86400000));
+    return days === 0 ? "Hoje" : `${days} ${days === 1 ? "dia" : "dias"}`;
+  }
   if (ms <= 0) return "Começando";
   const min = Math.floor(ms / 60000);
   const d = Math.floor(min / 1440);
@@ -65,9 +70,9 @@ function NextMatch({ match, competition }: { match: MatchInfo; competition: stri
         <p className="vm-comp-next-sub">{sub}</p>
         <time className="vm-comp-next-when" dateTime={match.iso}>
           <strong>{match.dayLabel}</strong>
-          <span>{match.timeLabel}</span>
+          <span>{match.timeSet ? match.timeLabel : "horário a definir"}</span>
         </time>
-        {match.venue && <p className="vm-comp-next-venue">{match.venue}</p>}
+        {match.venue ? <p className="vm-comp-next-venue">{match.venue}</p> : !live && <p className="vm-comp-next-venue">Local a definir</p>}
         <Link href={`/jogo/${match.slug}`} className="vm-comp-chances">
           Ver a página do jogo
           <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true">
@@ -105,7 +110,7 @@ function NextMatch({ match, competition }: { match: MatchInfo; competition: stri
         ) : (
           <>
             <span className="vm-label">Faltam</span>
-            <strong>{now === null ? " " : countdownOf(match.iso, now)}</strong>
+            <strong>{now === null ? " " : countdownOf(match.iso, now, match.timeSet)}</strong>
           </>
         )}
       </div>
@@ -123,11 +128,12 @@ const ZONES: { zone: TableRow["zone"]; label: string }[] = [
 ];
 
 function LeaguePanel({ data, fixtures }: { data: NonNullable<CompetitionsData["table"]>; fixtures: MatchInfo[] }) {
-  const { vasco, rows, form, insights } = data;
+  const { vasco, rows, form, insights, final, season } = data;
+  const ahead = fixtures[0]?.season;
   return (
     <div className="vm-comp-league">
       <aside className="vm-comp-me">
-        <p className="vm-label vm-comp-sub">Posição do Vasco</p>
+        <p className="vm-label vm-comp-sub">{final ? `Posição final em ${season}` : "Posição do Vasco"}</p>
         <p className="vm-comp-pos" aria-label={`${vasco.pos}º lugar`}>
           {vasco.pos}
           <sup>º</sup>
@@ -168,7 +174,7 @@ function LeaguePanel({ data, fixtures }: { data: NonNullable<CompetitionsData["t
         </ul>
 
         <Link href="/chances" className="vm-comp-chances">
-          Ver as chances do Vasco
+          {final ? `Ver a campanha de ${season}` : "Ver as chances do Vasco"}
           <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true">
             <path d="M1 7h11M8 3l4 4-4 4" stroke="currentColor" strokeWidth="1.4" />
           </svg>
@@ -176,7 +182,7 @@ function LeaguePanel({ data, fixtures }: { data: NonNullable<CompetitionsData["t
 
         {fixtures.length > 0 && (
           <div className="vm-comp-upnext">
-            <p className="vm-label vm-comp-sub">Próximos jogos</p>
+            <p className="vm-label vm-comp-sub">{ahead && ahead !== season ? `Brasileirão ${ahead}` : "Próximos jogos"}</p>
             <ul>
               {fixtures.slice(0, 3).map((m) => (
                 <li key={m.id}>
@@ -195,7 +201,7 @@ function LeaguePanel({ data, fixtures }: { data: NonNullable<CompetitionsData["t
 
       <div className="vm-comp-tablewrap">
         <table className="vm-comp-table">
-          <caption className="sr-only">Classificação do Campeonato Brasileiro, Série A</caption>
+          <caption className="sr-only">{`Classificação${final ? " final" : ""} do Campeonato Brasileiro ${season}, Série A`}</caption>
           <thead>
             <tr>
               <th scope="col" className="c-pos">#</th>
@@ -297,14 +303,14 @@ function CupPanel({ c }: { c: CompetitionInfo }) {
       <div className="vm-comp-cup-now">
         {c.active ? (
           <>
-            <p className="vm-label vm-comp-sub">{c.fixtures[0].state === "in" ? "Em andamento" : "Próxima fase"}</p>
+            <p className="vm-label vm-comp-sub">{c.fixtures[0].state === "in" ? "Em andamento" : c.results.length ? "Próxima fase" : "Estreia"}</p>
             <h3 className="vm-comp-phase">{c.fixtures[0].phase}</h3>
             <ul className="vm-comp-legs">
               {c.fixtures.slice(0, 3).map((m) => (
                 <li key={m.id}>
                   {legLabel(m.leg) && <p className="vm-label">{legLabel(m.leg)}</p>}
                   <time dateTime={m.iso}>
-                    <strong>{m.dayLabel}</strong> {m.timeLabel}
+                    <strong>{m.dayLabel}</strong> {m.timeSet ? m.timeLabel : "horário a definir"}
                   </time>
                   <p className="vm-comp-legs-teams">
                     <span className={cn(m.home.isVasco && "is-vasco")}>
@@ -317,7 +323,7 @@ function CupPanel({ c }: { c: CompetitionInfo }) {
                       {m.away.short}
                     </span>
                   </p>
-                  {m.venue && <p className="vm-comp-legs-venue">{m.venue}</p>}
+                  <p className="vm-comp-legs-venue">{m.venue || "Local a definir"}</p>
                   <Link href={`/jogo/${m.slug}`} className="vm-comp-chances">
                     Ver a página do jogo
                     <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true">
@@ -360,7 +366,7 @@ function CupPanel({ c }: { c: CompetitionInfo }) {
 // ---------- the section ----------
 
 export default function Competitions({ data }: { data: CompetitionsData }) {
-  const { competitions, table, next, season, updatedLabel } = data;
+  const { competitions, table, next, season, offseason, updatedLabel } = data;
   const [active, setActive] = useState(0);
   const tabRefs = useRef<(HTMLButtonElement | null)[]>([]);
 
@@ -387,7 +393,7 @@ export default function Competitions({ data }: { data: CompetitionsData }) {
         <header className="vm-comp-head">
           <p className="vm-label vm-comp-kicker">Competições</p>
           <h2 className="vm-comp-title">
-            <span>{activeCount > 1 ? `O Vasco em ${activeCount} frentes` : "Onde o Vasco joga"}</span>
+            <span>{offseason ? "O Vasco a caminho da" : activeCount > 1 ? `O Vasco em ${activeCount} frentes` : "Onde o Vasco joga"}</span>{" "}
             <em>temporada {season}.</em>
           </h2>
           <p className="vm-comp-updated">

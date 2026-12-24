@@ -16,6 +16,7 @@ export const NAV_TABS: { label: string; category: Category | "todos" }[] = [
   { label: "Transferências", category: "transferencia" },
   { label: "Resultados", category: "resultado" },
   { label: "Elenco", category: "elenco" },
+  { label: "Clube", category: "clube" },
   { label: "Base", category: "base" },
   { label: "Feminino", category: "feminino" },
   { label: "Histórico", category: "historico" },

@@ -3,12 +3,16 @@
 // section never renders a date or a number differently from the server. The source is cached for a
 // couple of minutes by Next's fetch cache; if ESPN fails, the section simply hides until it answers.
 
+import officialGames from "@/content/jogos-oficiais.json";
+
 export const SITE = "https://site.api.espn.com/apis/site/v2/sports/soccer";
 export const STANDINGS = "https://site.api.espn.com/apis/v2/sports/soccer";
 export const VASCO_ID = "3454";
 const TZ = "America/Sao_Paulo";
 const FIXTURES_TTL = 120; // seconds
 const TABLE_TTL = 300;
+const ARCHIVE_TTL = 86400; // seasons that are over never change
+const FIRST_SEASON = 2026; // the oldest season with match pages on the site
 
 // every league the club can be in during a year: the ones with games this season show up by themselves
 const LEAGUES: { slug: string; name: string; short: string }[] = [
@@ -28,7 +32,9 @@ export type MatchInfo = {
   slug: string; // the address of its page: "sao-paulo-x-vasco-2026-10-17"
   iso: string;
   dayLabel: string; // "ter, 13/10"
-  timeLabel: string; // "21:30"
+  timeLabel: string; // "21:30", or "a definir" while the kick-off time is not official
+  timeSet: boolean; // false: only the day is known (and it may still change)
+  season: number;
   home: TeamInfo;
   away: TeamInfo;
   homeScore: number | null;
@@ -46,6 +52,7 @@ export type CompetitionInfo = {
   slug: string;
   name: string;
   short: string;
+  season: number;
   active: boolean;
   /** what to show on the tab: the next phase for knockouts, the position for the league */
   badge: string;
@@ -68,6 +75,9 @@ export type TableRow = {
 };
 
 export type LeagueTable = {
+  season: number;
+  /** every team has played every round: the final table, not a running one */
+  final: boolean;
   rows: TableRow[];
   vasco: TableRow;
   form: ("V" | "E" | "D")[]; // oldest to newest
@@ -77,6 +87,8 @@ export type LeagueTable = {
 
 export type CompetitionsData = {
   season: number;
+  /** between seasons: last year's competitions are over and only next year's games are ahead */
+  offseason: boolean;
   updatedLabel: string;
   competitions: CompetitionInfo[];
   table: LeagueTable | null;
@@ -188,11 +200,14 @@ function num(v: unknown): number | null {
   return Number.isFinite(n) && v !== null && v !== "" ? n : null;
 }
 
+// short names the source writes in a way no fan would
+const SHORT_PT: Record<string, string> = { "Am. Campos": "Americano" };
+
 export function team(c: { team: { id: string; displayName: string; shortDisplayName?: string; abbreviation?: string; logos?: { href: string }[]; logo?: string } }): TeamInfo {
   const t = c.team;
   return {
     name: t.displayName,
-    short: (t.shortDisplayName ?? t.displayName).trim(),
+    short: SHORT_PT[(t.shortDisplayName ?? "").trim()] ?? (t.shortDisplayName ?? t.displayName).trim(),
     abbr: t.abbreviation ?? t.displayName.slice(0, 3).toUpperCase(),
     logo: logoOf(t, t.id),
     isVasco: t.id === VASCO_ID,
@@ -208,6 +223,8 @@ function aggregateNote(headline: string | undefined): string {
 type RawEvent = {
   id: string;
   date: string;
+  timeValid?: boolean; // false: the date is a placeholder, the time was not announced yet
+  season?: { year?: number };
   seasonType: { name: string };
   competitions: {
     status: { displayClock?: string; type: { state: string; description?: string; shortDetail?: string } };
@@ -217,6 +234,9 @@ type RawEvent = {
     notes?: { headline?: string }[];
   }[];
 };
+
+type OfficialGame = { data: string; local: string };
+const OFFICIAL = officialGames.jogos as Record<string, OfficialGame | undefined>;
 
 function toMatch(e: RawEvent): MatchInfo | null {
   const c = e.competitions?.[0];
@@ -235,16 +255,24 @@ function toMatch(e: RawEvent): MatchInfo | null {
     const vascoComp = vascoHome ? home : away;
     result = mine > theirs ? "V" : mine < theirs ? "D" : vascoComp.winner ? "V" : (vascoHome ? away : home).winner ? "D" : "E";
   }
-  const { dayLabel, timeLabel } = sp(e.date);
-  const venue = [c.venue?.fullName, c.venue?.address?.city].filter(Boolean).join(", ");
+  // ESPN fills games without an announced time with a placeholder (17h, home ground). Until it confirms the
+  // time, the federation's schedule (content/jogos-oficiais.json) is what counts; without it, "a definir".
+  const provisional = state === "pre" && e.timeValid === false;
+  const official = provisional ? OFFICIAL[e.id] : undefined;
+  const iso = official ? new Date(official.data).toISOString() : e.date;
+  const timeSet = !provisional || !!official;
+  const { dayLabel, timeLabel } = sp(iso);
+  const venue = official ? official.local : provisional ? "" : [c.venue?.fullName, c.venue?.address?.city].filter(Boolean).join(", ");
   const homeTeam = team(home);
   const awayTeam = team(away);
   return {
     id: e.id,
-    slug: matchSlug(homeTeam.short, awayTeam.short, e.date),
-    iso: e.date,
+    slug: matchSlug(homeTeam.short, awayTeam.short, iso),
+    iso,
     dayLabel,
-    timeLabel,
+    timeLabel: timeSet ? timeLabel : "a definir",
+    timeSet,
+    season: e.season?.year ?? Number(brtDay(iso).slice(0, 4)),
     home: homeTeam,
     away: awayTeam,
     homeScore,
@@ -315,7 +343,9 @@ export function zoneOf(pos: number): TableRow["zone"] {
 
 const signed = (n: number) => (n > 0 ? `+${n}` : String(n));
 
-function buildTable(d: { children?: { standings?: { entries?: unknown[] } }[] } | null, results: MatchInfo[]): LeagueTable | null {
+type RawStandings = { children?: { standings?: { entries?: unknown[] } }[] } | null;
+
+function buildTable(d: RawStandings, season: number, results: MatchInfo[]): LeagueTable | null {
   const entries = d?.children?.[0]?.standings?.entries as
     | { team: Parameters<typeof team>[0]["team"]; stats: { name: string; value?: number; displayValue?: string }[] }[]
     | undefined;
@@ -338,11 +368,20 @@ function buildTable(d: { children?: { standings?: { entries?: unknown[] } }[] } 
   if (!vasco) return null;
 
   const total = rows.length >= 20 ? 38 : (rows.length - 1) * 2;
+  if (rows.every((r) => r.j === 0)) return null; // the season has not started: there is no table yet
   const roundsLeft = Math.max(0, total - vasco.j);
+  const final = rows.every((r) => r.j >= total);
   const insights: string[] = [];
   const at = (pos: number) => rows.find((r) => r.pos === pos)?.pts;
   const pl = (n: number, one: string, many: string) => `${n} ${n === 1 ? one : many}`;
 
+  if (final) {
+    const g6 = at(6);
+    const line17 = at(17);
+    if (vasco.pos > 6 && g6 !== undefined) insights.push(`Terminou a ${pl(g6 - vasco.pts, "ponto", "pontos")} do G6.`);
+    if (vasco.pos <= 16 && line17 !== undefined) insights.push(`Terminou ${pl(vasco.pts - line17, "ponto", "pontos")} acima da zona de rebaixamento.`);
+    return { season, final, rows, vasco, form: formOf(results), roundsLeft, insights };
+  }
   if (vasco.pos <= 6) {
     const next = at(7);
     insights.push(vasco.pos <= 4 ? "Dentro do G4, vaga direta na fase de grupos da Libertadores." : "Na zona de Libertadores, com vaga na fase preliminar.");
@@ -362,63 +401,106 @@ function buildTable(d: { children?: { standings?: { entries?: unknown[] } }[] } 
   if (run) insights.unshift(run);
   if (roundsLeft > 0) insights.push(`Restam ${pl(roundsLeft, "rodada", "rodadas")}, até ${roundsLeft * 3} pontos em disputa.`);
 
-  const form = results
+  return { season, final, rows, vasco, form: formOf(results), roundsLeft, insights };
+}
+
+// last 5 results, oldest to newest
+function formOf(results: MatchInfo[]): Res[] {
+  return results
     .filter((m) => m.state === "post" && m.result)
     .slice(0, 5)
-    .map((m) => m.result as "V" | "E" | "D")
+    .map((m) => m.result as Res)
     .reverse();
-
-  return { rows, vasco, form, roundsLeft, insights };
 }
 
 // ---------- public ----------
 
-export async function getCompetitions(): Promise<CompetitionsData | null> {
-  const year = Number(new Intl.DateTimeFormat("en-CA", { timeZone: TZ, year: "numeric" }).format(new Date()));
+const currentYear = () => Number(new Intl.DateTimeFormat("en-CA", { timeZone: TZ, year: "numeric" }).format(new Date()));
+const newestFirst = (a: MatchInfo, b: MatchInfo) => b.iso.localeCompare(a.iso);
 
-  const [tableRaw, ...pairs] = await Promise.all([
-    espn(`${STANDINGS}/bra.1/standings`, TABLE_TTL),
-    ...LEAGUES.flatMap((l) => [
-      espn(`${SITE}/${l.slug}/teams/${VASCO_ID}/schedule`, FIXTURES_TTL),
-      espn(`${SITE}/${l.slug}/teams/${VASCO_ID}/schedule?fixture=true`, FIXTURES_TTL),
-    ]),
+/** The Vasco's games of one league in one season that have started. The season is always asked for by year:
+ *  without it ESPN decides when to switch, and last year's games would vanish on January 1st. */
+async function playedIn(league: string, year: number): Promise<MatchInfo[]> {
+  const raw = (await espn(`${SITE}/${league}/teams/${VASCO_ID}/schedule?season=${year}`, year < currentYear() ? ARCHIVE_TTL : FIXTURES_TTL)) as { events?: RawEvent[] } | null;
+  return (raw?.events ?? [])
+    .map(toMatch)
+    .filter((m): m is MatchInfo => !!m && m.state !== "pre" && m.season === year)
+    .sort(newestFirst);
+}
+
+/** The league table: this year's once the ball rolls, last year's final one until then. */
+export async function getLeagueStandings(): Promise<{ season: number; raw: RawStandings } | null> {
+  const year = currentYear();
+  for (const season of [year, year - 1]) {
+    const raw = (await espn(`${STANDINGS}/bra.1/standings?season=${season}`, season < year ? ARCHIVE_TTL : TABLE_TTL)) as RawStandings;
+    if (!raw) return null; // the source is down: never pass last year's table off as this year's
+    const entries = (raw.children?.[0]?.standings?.entries ?? []) as { stats: { name: string; value?: number }[] }[];
+    if (entries.some((e) => Number(e.stats.find((x) => x.name === "gamesPlayed")?.value ?? 0) > 0)) return { season, raw };
+  }
+  return null;
+}
+
+/** Games of past seasons, so the address of a match page keeps working after the year turns. */
+export async function getArchive(): Promise<{ slug: string; name: string; short: string; matches: MatchInfo[] }[]> {
+  const year = currentYear();
+  const seasons = Array.from({ length: Math.max(0, year - FIRST_SEASON + 1) }, (_, i) => FIRST_SEASON + i);
+  return Promise.all(
+    LEAGUES.map(async (l) => ({
+      slug: l.slug,
+      name: l.name,
+      short: l.short,
+      matches: (await Promise.all(seasons.map((y) => playedIn(l.slug, y)))).flat(),
+    })),
+  );
+}
+
+export async function getCompetitions(): Promise<CompetitionsData | null> {
+  const year = currentYear();
+
+  const [standings, ...perLeague] = await Promise.all([
+    getLeagueStandings(),
+    ...LEAGUES.map(async (l) => {
+      const [played, upcoming] = await Promise.all([
+        playedIn(l.slug, year),
+        espn(`${SITE}/${l.slug}/teams/${VASCO_ID}/schedule?fixture=true`, FIXTURES_TTL) as Promise<{ events?: RawEvent[] } | null>,
+      ]);
+      return { played, upcoming: (upcoming?.events ?? []).map(toMatch).filter((m): m is MatchInfo => !!m && m.state !== "post") };
+    }),
   ]);
 
   const competitions: CompetitionInfo[] = [];
   LEAGUES.forEach((l, i) => {
-    const played = pairs[i * 2] as { season?: { year?: number }; events?: RawEvent[] } | null;
-    const upcoming = pairs[i * 2 + 1] as { events?: RawEvent[] } | null;
-    if (played?.season?.year && played.season.year !== year) return; // last year's competition
-    const rawPlayed = played?.events ?? [];
-    const rawUp = upcoming?.events ?? [];
-    const results = rawPlayed.map(toMatch).filter((m): m is MatchInfo => !!m && m.state !== "pre");
-    const live = rawPlayed.map(toMatch).filter((m): m is MatchInfo => !!m && m.state === "in");
-    const fixtures = [...live, ...rawUp.map(toMatch).filter((m): m is MatchInfo => !!m && m.state !== "post")]
+    const { played, upcoming } = perLeague[i];
+    const live = played.filter((m) => m.state === "in");
+    const fixtures = [...live, ...upcoming]
       .filter((m, k, arr) => arr.findIndex((x) => x.id === m.id) === k)
       .sort((a, b) => a.iso.localeCompare(b.iso));
-    results.sort((a, b) => b.iso.localeCompare(a.iso));
-    if (!results.length && !fixtures.length) return;
-    const finishedOnly = results.filter((m) => m.state === "post");
+    const finished = played.filter((m) => m.state === "post");
+    if (!finished.length && !fixtures.length) return;
+    // a competition is shown in one season at a time: the one with games ahead, or else the one just played
+    const season = fixtures[0]?.season ?? year;
+    const results = finished.filter((m) => m.season === season);
     competitions.push({
       slug: l.slug,
       name: l.name,
       short: l.short,
+      season,
       active: fixtures.length > 0,
       badge: "",
-      ...(fixtures.length ? { outcome: "", outcomeAt: "" } : outcomeOf(finishedOnly)),
-      results: finishedOnly,
-      fixtures,
+      ...(fixtures.length ? { outcome: "", outcomeAt: "" } : outcomeOf(results)),
+      results,
+      fixtures: fixtures.filter((m) => m.season === season),
     });
   });
 
   if (!competitions.length) return null;
 
-  const league = competitions.find((c) => c.slug === "bra.1");
-  const table = buildTable(tableRaw, league?.results ?? []);
+  const tableResults = standings ? (await playedIn("bra.1", standings.season)).filter((m) => m.state === "post") : [];
+  const table = standings ? buildTable(standings.raw, standings.season, tableResults) : null;
 
   for (const c of competitions) {
-    if (c.slug === "bra.1" && table) c.badge = `${table.vasco.pos}º`;
-    else if (c.active) c.badge = c.fixtures[0].phase;
+    if (c.slug === "bra.1" && table) c.badge = table.final ? `${table.vasco.pos}º em ${table.season}` : `${table.vasco.pos}º`;
+    else if (c.active) c.badge = c.results.length ? c.fixtures[0].phase : `Estreia ${c.fixtures[0].dayLabel.split(", ")[1]}`;
     else c.badge = "Encerrado";
   }
   // active ones first, then the finished ones, keeping the order of LEAGUES
@@ -431,5 +513,7 @@ export async function getCompetitions(): Promise<CompetitionsData | null> {
   }
 
   const now = sp(new Date().toISOString());
-  return { season: year, updatedLabel: now.timeLabel, competitions, table, next };
+  const ahead = competitions.filter((c) => c.active);
+  const offseason = ahead.length > 0 && ahead.every((c) => c.season > year);
+  return { season: offseason ? ahead[0].season : year, offseason, updatedLabel: now.timeLabel, competitions, table, next };
 }

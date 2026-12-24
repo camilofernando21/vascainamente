@@ -220,3 +220,12 @@ Motivo: depois de um jogo ou de uma manhã parada, o robô não achava notícia 
 - X: `SOCIAL_MODE=auto`. Primeiro post automático em 23/12 às 11h46. Post SEM link (US$ 0,015 em vez de US$ 0,20). Até 6 por dia, sem transferências.
 - A arte automática (feed e X) segue o modelo dos cards de notícia (`docs/PADRAO-ARTES.md`), não mais o quadro em caixa alta.
 - Pendências: conferir o gasto real da Anthropic e do X por volta de 02/01/2027; decidir se a triagem (`TRIAGE_MODE`) passa de `shadow` para `on`; decidir se contratações confirmadas podem sair sozinhas.
+
+## Virada de temporada e tabela oficial (24/12/2026)
+- Todo dado de jogo e tabela da ESPN agora é pedido pelo ano (`?season=AAAA`). Sem isso, a ESPN decide quando virar e, em 1º de janeiro, a seção Competições e as páginas de jogo de 2026 sumiriam. `getArchive()` mantém as páginas de jogo das temporadas passadas (desde `FIRST_SEASON`, 2026).
+- Tabela: `getLeagueStandings()` usa a do ano quando a bola rola e a final do ano anterior até lá. `LeagueTable.final` diz se o campeonato acabou.
+- `/chances`: só calcula com o campeonato em andamento e a partir da 5ª rodada (`MIN_ROUNDS`). Encerrado, a página mostra a campanha e a classificação final. Antes, somava os jogos do ano seguinte à tabela encerrada.
+- Horário provisório: a ESPN marca `timeValid: false` e preenche 17h. O site mostra "a definir", a menos que o jogo esteja em `content/jogos-oficiais.json` (data, hora e local da federação, pelo id da ESPN). Quando a ESPN confirma, vale a dela. Atualizar esse arquivo quando a Ferj ou a CBF detalharem a tabela.
+- Jogo que muda de dia muda de endereço: o endereço antigo redireciona (`movedMatch`).
+- Foto da notícia do dia: imagem de post de setorista no X não é usada (costuma ser print de documento); entra a capa do site (`coverPhoto` em `lib/home.ts`). Só o perfil oficial do Vasco vale.
+- A abertura (loader) só aparece para quem entra pela página inicial. "Clube" entrou no menu e no rodapé.

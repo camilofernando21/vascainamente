@@ -4,14 +4,15 @@
 // then sorted with the real tie-breakers and the position of every team is counted. It is a probability,
 // not a forecast: it knows nothing about injuries, suspensions or line-ups.
 
-import { SITE, STANDINGS, VASCO_ID, espn, sp, team, type TeamInfo } from "@/lib/competitions";
+import { SITE, VASCO_ID, espn, getLeagueStandings, sp, team, type TeamInfo } from "@/lib/competitions";
 
 const SIMS = 20000;
 const PRIOR_GAMES = 8; // games of league-average form mixed into every team's attack and defense
 const HOME_FACTOR = 1.14; // home goals are about 1.3 times away goals (1.14 squared)
-const TABLE_TTL = 600;
 const FIXTURES_TTL = 3600;
 const MAX_GOALS = 12;
+/** before this many rounds a season says too little about each team to give odds */
+export const MIN_ROUNDS = 5;
 
 export type ScenarioKey = "V" | "E" | "D";
 
@@ -44,6 +45,7 @@ export type VascoGame = {
 export type Scenario = { key: ScenarioKey; prob: number; pG6: number; pSula: number; pZ4: number; projPts: number };
 
 export type ChancesData = {
+  season: number;
   updatedDay: string;
   updatedTime: string;
   sims: number;
@@ -55,7 +57,7 @@ export type ChancesData = {
 };
 
 type Entry = { id: string; info: TeamInfo; j: number; pts: number; w: number; gf: number; ga: number };
-type Fixture = { id: string; iso: string; home: number; away: number };
+type Fixture = { id: string; iso: string; timeSet: boolean; home: number; away: number };
 
 // ---------- random numbers and Poisson ----------
 
@@ -196,10 +198,13 @@ type RawEntry = { team: Parameters<typeof team>[0]["team"]; stats: { name: strin
 type RawEvent = {
   id: string;
   date: string;
+  timeValid?: boolean;
+  season?: { year?: number };
   competitions: { status: { type: { state: string } }; competitors: { homeAway: string; team: { id: string } }[] }[];
 };
 
 type Model = {
+  season: number;
   entries: Entry[];
   fixtures: Fixture[];
   lam: { h: number; a: number }[];
@@ -212,8 +217,10 @@ type Model = {
 
 // everything the page and the match pages share: the table, the games left and the base simulation
 async function buildModel(): Promise<Model | null> {
-  const standings = await espn(`${STANDINGS}/bra.1/standings`, TABLE_TTL);
-  const raw = standings?.children?.[0]?.standings?.entries as RawEntry[] | undefined;
+  const standings = await getLeagueStandings();
+  if (!standings) return null;
+  const { season } = standings;
+  const raw = standings.raw?.children?.[0]?.standings?.entries as RawEntry[] | undefined;
   if (!raw || raw.length < 4) return null;
   const stat = (e: RawEntry, name: string) => Number(e.stats.find((s) => s.name === name)?.value ?? 0);
   const entries: Entry[] = raw
@@ -232,6 +239,10 @@ async function buildModel(): Promise<Model | null> {
   const n = entries.length;
   const index = new Map(entries.map((e, i) => [e.id, i]));
   if (!index.has(VASCO_ID)) return null;
+  // odds only exist while the championship is being played: with every round played there is nothing left to
+  // simulate (and the games ahead belong to next season), and in the first rounds there is not enough data
+  const total = (n - 1) * 2;
+  if (entries.every((e) => e.j >= total) || Math.max(...entries.map((e) => e.j)) < MIN_ROUNDS) return null;
 
   // every team's games still to play (a game appears twice, once per team: deduplicated by id)
   const schedules = await Promise.all(entries.map((e) => espn(`${SITE}/bra.1/teams/${e.id}/schedule?fixture=true`, FIXTURES_TTL)));
@@ -241,15 +252,15 @@ async function buildModel(): Promise<Model | null> {
     for (const ev of sc.events ?? []) {
       const c = ev.competitions?.[0];
       if (!c || c.status.type.state === "post") continue;
+      if (ev.season?.year !== undefined && ev.season.year !== season) continue; // next season's game
       const h = c.competitors.find((x) => x.homeAway === "home");
       const a = c.competitors.find((x) => x.homeAway === "away");
       const hi = h ? index.get(String(h.team.id)) : undefined;
       const ai = a ? index.get(String(a.team.id)) : undefined;
       if (hi === undefined || ai === undefined || hi === ai) continue;
-      found.set(ev.id, { id: ev.id, iso: ev.date, home: hi, away: ai });
+      found.set(ev.id, { id: ev.id, iso: ev.date, timeSet: ev.timeValid !== false, home: hi, away: ai });
     }
   }
-  const total = (n - 1) * 2;
   const expected = entries.reduce((acc, e) => acc + Math.max(0, total - e.j), 0) / 2;
   const fixtures = Array.from(found.values()).sort((a, b) => a.iso.localeCompare(b.iso));
   // a hole in the data would give wrong odds: better to show nothing than something wrong
@@ -267,13 +278,13 @@ async function buildModel(): Promise<Model | null> {
 
   const seed = hash(entries.map((e) => `${e.id}:${e.pts}:${e.j}:${e.gf}:${e.ga}`).join("|"));
   const base = simulate(entries, fixtures, lam, seed, null);
-  return { entries, fixtures, lam, seed, index, base, n, total };
+  return { season, entries, fixtures, lam, seed, index, base, n, total };
 }
 
 export async function getChances(): Promise<ChancesData | null> {
   const model = await buildModel();
   if (!model) return null;
-  const { entries, fixtures, lam, seed, index, base, n, total } = model;
+  const { season, entries, fixtures, lam, seed, index, base, n, total } = model;
   const vi = index.get(VASCO_ID)!;
 
   const teams: TeamChance[] = entries.map((e, i) => ({
@@ -294,7 +305,7 @@ export async function getChances(): Promise<ChancesData | null> {
     return {
       id: f.id,
       dayLabel: when.dayLabel,
-      timeLabel: when.timeLabel,
+      timeLabel: f.timeSet ? when.timeLabel : "a definir",
       opponent: entries[home ? f.away : f.home].info,
       home,
       pW: home ? o.w : o.l,
@@ -315,7 +326,7 @@ export async function getChances(): Promise<ChancesData | null> {
 
   const now = sp(new Date().toISOString());
   const roundsLeft = Math.max(0, total - entries[vi].j);
-  return { updatedDay: now.dayLabel, updatedTime: now.timeLabel, sims: SIMS, roundsLeft, teams, vasco, games, scenarios };
+  return { season, updatedDay: now.dayLabel, updatedTime: now.timeLabel, sims: SIMS, roundsLeft, teams, vasco, games, scenarios };
 }
 
 // ---------- one game: what it changes for the Vasco ----------

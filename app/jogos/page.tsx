@@ -32,7 +32,7 @@ function Row({ r }: { r: MatchRef }) {
         </span>
         <span className="comp">
           {r.competitionShort}
-          {m.phase && m.phase !== "Pontos corridos" ? `, ${m.phase.toLowerCase()}` : ""}
+          {m.phase && m.phase !== "Pontos corridos" ? `, ${/^Taça/.test(m.phase) ? m.phase : m.phase.toLowerCase()}` : ""}
         </span>
         <span className="vs">
           <span className={m.home.isVasco ? "is-vasco" : undefined}>{m.home.short}</span>

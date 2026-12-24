@@ -6,7 +6,7 @@ import { CruzMalta } from "@/components/ui/cruz-malta";
 import { cn } from "@/lib/utils";
 
 // Hosts allowed for optimization in next.config (images.remotePatterns). Keep both lists in sync.
-const OPTIMIZED_HOSTS = [/(^|\.)glbimg\.com$/, /^trivela\.com\.br$/, /^i\.ytimg\.com$/];
+const OPTIMIZED_HOSTS = [/(^|\.)glbimg\.com$/, /^trivela\.com\.br$/, /^i\.ytimg\.com$/, /^pbs\.twimg\.com$/];
 
 function isOptimizable(src: string): boolean {
   try {

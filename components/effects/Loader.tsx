@@ -21,6 +21,12 @@ const STORAGE_KEY = "vm-loader-seen";
 
 function shouldSkip(): boolean {
   if (document.documentElement.classList.contains("vm-loader-off")) return true;
+  // only for who arrives by the home: a reader who came to an article (Google, WhatsApp) and then goes to
+  // the home is already inside the site and never waits for the opening
+  try {
+    const entry = performance.getEntriesByType("navigation")[0];
+    if (entry && new URL(entry.name).pathname !== "/") return true;
+  } catch {}
   try {
     if (sessionStorage.getItem(STORAGE_KEY)) return true;
   } catch {}
@@ -113,5 +119,5 @@ export default function Loader() {
   );
 }
 
-// Runs in <head> before first paint so returning visitors never see a flash of the loader.
+// Runs at the top of the home before first paint so returning visitors never see a flash of the loader.
 export const LOADER_HEAD_SCRIPT = `try{if(sessionStorage.getItem('${STORAGE_KEY}')||matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('vm-loader-off')}catch(e){}`;
