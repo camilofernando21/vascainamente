@@ -17,6 +17,8 @@ import anthropic
 
 from x_source import fetch_x_items
 import fact_guard
+import gh_issues
+import sensitive
 import triage
 import panorama
 
@@ -404,9 +406,8 @@ Ao receber a notícia, retorne SOMENTE um JSON (sem markdown) com:
 - "seoDescription": meta description (máx 155 chars)
 - "category": uma das categorias acima, exatamente como escrita
 - "importance": número de 1 a 5, o peso da notícia para o torcedor do Vasco hoje. 5: anúncio oficial grande (contratação ou saída de peso, título, troca de técnico, decisão que muda a temporada). 4: resultado de jogo do time principal, lesão séria de titular, negociação avançada de peso. 3: prévia de jogo importante, notícia relevante do elenco ou do clube. 2: bastidores, declarações, base, feminino. 1: curiosidade, adversário, notícia lateral
-- "matchEvent": "escalacao" se for o time titular do Vasco CONFIRMADO para o jogo de hoje (escalado, time "
-confirmado; provável escalação não conta), "gol" se for um gol do jogo em andamento, "resultado" se for o placar "
-final de um jogo do time principal, ou null{duplicate_field}"""
+- "matchEvent": "escalacao" se for o time titular do Vasco CONFIRMADO para o jogo de hoje (escalado, time confirmado; provável escalação não conta), "gol" se for um gol do jogo em andamento, "resultado" se for o placar final de um jogo do time principal, ou null
+- "sensitive": true se a notícia trata de acusação, investigação, processo ou condenação criminal de uma pessoa, prisão, violência fora do lance de jogo, racismo ou outra discriminação atribuída a alguém, doping, morte, doença grave ou suicídio de alguém. false em qualquer outro caso{duplicate_field}"""
     # muda a cada execução (vídeos do canal e matérias recentes) e a cada matéria publicada (lista recente)
     changing = f"{video_prompt(videos)}{recent_prompt(recent)}".strip()
     system = [{"type": "text", "text": fixed}]
@@ -445,6 +446,7 @@ Fonte: {source}
     article["category"] = valid_category(article.get("category"))
     imp = article.get("importance")
     article["importance"] = int(imp) if isinstance(imp, (int, float)) and 1 <= int(imp) <= 5 else None
+    article["sensitive"] = article.get("sensitive") is True
     event = article.get("matchEvent")
     article["matchEvent"] = event if event in MATCH_EVENTS else None
     article["lineup"] = clean_lineup(article.get("lineup")) if article["matchEvent"] == "escalacao" and official else None
@@ -588,6 +590,8 @@ def publish(article: dict, category: str, source: str, url: str, image_url: str 
         importance_frontmatter += f'matchEvent: "{article["matchEvent"]}"\n'
     if article.get("lineup"):
         importance_frontmatter += f'lineup: {json.dumps(article["lineup"], ensure_ascii=False, separators=(",", ":"))}\n'
+    if article.get("sensitive"):
+        importance_frontmatter += "delicada: true\n"  # fora das redes automáticas (scripts/social_post.py)
     slug = f"{now.strftime('%Y-%m-%d')}-{slugify(article['title'])}"
     date = now.isoformat(timespec="seconds")  # e.g. 2026-10-10T00:36:12-03:00
 
@@ -612,6 +616,22 @@ seoDescription: "{article.get('seoDescription', '').replace('"', "'")}"
     print(f"OK {article['title']}")
     return slug
 
+def place(article: dict, item: dict) -> tuple:
+    """Põe no site a matéria já escrita e conferida: (o que aconteceu, slug)."""
+    dup = article["duplicateOf"]
+    if dup and not article["development"]:
+        if not article["update"]:
+            return "repetida", dup["slug"]
+        apply_update(dup, article["update"], item["name"], item["link"])
+        return "atualizada", dup["slug"]
+    # AI category first; keyword rules only as a fallback
+    slug = publish(article, article["category"] or classify(item["title"], item["desc"]), item["name"], item["link"], item["image"])
+    if dup:
+        # a development of a published story: its own headline, and the older article points to it
+        apply_update(dup, article["update"] or article["title"], "leia a matéria", f"/{slug}")
+    return "publicada", slug
+
+
 def main():
     cache_file = ".news_cache.json"
     cache = load_cache(cache_file)
@@ -622,6 +642,9 @@ def main():
     videos = None  # fetched once, only when there is news to process
     context = fact_guard.load_context()
     results_cache = {}  # ESPN results, fetched once and only for result articles
+    queue = sensitive.Queue()  # temas delicados esperam aprovação (scripts/sensitive.py)
+    held = 0
+    fatal = False
 
     if not os.environ.get("ANTHROPIC_API_KEY", "").strip():
         print("ERRO FATAL: ANTHROPIC_API_KEY ausente ou vazia.")
@@ -694,6 +717,17 @@ def main():
                 videos = fetch_recent_videos()
             # re-read on every item: includes what this same run has just published
             recent = load_recent_posts()
+            if sensitive.flagged(item):
+                verdict = sensitive.confirm(client, item, queue.titles(), track_usage)
+                if verdict != "livre":
+                    if verdict == "reter":
+                        queue.ask(item)
+                        held += 1
+                    else:
+                        print(f"PULADA (tema delicado que já está nos pedidos): {title[:70]}")
+                        skipped += 1
+                    cache.add(fp)
+                    continue
             decision = None
             if triage_mode != "off" and triage.applies_to(item):
                 decision = triage.decide(client, item, recent, track_usage)
@@ -727,36 +761,30 @@ def main():
                 skipped += 1
                 cache.add(fp)
                 continue
-            if article["development"]:
-                # a development of a published story: its own headline, and the older article points to it
-                cat = article["category"] or classify(title, desc)
-                new_slug = publish(article, cat, item["name"], link, item["image"])
-                apply_update(article["duplicateOf"], article["update"] or article["title"], "leia a matéria", f"/{new_slug}")
-                cache.add(fp)
-                published += 1
-                continue
-            if article["duplicateOf"]:
-                dup = article["duplicateOf"]
-                if article["update"]:
-                    apply_update(dup, article["update"], item["name"], link)
-                    updated += 1
-                else:
-                    print(f"PULADA (mesmo fato de {dup['slug']}): {title}")
-                    skipped += 1
+            repeated = article["duplicateOf"] and not article["development"] and not article["update"]
+            if article.get("sensitive") and not repeated:
+                # as palavras não pegaram, mas a escrita reconheceu o tema
+                queue.ask(item)
+                held += 1
                 cache.add(fp)
                 continue
-            # AI category first; keyword rules only as a fallback
-            cat = article["category"] or classify(title, desc)
-            publish(article, cat, item["name"], link, item["image"])
+            status, slug = place(article, item)
             cache.add(fp)
-            published += 1
+            if status == "publicada":
+                published += 1
+            elif status == "atualizada":
+                updated += 1
+            else:
+                print(f"PULADA (mesmo fato de {slug}): {title}")
+                skipped += 1
         except Exception as e:
             if is_fatal_api_error(e):
                 print(f"ERRO FATAL na API da Anthropic (autenticação, chave ou créditos): {e}")
-                sys.exit(1)
+                fatal = True
+                break
             print(f"  ERRO: {title[:60]}: {e}")
 
-    if not only_x:
+    if not only_x and not fatal:
         # o site nunca amanhece parado: sem matéria nova do dia, o robô escreve o panorama do dia
         try:
             slug = panorama.run(
@@ -776,7 +804,9 @@ def main():
     summary = usage_summary()
     if summary:
         print("\n" + summary)
-    print(f"\n{published} noticia(s) publicada(s), {updated} atualizada(s), {skipped} pulada(s) (mesmo fato ou post sem notícia), {blocked} barrada(s) na checagem de fatos.")
+    print(f"\n{published} noticia(s) publicada(s), {updated} atualizada(s), {skipped} pulada(s) (mesmo fato ou post sem notícia), {blocked} barrada(s) na checagem de fatos, {held} aguardando aprovação.")
+    if fatal and not gh_issues.available():
+        sys.exit(1)  # com o vigia ligado (scripts/robot_watch.py) quem avisa é ele: uma vez, não cem e-mails por dia
 
 if __name__ == "__main__":
     main()

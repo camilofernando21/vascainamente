@@ -242,3 +242,18 @@ Motivo: depois de um jogo ou de uma manhã parada, o robô não achava notícia 
 - Seções encurtadas (cruz 200vh, últimas 268vh, hoje 280vh, Resposta Histórica 290vh, Dinamite mais compacto): de 32 para cerca de 21 telas no computador.
 - Nenhum texto do site tem menos de 12 px (`0.75rem`). Manter esse mínimo em texto novo.
 - O Vasco foi fundado na Rua da Saúde, 293. O texto antigo dizia São Cristóvão, que é onde fica São Januário.
+
+## Proteções do robô (24/12/2026)
+
+**Por quê.** Entre 29/11 e 22/12 o robô falhou umas 100 vezes por dia (crédito da Anthropic e do X). Os e-mails de falha do GitHub chegaram, mas ficaram sem ler na aba Fóruns do Gmail.
+
+**Vigia** (`robot-watch.yml`, `scripts/robot_watch.py`). Roda depois de cada execução do robô e a cada 3 horas. Abre uma issue com o rótulo `robo-parado`, que menciona e designa o dono, quando: a API da Anthropic recusa (crédito ou chave), há 3 falhas seguidas, o robô fica 3 horas sem rodar, o X recusa a leitura (402, 401, 403) ou o site passa 36 horas sem matéria. Nunca há dois avisos iguais abertos. Fecha sozinho, e o de robô parado só fecha quando uma execução prova que a Anthropic voltou a responder ("Uso da API" no registro).
+- Sem crédito, `fetch-news.py` escreve "ERRO FATAL" no registro e termina bem (execução verde), para não mandar 100 e-mails por dia. Sem `GITHUB_TOKEN`, continua terminando com erro.
+
+**Temas delicados** (`scripts/sensitive.py`, `approve-news.yml`, `scripts/approve_news.py`). Acusação criminal, prisão, violência, discriminação, doping, morte e doença grave não saem sozinhos.
+- Palavras pegam o óbvio, o Haiku tira o falso alarme e a mesma notícia repetida, e a escrita também marca `sensitive`.
+- A notícia vira uma issue com o rótulo `aprovar`, só com título e link da fonte (o repositório é público: o texto não é escrito antes do sim). O dono comenta `sim` ou `não`, ou responde ao e-mail. Só vale comentário do dono do repositório em issue aberta pelo robô.
+- Com `sim`, a matéria passa pela checagem de fatos e sai no site com `delicada: true`. O Instagram e o X automáticos ignoram matéria com essa marca.
+- Testes: `scripts/test_sensitive.py` e `scripts/test_robot_watch.py`.
+
+**Resumo do período parado**: matéria escrita à mão, com fatos conferidos em mais de um veículo.

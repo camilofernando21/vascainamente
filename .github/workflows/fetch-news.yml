@@ -20,6 +20,7 @@ jobs:
     timeout-minutes: 15
     permissions:
       contents: write
+      issues: write            # pedidos de aprovação de temas delicados (scripts/sensitive.py)
 
     steps:
       - name: Checkout
@@ -46,6 +47,7 @@ jobs:
           # beat reporters on X: off while the secret is empty (paid API, see scripts/x_source.py)
           X_BEARER_TOKEN: ${{ secrets.X_BEARER_TOKEN }}
           X_MONTHLY_POST_LIMIT: ${{ vars.X_MONTHLY_POST_LIMIT }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           # triagem barata (modelo pequeno) antes da escrita: off, shadow (só mede) ou on (pula de verdade). Ver scripts/triage.py
           TRIAGE_MODE: shadow
         run: python scripts/fetch-news.py

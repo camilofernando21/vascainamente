@@ -82,6 +82,8 @@ def load_articles() -> list[dict]:
         meta = parse_article(path)
         if not meta:
             continue
+        if meta.get("delicada") == "true":  # aprovada para o site, mas nunca vai sozinha para as redes
+            continue
         if meta.get("slug") != path.stem:  # slug e nome do arquivo precisam bater
             continue
         try:
