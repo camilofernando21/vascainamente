@@ -15,7 +15,7 @@ import Idols from "@/components/home/Idols";
 import SiteFooter from "@/components/home/SiteFooter";
 import { getAllPosts } from "@/lib/posts";
 import { getCompetitions } from "@/lib/competitions";
-import { pickFeaturedPost, pickTodayPosts, pickYesterdayPost, toHomeItem } from "@/lib/home";
+import { pickFeaturedPost, pickSecondPost, pickTodayPosts, pickYesterdayPost, toHomeItem } from "@/lib/home";
 import { OG_DEFAULTS, SITE_DESCRIPTION } from "@/lib/site";
 import { VASCO_TV_CHANNEL_URL, getVascoTvVideos } from "@/lib/vascotv";
 import { dayLabel, factsForToday } from "@/lib/historia";
@@ -45,10 +45,14 @@ export default async function Home() {
   const posts = getAllPosts();
   const [channelVideos, competitions] = await Promise.all([getVascoTvVideos(6), getCompetitions()]);
   const historyToday = factsForToday()[0];
-  const featured = posts[0] ?? null;
   const today = pickTodayPosts(posts);
   const ofTheDay = pickFeaturedPost(posts);
-  const yesterday = pickYesterdayPost(posts, ofTheDay?.slug);
+  const second = pickSecondPost(posts, ofTheDay?.slug);
+  // each story shows up once in the top sections: the hero, the cross, yesterday's strip and the latest
+  const shown = new Set([ofTheDay?.slug, second?.slug]);
+  const yesterday = pickYesterdayPost(posts, shown);
+  shown.add(yesterday?.slug);
+  const latest = posts.filter((p) => !shown.has(p.slug)).slice(0, 4);
 
   return (
     <main className="relative min-h-screen">
@@ -60,7 +64,7 @@ export default async function Home() {
       <h1 className="sr-only">Vascainamente: notícias do Vasco da Gama</h1>
       {/* hero keeps its own box so the menu stays pinned to the hero, not to the bottom of the page */}
       <div className="relative vm-hero-wrap">
-        <NavTabs className="absolute bottom-10 left-6 z-30 hidden md:block lg:bottom-14 lg:left-12" />
+        <NavTabs className="vm-hero-nav hidden md:block" />
         {/* Instagram and X, top right of the hero (desktop and phone) */}
         <SocialLinks className="vm-social-hero" size={22} />
         {/* phones only (hidden from 768px up): categories under the logo + pinned bar, and the players */}
@@ -68,18 +72,18 @@ export default async function Home() {
           <MobileCategoryNav />
           <MobileHeroPlayer />
         </div>
-        {/* the whole hero is one big link: keep the cursor as a plain dot over it */}
-        {featured && (
+        {/* the headline's link covers the hero: keep the cursor as a plain dot over it */}
+        {ofTheDay && (
           <div data-cursor="plain">
-            <HeroSection post={featured} />
+            <HeroSection item={toHomeItem(ofTheDay)} />
           </div>
         )}
       </div>
 
       <HeadlineMarquee items={posts.slice(0, 12).map(toHomeItem)} />
-      <NewsOfTheDay item={ofTheDay ? toHomeItem(ofTheDay) : null} />
+      <NewsOfTheDay item={second ? toHomeItem(second) : null} />
       <YesterdayStrip item={yesterday ? toHomeItem(yesterday) : null} />
-      <LatestHorizontal items={posts.slice(1, 5).map(toHomeItem)} />
+      <LatestHorizontal items={latest.map(toHomeItem)} />
       <TodayCards
         items={today.items.map(toHomeItem)}
         isToday={today.isToday}

@@ -42,13 +42,10 @@ const SOURCE_SHORT: Record<string, string> = {
 export function sourceShort(source: string): string {
   const known = SOURCE_SHORT[source.trim().toLowerCase()];
   if (known) return known;
-  const initials = source
-    .split(/[\s.]+/)
-    .filter(Boolean)
-    .map((w) => w[0])
-    .join("")
-    .toUpperCase();
-  return initials.slice(0, 3) || "VM";
+  // "Ramadas (X)": the network is not part of the name
+  const words = source.replace(/\s*\(X\)\s*$/i, "").split(/[\s.]+/).filter(Boolean);
+  const initials = words.length === 1 ? words[0].slice(0, 2) : words.map((w) => w[0]).join("").slice(0, 3);
+  return initials.toUpperCase() || "VM";
 }
 
 export function toHomeItem(post: Post): HomeItem {
@@ -108,23 +105,32 @@ export function pickFeaturedPost(posts: Post[]): Post | null {
   return bestOf(pool, now);
 }
 
+// The other story that gets a big section: the best of the last 36 hours after the news of the day.
+// It is shown through the Maltese cross, so a story with a photo weighs more here.
+export function pickSecondPost(posts: Post[], firstSlug?: string): Post | null {
+  const now = Date.now();
+  const rest = posts.filter((p) => p.slug !== firstSlug);
+  const recent = rest.filter((p) => now - new Date(p.date).getTime() <= 36 * 60 * 60 * 1000);
+  return bestOf(recent.length ? recent : rest.slice(0, 10), now, 1);
+}
+
 // "Ontem em destaque": the most important story of the previous calendar day (Brasília),
-// never the one already shown as the news of the day.
-export function pickYesterdayPost(posts: Post[], excludeSlug?: string): Post | null {
+// never one already shown above.
+export function pickYesterdayPost(posts: Post[], exclude: Set<string | undefined>): Post | null {
   const now = Date.now();
   const yesterday = spDay(new Date(now - DAY_MS));
-  const pool = posts.filter((p) => spDay(new Date(p.date)) === yesterday && p.slug !== excludeSlug);
+  const pool = posts.filter((p) => spDay(new Date(p.date)) === yesterday && !exclude.has(p.slug));
   return bestOf(pool, now);
 }
 
-function bestOf(pool: Post[], now: number): Post | null {
+function bestOf(pool: Post[], now: number, photoWeight = 0.3): Post | null {
   let best: Post | null = null;
   let bestScore = -Infinity;
   for (const p of pool) {
     // a photo makes the section; the newest wins a tie (pool is sorted newest first)
     // and fresher news weighs a little more
     const hoursAgo = (now - new Date(p.date).getTime()) / 3_600_000;
-    const score = importanceOf(p) + (coverPhoto(p) ? 0.3 : 0) - hoursAgo / 24;
+    const score = importanceOf(p) + (coverPhoto(p) ? photoWeight : 0) - hoursAgo / 24;
     if (score > bestScore) {
       best = p;
       bestScore = score;

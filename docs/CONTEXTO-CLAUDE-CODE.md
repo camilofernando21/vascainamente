@@ -235,3 +235,10 @@ Motivo: depois de um jogo ou de uma manhã parada, o robô não achava notícia 
 - Satori novo: `boxSizing: "border-box"` no quadro das imagens (`lib/og.tsx`), senão o rodapé sai da imagem.
 - Granulado: desenhado uma vez e movido por animação CSS, em vez de redesenhar a tela a cada quadro. No teste, uso do processador com a página parada caiu de 12% para 1%.
 - Conferência usada: as duas versões lado a lado, 713 endereços comparados (texto, links, metadados, dados estruturados, redirecionamentos) e as imagens geradas.
+
+## Página inicial nova (24/12/2026)
+- Primeira tela: a notícia do dia em letra grande (`HeroSection.tsx`), com o torcedor, os escudos sobre o ano de 1898 e a frase. O link do título cobre a tela inteira. Título longo diminui de tamanho sozinho (`is-medium`, `is-long`), nunca é cortado. O menu virou uma linha no pé da tela.
+- A seção da Cruz de Malta mostra a segunda melhor notícia ("Também em destaque", `pickSecondPost`), com preferência por matéria com foto. Nenhuma matéria se repete entre o topo, a cruz, "Ontem em destaque" e as últimas.
+- Seções encurtadas (cruz 200vh, últimas 268vh, hoje 280vh, Resposta Histórica 290vh, Dinamite mais compacto): de 32 para cerca de 21 telas no computador.
+- Nenhum texto do site tem menos de 12 px (`0.75rem`). Manter esse mínimo em texto novo.
+- O Vasco foi fundado na Rua da Saúde, 293. O texto antigo dizia São Cristóvão, que é onde fica São Januário.
