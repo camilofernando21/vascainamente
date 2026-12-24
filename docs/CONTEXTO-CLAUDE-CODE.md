@@ -254,6 +254,7 @@ Motivo: depois de um jogo ou de uma manhã parada, o robô não achava notícia 
 - Palavras pegam o óbvio, o Haiku tira o falso alarme e a mesma notícia repetida, e a escrita também marca `sensitive`.
 - A notícia vira uma issue com o rótulo `aprovar`, só com título e link da fonte (o repositório é público: o texto não é escrito antes do sim). O dono comenta `sim` ou `não`, ou responde ao e-mail. Só vale comentário do dono do repositório em issue aberta pelo robô.
 - Com `sim`, a matéria passa pela checagem de fatos e sai no site com `delicada: true`. O Instagram e o X automáticos ignoram matéria com essa marca.
+- Para testar o aviso no celular: workflow "Test Alert (manual)", que abre um pedido sem notícia.
 - Testes: `scripts/test_sensitive.py` e `scripts/test_robot_watch.py`.
 
 **Resumo do período parado**: matéria escrita à mão, com fatos conferidos em mais de um veículo.

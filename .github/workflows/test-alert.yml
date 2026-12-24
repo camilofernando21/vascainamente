@@ -1,0 +1,32 @@
+name: Test Alert (manual)
+
+# Abre um pedido de aprovação de TESTE, para conferir se o aviso chega ao celular e se a resposta funciona.
+# Não leva dados de notícia: mesmo respondendo "sim", nada é publicado. Roda à mão ou quando este arquivo muda.
+on:
+  workflow_dispatch:
+  push:
+    branches: [master]
+    paths: ['.github/workflows/test-alert.yml']
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+      issues: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Open the test request
+        working-directory: scripts
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python3 - <<'PY'
+          import gh_issues, sensitive
+          body = ("Este é só um teste do aviso no celular. Não existe notícia nenhuma aqui e nada vai para o site.\n\n"
+                  "**Comente aqui:** `não`\n\nO robô deve responder em 1 ou 2 minutos e fechar este pedido.")
+          print(gh_issues.create("TESTE: responda não", body, sensitive.LABEL)["html_url"])
+          PY
