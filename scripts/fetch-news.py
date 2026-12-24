@@ -761,7 +761,7 @@ def main():
         try:
             slug = panorama.run(
                 client, datetime.now(SP_TZ), context, ask_panorama, panorama_facts, strip_dashes,
-                publish, usage=track_usage,
+                publish, usage=track_usage, state_file=panorama.STATE_FILE,
             )
             if slug:
                 print(f"PANORAMA publicado: {slug}")

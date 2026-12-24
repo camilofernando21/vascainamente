@@ -228,5 +228,15 @@ class Revisao(unittest.TestCase):
         self.assertTrue(panorama.parse_review("sem dúvida tudo certo\nVEREDITO: OK")[0])
 
 
+class TetoDeTentativas(unittest.TestCase):
+    def test_espera_e_teto_do_dia(self):
+        with tempfile.TemporaryDirectory() as pasta:
+            estado = Path(pasta) / "estado.json"
+            inicio = AGORA.replace(hour=7, minute=0)
+            resultados = [panorama.take_attempt(estado, inicio + timedelta(hours=h)) for h in (0, 0.25, 3, 6, 9)]
+            self.assertEqual(resultados, [True, False, True, True, False])
+            self.assertTrue(panorama.take_attempt(estado, inicio + timedelta(days=1)))
+
+
 if __name__ == "__main__":
     unittest.main()

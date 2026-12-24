@@ -1,3 +1,3 @@
 {
-  "ignoreCommand": "git diff --quiet HEAD^ HEAD -- . ':(exclude).news_cache.json' ':(exclude).x_state.json' ':(exclude).social_state.json' ':(exclude).instagram_state.json'"
+  "ignoreCommand": "git diff --quiet HEAD^ HEAD -- . ':(exclude).news_cache.json' ':(exclude).x_state.json' ':(exclude).panorama_state.json' ':(exclude).social_state.json' ':(exclude).instagram_state.json'"
 }

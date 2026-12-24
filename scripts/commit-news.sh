@@ -3,7 +3,7 @@
 # junta as duas versões em vez de falhar: a notícia desta rodada nunca se perde num conflito.
 set -u
 
-git add content/noticias/ .news_cache.json $(ls .x_state.json 2>/dev/null)
+git add content/noticias/ .news_cache.json $(ls .x_state.json .panorama_state.json 2>/dev/null)
 git diff --staged --quiet && exit 0
 git commit -q -m "feat(news): $(date +'%d/%m %H:%M') — novas notícias do Vasco"
 

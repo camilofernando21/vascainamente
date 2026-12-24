@@ -14,6 +14,7 @@ Segurança, porque este texto sai sem revisão humana:
 Só biblioteca padrão; o cliente da API e as funções do robô chegam por parâmetro. Testes: scripts/test_panorama.py
 """
 
+import json
 import re
 from datetime import datetime
 from pathlib import Path
@@ -29,6 +30,9 @@ MAX_SOURCES = 10
 REVIEW_MODEL = "claude-sonnet-4-6"  # a segunda leitura é só uma por dia: vale o modelo que erra menos
 MIN_SOURCES = 3         # com menos matéria que isso, não há panorama a escrever
 BODY_CHARS = 500
+STATE_FILE = Path(".panorama_state.json")
+MAX_RUNS_PER_DAY = 3    # cada tentativa barrada custa dinheiro na API: sem teto, o robô repete a cada 15 min
+RETRY_HOURS = 3         # espera entre uma tentativa e outra, para haver chance de chegar matéria nova
 SOURCE_NAME = "Vascainamente"
 SOURCE_URL = "https://www.vascainamente.com.br"
 EXCLUDED_EVENTS = ("escalacao", "gol")  # só valem na hora do jogo
@@ -85,6 +89,21 @@ def posted_today(candidates: list, now: datetime) -> bool:
 def needed(candidates: list, now: datetime) -> bool:
     """Só depois das 7h, e só se o site ainda não publicou nada hoje (o panorama também conta como matéria do dia)."""
     return now.hour >= START_HOUR and not posted_today(candidates, now)
+
+
+def take_attempt(path: Path, now: datetime) -> bool:
+    """Registra uma tentativa do dia. Devolve False se já bateu o teto ou se a última foi há pouco."""
+    try:
+        state = json.loads(path.read_text(encoding="utf-8"))
+        runs = [datetime.fromisoformat(t) for t in state["tentativas"]]
+    except Exception:
+        runs = []
+    runs = [t for t in runs if t.date() == now.date()]
+    if len(runs) >= MAX_RUNS_PER_DAY or (runs and (now - runs[-1]).total_seconds() < RETRY_HOURS * 3600):
+        return False
+    runs.append(now)
+    path.write_text(json.dumps({"tentativas": [t.isoformat(timespec="seconds") for t in runs]}), encoding="utf-8")
+    return True
 
 
 def pick_sources(candidates: list) -> list:
@@ -166,7 +185,7 @@ def see_also(sources: list) -> str:
 
 
 def run(client, now: datetime, context: dict, ask_model, check_facts, strip_dashes, publish, usage=None,
-        news_dir: Path = NEWS_DIR):
+        news_dir: Path = NEWS_DIR, state_file: Path | None = None):
     """Publica o panorama se for o caso. Devolve o slug publicado ou None. `ask_model(client, prompt)` devolve o JSON
     já lido; `check_facts(texts, source_text)` devolve a lista de problemas; `publish(article, source_text_sources)` grava."""
     candidates = load_candidates(now, news_dir)
@@ -175,6 +194,8 @@ def run(client, now: datetime, context: dict, ask_model, check_facts, strip_dash
     sources = pick_sources(candidates)
     if len(sources) < MIN_SOURCES:
         print(f"Panorama: só {len(sources)} matéria(s) nas últimas {WINDOW_HOURS}h, pouco para um panorama")
+        return None
+    if state_file is not None and not take_attempt(state_file, now):
         return None
 
     reference = sources_text(sources, now)
