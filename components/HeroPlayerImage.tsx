@@ -23,7 +23,7 @@ export default function HeroPlayerImage({
   }, [intervalMs]);
 
   return (
-    <div className={cn("relative overflow-hidden", className)}>
+    <div className={cn("overflow-hidden", className)}>
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img
         key={index}

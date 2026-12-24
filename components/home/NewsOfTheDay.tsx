@@ -6,7 +6,7 @@ import NewsCover from "@/components/NewsCover";
 import NewsImage from "@/components/NewsImage";
 import type { HomeItem } from "@/lib/home";
 
-// The news of the day seen through the Cruz de Malta: the photo shows inside the cross,
+// The second story of the day (the first one opens the site, in the hero) seen through the Cruz de Malta: the photo shows inside the cross,
 // the cross grows with the scroll until the photo fills the screen, then the headline rises over it.
 const OPEN_END = 0.62; // photo fills the screen
 const TEXT_AT = 0.66; // headline rises
@@ -94,10 +94,10 @@ export default function NewsOfTheDay({ item }: { item: HomeItem | null }) {
   if (!item) return null;
 
   return (
-    <section id="vm-goal" className="vm-day" ref={sectionRef} aria-label="A notícia do dia">
+    <section id="vm-goal" className="vm-day" ref={sectionRef} aria-label="Também em destaque">
       <div id="vm-goal-sticky">
         <div className="vm-day-intro" ref={introRef} aria-hidden="true">
-          <p className="vm-label vm-day-kicker">A notícia do dia</p>
+          <p className="vm-label vm-day-kicker">Também em destaque</p>
           <p className="vm-court-label">{item.dateFull}</p>
         </div>
 
@@ -115,7 +115,7 @@ export default function NewsOfTheDay({ item }: { item: HomeItem | null }) {
 
         <div className="vm-day-panel" ref={panelRef}>
           <p className="vm-label vm-day-eyebrow">
-            A notícia do dia{item.source ? ` · ${item.source}` : ""}
+            Também em destaque{item.source ? ` · ${item.source}` : ""}
           </p>
           <h2 className="vm-day-title">
             <Link href={`/${item.slug}`}>{item.title}</Link>

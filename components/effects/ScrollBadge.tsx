@@ -19,8 +19,13 @@ export default function ScrollBadge({ stopAtId = "vm-goal" }: { stopAtId?: strin
     let gone = false;
     let following = false;
     let initialized = false;
-    let mouseX = 0;
-    let mouseY = 0;
+    // until the mouse moves there is nothing to follow: bottom center, not the corner of the screen
+    let mouseX = window.innerWidth / 2 + BADGE_W;
+    let mouseY = window.innerHeight - 110;
+    if (!("ontouchstart" in window)) {
+      badge.style.left = mouseX - BADGE_W + "px";
+      badge.style.top = mouseY - BADGE_W + "px";
+    }
     let ticking = false;
 
     const cursor = () => document.getElementById("custom-cursor");

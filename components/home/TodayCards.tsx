@@ -13,11 +13,11 @@ const SLOTS: { style: React.CSSProperties; rot: number }[] = [
   { style: { top: "12%", left: "10%" }, rot: -2 },
   { style: { top: "14%", left: "36%" }, rot: 1.5 },
   { style: { top: "8%", right: "20%" }, rot: -1 },
-  { style: { top: "42%", left: "10%" }, rot: 2 },
-  { style: { top: "38%", left: "40%" }, rot: -1.5 },
+  { style: { top: "39%", left: "10%" }, rot: 2 },
+  { style: { top: "37%", left: "40%" }, rot: -1.5 },
   { style: { top: "35%", right: "15%" }, rot: 1 },
-  { style: { top: "65%", left: "12%" }, rot: -2.5 },
-  { style: { top: "62%", right: "22%" }, rot: 2 },
+  { style: { top: "70%", left: "12%" }, rot: -2.5 },
+  { style: { top: "66%", right: "17%" }, rot: 2 },
   { style: { top: "72%", left: "35%" }, rot: -1 },
 ];
 
