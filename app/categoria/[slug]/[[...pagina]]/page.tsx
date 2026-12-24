@@ -54,8 +54,8 @@ function resolve(params: Params) {
   return { category: params.slug, page, posts, totalPages };
 }
 
-export function generateMetadata({ params }: { params: Params }): Metadata {
-  const data = resolve(params);
+export async function generateMetadata({ params }: { params: Promise<Params> }): Promise<Metadata> {
+  const data = resolve(await params);
   if (!data) return {};
   const name = CATEGORY_NAMES[data.category];
   const title = data.page > 1 ? `${name}, página ${data.page}` : name;
@@ -71,8 +71,8 @@ export function generateMetadata({ params }: { params: Params }): Metadata {
   };
 }
 
-export default function CategoryPage({ params }: { params: Params }) {
-  const data = resolve(params);
+export default async function CategoryPage({ params }: { params: Promise<Params> }) {
+  const data = resolve(await params);
   if (!data) notFound();
   const { category, page, posts, totalPages } = data;
   const items = posts.slice((page - 1) * PER_PAGE, page * PER_PAGE).map(toHomeItem);

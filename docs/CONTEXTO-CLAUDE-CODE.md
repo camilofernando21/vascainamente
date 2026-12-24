@@ -138,7 +138,6 @@ Motivo: a política do AdSense trata texto reescrito com pouca mudança como có
 - Conferir o status do sitemap no Search Console em 1 ou 2 dias contados do envio, feito em 12/10/2026 (ou seja, entre 13 e 14/10/2026). Hoje mostra "Não foi possível buscar".
 - Entregar o kit de marca ao Cobalt (usuário do X já definido: @Vascainamente). O kit de marca foi gerado fora do repositório e ainda será entregue ao Cobalt.
 - Decidir sobre o canal do WhatsApp e sobre afiliados e monetização (ver os achados acima).
-- Atualizar o Next 14 para o 16, como tarefa própria (os avisos de segurança do 14.2.35 só se resolvem assim).
 - Vercel Pro, se houver anúncios (a Hobby é para uso não comercial).
 - Central do Jogo (placar ao vivo, escalações e eventos): precisa do API-Football Pro (cerca de US$ 19 por mês). Decisão adiada. A chave do plano grátis está na Vercel e no `.env.local` como `API_FOOTBALL_KEY` (o plano grátis só libera temporadas de 2022 a 2024).
 - Opcional: ImprovMX Premium ou SMTP gratuito com DKIM do domínio, se o Outlook mandar as respostas do contato@ para o spam.
@@ -229,3 +228,10 @@ Motivo: depois de um jogo ou de uma manhã parada, o robô não achava notícia 
 - Jogo que muda de dia muda de endereço: o endereço antigo redireciona (`movedMatch`).
 - Foto da notícia do dia: imagem de post de setorista no X não é usada (costuma ser print de documento); entra a capa do site (`coverPhoto` em `lib/home.ts`). Só o perfil oficial do Vasco vale.
 - A abertura (loader) só aparece para quem entra pela página inicial. "Clube" entrou no menu e no rodapé.
+
+## Next.js 15.5 e React 19 (24/12/2026)
+- Next 14.2.35 para 15.5.31, React 18 para 19, satori 0.10 para 0.67. `npm audit`: 0 avisos (eram 5 grupos, um crítico). `overrides.postcss` no `package.json` força a versão corrigida dentro do Next.
+- Mudanças de código: `params` agora é uma promessa (`await params`) em páginas, metadados e rotas; `serverExternalPackages` e `outputFileTracingIncludes` saíram de `experimental`; `robots.txt` é `force-static`.
+- Satori novo: `boxSizing: "border-box"` no quadro das imagens (`lib/og.tsx`), senão o rodapé sai da imagem.
+- Granulado: desenhado uma vez e movido por animação CSS, em vez de redesenhar a tela a cada quadro. No teste, uso do processador com a página parada caiu de 12% para 1%.
+- Conferência usada: as duas versões lado a lado, 713 endereços comparados (texto, links, metadados, dados estruturados, redirecionamentos) e as imagens geradas.

@@ -28,9 +28,9 @@ export async function generateStaticParams() {
 export async function generateMetadata({
   params,
 }: {
-  params: { slug: string };
+  params: Promise<{ slug: string }>;
 }): Promise<Metadata> {
-  const post = getPostBySlug(params.slug);
+  const post = getPostBySlug((await params).slug);
   if (!post) return {};
   const title = post.seoTitle || post.title;
   const description = post.seoDescription || post.excerpt;
@@ -56,9 +56,9 @@ export async function generateMetadata({
 export default async function ArticlePage({
   params,
 }: {
-  params: { slug: string };
+  params: Promise<{ slug: string }>;
 }) {
-  const post = getPostBySlug(params.slug);
+  const post = getPostBySlug((await params).slug);
   if (!post) notFound();
 
   const contentHtml = await markdownToHtml(post.content);

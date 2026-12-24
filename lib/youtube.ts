@@ -4,7 +4,7 @@ export { YT_ORIGIN, ytCommand, ytEmbedUrl, ytWatchUrl } from "@/lib/youtube-url"
 
 // Commands sent before the player is ready are silently dropped, so we register as a
 // listener on load and wait for the player's own "onReady"/"initialDelivery" message.
-export function useYouTubeReady(iframeRef: RefObject<HTMLIFrameElement>, active: boolean) {
+export function useYouTubeReady(iframeRef: RefObject<HTMLIFrameElement | null>, active: boolean) {
   const [ready, setReady] = useState(false);
 
   useEffect(() => {
@@ -35,7 +35,7 @@ export function useYouTubeReady(iframeRef: RefObject<HTMLIFrameElement>, active:
 
 // True once the element comes within one screen of the viewport (rootMargin 100%), and stays true.
 // Never true with prefers-reduced-motion: no video is loaded at all in that case.
-export function useNearViewport(ref: RefObject<HTMLElement>): boolean {
+export function useNearViewport(ref: RefObject<HTMLElement | null>): boolean {
   const [near, setNear] = useState(false);
   useEffect(() => {
     const el = ref.current;
@@ -57,7 +57,7 @@ export function useNearViewport(ref: RefObject<HTMLElement>): boolean {
 }
 
 // Tracks whether the element is actually on screen (used to pause / resume playback).
-export function useInViewport(ref: RefObject<HTMLElement>, enabled: boolean): boolean {
+export function useInViewport(ref: RefObject<HTMLElement | null>, enabled: boolean): boolean {
   const [inView, setInView] = useState(false);
   useEffect(() => {
     const el = ref.current;

@@ -8,8 +8,8 @@ export const size = { width: 1200, height: 630 };
 export const contentType = "image/jpeg";
 export const alt = "Vascainamente";
 
-export default async function Image({ params }: { params: { slug: string } }) {
-  const post = getPostBySlug(params.slug);
+export default async function Image({ params }: { params: Promise<{ slug: string }> }) {
+  const post = getPostBySlug((await params).slug);
   return articleImage(
     post
       ? {

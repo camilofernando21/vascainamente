@@ -84,6 +84,7 @@ function Frame({
           justifyContent: "space-between",
           width: "100%",
           height: "100%",
+          boxSizing: "border-box", // the padding stays inside the image
           padding,
         }}
       >

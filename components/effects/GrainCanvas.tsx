@@ -2,7 +2,9 @@
 
 import { useEffect, useRef } from "react";
 
-// Ported from Bam83's grain loop (requestAnimationFrame), drawn at half resolution and stretched by CSS.
+// Film grain over the whole site. The noise is drawn once (half resolution, stretched by CSS) and a CSS animation
+// moves it around in steps, which looks alive at no cost. Redrawing every pixel on every frame, as before, kept
+// phones busy the whole visit.
 export default function GrainCanvas() {
   const ref = useRef<HTMLCanvasElement>(null);
 
@@ -11,18 +13,16 @@ export default function GrainCanvas() {
     const ctx = canvas?.getContext("2d");
     if (!canvas || !ctx) return;
 
-    let image: ImageData | null = null;
-    let pixels: Uint32Array | null = null;
-
-    function resize() {
-      canvas!.width = Math.ceil(window.innerWidth / 2);
-      canvas!.height = Math.ceil(window.innerHeight / 2);
-      image = ctx!.createImageData(canvas!.width, canvas!.height);
-      pixels = new Uint32Array(image.data.buffer);
-    }
-
-    function drawGrain() {
-      if (!image || !pixels) return;
+    function draw() {
+      const width = Math.ceil((window.innerWidth * 1.2) / 2);
+      const height = Math.ceil((window.innerHeight * 1.2) / 2);
+      // the address bar of phones resizes the window while scrolling: keep the drawing if it still covers
+      if (width <= canvas!.width && height <= canvas!.height && canvas!.dataset.drawn) return;
+      canvas!.width = width;
+      canvas!.height = height;
+      canvas!.dataset.drawn = "1";
+      const image = ctx!.createImageData(width, height);
+      const pixels = new Uint32Array(image.data.buffer);
       for (let i = 0; i < pixels.length; i++) {
         const v = (Math.random() * 255) | 0;
         pixels[i] = 0xff000000 | (v << 16) | (v << 8) | v;
@@ -30,27 +30,9 @@ export default function GrainCanvas() {
       ctx!.putImageData(image, 0, 0);
     }
 
-    const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    let raf = 0;
-    function loop() {
-      drawGrain();
-      raf = requestAnimationFrame(loop);
-    }
-
-    function onResize() {
-      resize();
-      if (reduced) drawGrain();
-    }
-
-    resize();
-    if (reduced) drawGrain();
-    else loop();
-    window.addEventListener("resize", onResize);
-
-    return () => {
-      cancelAnimationFrame(raf);
-      window.removeEventListener("resize", onResize);
-    };
+    draw();
+    window.addEventListener("resize", draw);
+    return () => window.removeEventListener("resize", draw);
   }, []);
 
   return <canvas id="grain-canvas" ref={ref} aria-hidden="true" />;

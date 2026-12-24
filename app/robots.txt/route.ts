@@ -1,5 +1,8 @@
 import { absoluteUrl } from "@/lib/site";
 
+// built once: route handlers are no longer static by default
+export const dynamic = "force-static";
+
 // Plain route instead of app/robots.ts: the metadata format can't point to llms.txt.
 export function GET() {
   const body = [

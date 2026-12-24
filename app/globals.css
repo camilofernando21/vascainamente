@@ -346,12 +346,31 @@ html.vm-loader-off #vm-loader {
 /* ---------- grain ---------- */
 #grain-canvas {
   position: fixed;
-  inset: 0;
-  width: 100%;
-  height: 100%;
+  top: -10%;
+  left: -10%;
+  width: 120%;
+  height: 120%;
   pointer-events: none;
   z-index: 99999;
   opacity: 0.08;
+  animation: vm-grain 0.9s steps(1) infinite;
+}
+
+/* the same noise, seen from a different spot at each step */
+@keyframes vm-grain {
+  0% { transform: translate3d(0, 0, 0); }
+  11% { transform: translate3d(-4%, 3%, 0); }
+  22% { transform: translate3d(5%, -6%, 0); }
+  33% { transform: translate3d(-7%, -2%, 0); }
+  44% { transform: translate3d(3%, 7%, 0); }
+  55% { transform: translate3d(7%, 2%, 0); }
+  66% { transform: translate3d(-2%, -7%, 0); }
+  77% { transform: translate3d(-6%, 5%, 0); }
+  88% { transform: translate3d(6%, -4%, 0); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #grain-canvas { animation: none; }
 }
 
 /* ---------- custom cursor (desktop only) ---------- */

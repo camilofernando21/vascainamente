@@ -32,6 +32,8 @@ export const metadata: Metadata = {
   openGraph: { ...OG_DEFAULTS, type: "website" },
   twitter: { card: "summary_large_image" },
   appleWebApp: { capable: true, title: "Vascainamente", statusBarStyle: "black" },
+  // Next 15 only writes the new name of this tag; older iPhones still read this one
+  other: { "apple-mobile-web-app-capable": "yes" },
 };
 
 export const viewport: Viewport = {

@@ -34,9 +34,10 @@ function title(m: MatchInfo, comp: string): string {
   return `${m.home.short} x ${m.away.short}: ${comp}, ${DAY(m.iso).slice(0, 5)}`;
 }
 
-export async function generateMetadata({ params }: { params: { slug: string } }): Promise<Metadata> {
+export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
+  const { slug } = await params;
   const refs = await getMatchRefs();
-  const ref = refs.find((r) => r.slug === params.slug);
+  const ref = refs.find((r) => r.slug === slug);
   if (!ref) return { title: "Jogo", robots: { index: false } };
   const m = ref.match;
   const t = title(m, ref.competitionShort);
@@ -211,10 +212,11 @@ function headline(scenarios: Scenario[], now: { pG6: number; pSula: number; pZ4:
 
 // ---------- the page ----------
 
-export default async function MatchPageRoute({ params }: { params: { slug: string } }) {
-  const page = await getMatchPage(params.slug);
+export default async function MatchPageRoute({ params }: { params: Promise<{ slug: string }> }) {
+  const { slug } = await params;
+  const page = await getMatchPage(slug);
   if (!page) {
-    const moved = await movedMatch(params.slug); // the game changed day, and the old address was shared
+    const moved = await movedMatch(slug); // the game changed day, and the old address was shared
     if (moved) redirect(`/jogo/${moved}`);
     notFound();
   }

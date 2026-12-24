@@ -31,13 +31,11 @@ const nextConfig = {
       ),
     ];
   },
-  experimental: {
-    // native image encoders for the generated images: loaded from node_modules, not bundled
-    serverComponentsExternalPackages: ["@resvg/resvg-js", "sharp"],
-    // generated images and on-demand pages read these from disk at request time
-    outputFileTracingIncludes: {
-      "/**": ["./content/**", "./assets/**"],
-    },
+  // native image encoders for the generated images: loaded from node_modules, not bundled
+  serverExternalPackages: ["@resvg/resvg-js", "sharp"],
+  // generated images and on-demand pages read these from disk at request time
+  outputFileTracingIncludes: {
+    "/**": ["./content/**", "./assets/**"],
   },
 };
 
