@@ -5,6 +5,7 @@ import feedparser
 import json
 import hashlib
 import html
+import urllib.request
 import re
 import os
 import sys
@@ -151,6 +152,30 @@ def published_before(entry, since: str) -> bool:
     """Sem data também conta como antiga: melhor perder uma do que publicar notícia velha."""
     t = entry.get("published_parsed") or entry.get("updated_parsed")
     return not t or calendar.timegm(t) < datetime.fromisoformat(since).timestamp()
+
+def fetch_page(url: str) -> str:
+    agent = "Mozilla/5.0 (compatible; VascainamenteBot/1.0; +https://www.vascainamente.com.br)"
+    request = urllib.request.Request(url, headers={"User-Agent": agent})
+    with urllib.request.urlopen(request, timeout=15) as response:
+        return response.read(3_000_000).decode("utf-8", "ignore")
+
+def club_photo(url: str) -> tuple:
+    """(foto, crédito) da matéria, só quando o crédito é do próprio Vasco. Foto de agência (Getty, AFP),
+    de outro clube ou captura de tela fica de fora, e o site usa a capa dele."""
+    try:
+        page = re.sub(r"(?is)<(script|style)[^>]*>.*?</\1>", " ", raw := fetch_page(url))
+        image = (re.search(r'property=["\']og:image["\'][^>]*?content=["\'](https://[^"\']+)', raw)
+                 or re.search(r'content=["\'](https://[^"\']+)["\'][^>]*?property=["\']og:image["\']', raw))
+        text = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", page)))
+        # só o primeiro "Foto:" da página, que é o da imagem principal
+        first = re.search(r"Foto\s*:", text)
+        credit = first and re.match(
+            r"Foto\s*:\s*([^|/:]{2,40}/\s?(?:CR )?Vasco(?: da Gama)?)(?![\w])(?!\s?TV\b)", text[first.start():])
+        if image and credit and "reprodu" not in credit.group(1).lower():
+            return image.group(1), credit.group(1).strip()
+    except Exception as e:  # sem foto a matéria sai do mesmo jeito
+        print(f"  Foto: não consegui ler a página ({type(e).__name__})")
+    return "", ""
 
 def fingerprint(title: str) -> str:
     return hashlib.md5(title.lower().strip().encode()).hexdigest()[:12]
@@ -615,7 +640,7 @@ def apply_update(post: dict, update: str, source: str, url: str):
     path.write_text(front + body.rstrip("\n") + note, encoding="utf-8")
     print(f"ATUALIZADA {post['slug']}: {update}")
 
-def publish(article: dict, category: str, source: str, url: str, image_url: str = ""):
+def publish(article: dict, category: str, source: str, url: str, image_url: str = "", image_credit: str = ""):
     now = datetime.now(SP_TZ)
     video_frontmatter = (
         f'videoId: "{article["videoId"]}"\nvideoSource: "Vasco TV"\n' if article.get("videoId") else ""
@@ -628,6 +653,8 @@ def publish(article: dict, category: str, source: str, url: str, image_url: str 
     if article.get("sensitive"):
         importance_frontmatter += "delicada: true\n"  # fora das redes automáticas (scripts/social_post.py)
     slug = f"{now.strftime('%Y-%m-%d')}-{slugify(article['title'])}"
+    safe_credit = image_credit.replace('"', "'").replace("\\", "")
+    credit_frontmatter = f'imageCredit: "{safe_credit}"\n' if image_url and image_credit else ""
     date = now.isoformat(timespec="seconds")  # e.g. 2026-10-10T00:36:12-03:00
 
     content = f"""---
@@ -638,7 +665,7 @@ category: "{category}"
 {importance_frontmatter}source: "{source}"
 sourceUrl: "{url}"
 imageUrl: "{image_url}"
-excerpt: "{article['excerpt'].replace('"', "'")}"
+{credit_frontmatter}excerpt: "{article['excerpt'].replace('"', "'")}"
 seoTitle: "{article.get('seoTitle', article['title']).replace('"', "'")}"
 seoDescription: "{article.get('seoDescription', '').replace('"', "'")}"
 {video_frontmatter}---
@@ -660,7 +687,8 @@ def place(article: dict, item: dict) -> tuple:
         apply_update(dup, article["update"], item["name"], item["link"])
         return "atualizada", dup["slug"]
     # AI category first; keyword rules only as a fallback
-    slug = publish(article, article["category"] or classify(item["title"], item["desc"]), item["name"], item["link"], item["image"])
+    image, credit = club_photo(item["link"]) if item.get("third_party") else (item["image"], "")
+    slug = publish(article, article["category"] or classify(item["title"], item["desc"]), item["name"], item["link"], image, credit)
     if dup:
         # a development of a published story: its own headline, and the older article points to it
         apply_update(dup, article["update"] or article["title"], "leia a matéria", f"/{slug}")
@@ -723,7 +751,8 @@ def main():
                     "third_party": src.get("third_party", False),
                     "no_development": src.get("no_development", False),
                     "link": entry.get("link", ""),
-                    "image": extract_image(entry),
+                    # veículo de terceiros: a foto só entra depois, em place(), se o crédito for do Vasco
+                    "image": "" if src.get("third_party") else extract_image(entry),
                     "from_x": False,
                 })
             feeds_seen.append((src["name"], len(entries), matched))

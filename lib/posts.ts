@@ -24,6 +24,7 @@ export interface PostMeta {
   source: string;
   sourceUrl: string;
   imageUrl: string;
+  imageCredit?: string;
   excerpt: string;
   seoTitle: string;
   seoDescription: string;
@@ -93,6 +94,7 @@ function readPostFile(slug: string): Post {
     source: data.source ?? "",
     sourceUrl: data.sourceUrl ?? "",
     imageUrl: data.imageUrl ?? "",
+    imageCredit: typeof data.imageCredit === "string" && data.imageCredit ? data.imageCredit : undefined,
     excerpt: data.excerpt ?? "",
     seoTitle: data.seoTitle ?? data.title ?? "",
     seoDescription: data.seoDescription ?? data.excerpt ?? "",

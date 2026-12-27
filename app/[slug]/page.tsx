@@ -150,6 +150,7 @@ export default async function ArticlePage({
                 ))}
               {post.source && <span aria-hidden="true"> · </span>}
               {readingTime(post.content)} min de leitura
+              {post.imageCredit && <span> · Foto: {post.imageCredit}</span>}
             </p>
           </header>
 

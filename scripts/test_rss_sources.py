@@ -23,6 +23,21 @@ class RssSources(unittest.TestCase):
         self.assertFalse(fn.published_before(at(19), since))
         self.assertTrue(fn.published_before({}, since))
 
+    def photo(self, caption):
+        page = ('<meta property="og:image" content="https://x.com/f.jpg">'
+                f'<script>"Foto: Outro/Vasco"</script><figcaption>{caption}</figcaption><p>O Vasco.</p>')
+        original, fn.fetch_page = fn.fetch_page, lambda url: page
+        try:
+            return fn.club_photo("https://x.com/materia")
+        finally:
+            fn.fetch_page = original
+
+    def test_only_photos_credited_to_the_club_are_used(self):
+        self.assertEqual(self.photo("Foto: Matheus Lima/Vasco"), ("https://x.com/f.jpg", "Matheus Lima/Vasco"))
+        for caption in ("Foto: Wagner Meier/Getty Images", "Foto: Reprodução/ Vasco TV", "Foto: Divulgação/Internacional",
+                        "sem crédito"):
+            self.assertEqual(self.photo(caption), ("", ""), caption)
+
 
 if __name__ == "__main__":
     unittest.main()
