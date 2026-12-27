@@ -267,3 +267,4 @@ Motivo: depois de um jogo ou de uma manhã parada, o robô não achava notícia 
 - Conferir por volta de 03/01/2027: se a Tupi trouxe algo que o ge não trouxe (se não, desligar) e quanto o gasto da API subiu.
 - Descartadas: Vasco Notícias e NetVasco (agregadores; crédito errado e rumor como fato).
 - O ramo `teste-feeds` foi usado em testes e pode ser apagado no GitHub (a exclusão por aqui é recusada).
+- Fotos (27/12, pedido do Camilo): de qualquer site, só entra foto com crédito do próprio Vasco na matéria de origem (`club_photo`), com o nome exibido na página (`imageCredit`). Do X, só o perfil oficial. O resto usa a capa do site. Num teste com 12 matérias do ge, só 1 teria foto. As matérias antigas continuam com as fotos que já tinham (pendente decidir).

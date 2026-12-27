@@ -38,6 +38,10 @@ class RssSources(unittest.TestCase):
                         "sem crédito"):
             self.assertEqual(self.photo(caption), ("", ""), caption)
 
+    def test_x_photos_only_from_the_official_profile(self):
+        self.assertEqual(fn.photo_for({"from_x": True, "official": True, "image": "u"}), ("u", ""))
+        self.assertEqual(fn.photo_for({"from_x": True, "image": "u"}), ("", ""))
+
 
 if __name__ == "__main__":
     unittest.main()

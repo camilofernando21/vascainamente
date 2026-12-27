@@ -678,6 +678,12 @@ seoDescription: "{article.get('seoDescription', '').replace('"', "'")}"
     print(f"OK {article['title']}")
     return slug
 
+def photo_for(item: dict) -> tuple:
+    """(foto, crédito) que pode ir ao site. De outros sites, só foto creditada ao Vasco; do X, só a do perfil oficial."""
+    if item.get("from_x"):
+        return (item["image"], "") if item.get("official") else ("", "")
+    return club_photo(item["link"])
+
 def place(article: dict, item: dict) -> tuple:
     """Põe no site a matéria já escrita e conferida: (o que aconteceu, slug)."""
     dup = article["duplicateOf"]
@@ -687,7 +693,7 @@ def place(article: dict, item: dict) -> tuple:
         apply_update(dup, article["update"], item["name"], item["link"])
         return "atualizada", dup["slug"]
     # AI category first; keyword rules only as a fallback
-    image, credit = club_photo(item["link"]) if item.get("third_party") else (item["image"], "")
+    image, credit = photo_for(item)
     slug = publish(article, article["category"] or classify(item["title"], item["desc"]), item["name"], item["link"], image, credit)
     if dup:
         # a development of a published story: its own headline, and the older article points to it
@@ -751,8 +757,8 @@ def main():
                     "third_party": src.get("third_party", False),
                     "no_development": src.get("no_development", False),
                     "link": entry.get("link", ""),
-                    # veículo de terceiros: a foto só entra depois, em place(), se o crédito for do Vasco
-                    "image": "" if src.get("third_party") else extract_image(entry),
+                    # a foto só entra depois, em place(), se o crédito na matéria for do Vasco
+                    "image": "",
                     "from_x": False,
                 })
             feeds_seen.append((src["name"], len(entries), matched))
