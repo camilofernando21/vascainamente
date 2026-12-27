@@ -81,9 +81,10 @@ export default async function Home() {
       </div>
 
       <HeadlineMarquee items={posts.slice(0, 12).map(toHomeItem)} />
+      {/* what just came out sits right under the hero: the site must look up to date at first scroll */}
+      <LatestHorizontal items={latest.map(toHomeItem)} />
       <NewsOfTheDay item={second ? toHomeItem(second) : null} />
       <YesterdayStrip item={yesterday ? toHomeItem(yesterday) : null} />
-      <LatestHorizontal items={latest.map(toHomeItem)} />
       <TodayCards
         items={today.items.map(toHomeItem)}
         isToday={today.isToday}

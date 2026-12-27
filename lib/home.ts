@@ -105,13 +105,18 @@ export function pickFeaturedPost(posts: Post[]): Post | null {
   return bestOf(pool, now);
 }
 
-// The other story that gets a big section: the best of the last 36 hours after the news of the day.
-// It is shown through the Maltese cross, so a story with a photo weighs more here.
+// The other story that gets a big section, shown through the Maltese cross (so a photo weighs more here).
+// It is from today whenever today has another story; the newest one is left to "latest", right under the
+// hero. Only with nothing else from today does it reach back 36 hours.
 export function pickSecondPost(posts: Post[], firstSlug?: string): Post | null {
   const now = Date.now();
+  const today = spDay(new Date(now));
   const rest = posts.filter((p) => p.slug !== firstSlug);
+  const ofToday = rest.filter((p) => spDay(new Date(p.date)) === today);
   const recent = rest.filter((p) => now - new Date(p.date).getTime() <= 36 * 60 * 60 * 1000);
-  return bestOf(recent.length ? recent : rest.slice(0, 10), now, 1);
+  // posts come newest first, so ofToday[0] is the newest
+  const pool = ofToday.length > 1 ? ofToday.slice(1) : ofToday.length ? ofToday : recent.length ? recent : rest.slice(0, 10);
+  return bestOf(pool, now, 1);
 }
 
 // "Ontem em destaque": the most important story of the previous calendar day (Brasília),
