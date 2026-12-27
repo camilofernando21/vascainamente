@@ -34,7 +34,7 @@ def materia(pasta: Path, nome: str, quando: datetime, titulo: str, importancia=3
     extra = f'matchEvent: "{evento}"\n' if evento else ""
     (pasta / f"{nome}.md").write_text(
         f'---\ntitle: "{titulo}"\nslug: "{nome}"\ndate: "{quando.isoformat(timespec="seconds")}"\ncategory: "clube"\n'
-        f'importance: {importancia}\n{extra}source: "{fonte}"\nsourceUrl: "https://x"\nimageUrl: "{imagem}"\n'
+        f'importance: {importancia}\n{extra}source: "{fonte}"\nsourceUrl: "https://x"\nimageUrl: "{imagem}"\nimageCredit: "{"Foto/Vasco" if imagem else ""}"\n'
         f'excerpt: "Resumo de {titulo}."\n---\n\nCorpo de {titulo}. O jogo foi na quarta-feira.\n',
         encoding="utf-8",
     )
@@ -132,7 +132,7 @@ class Fluxo(unittest.TestCase):
             prompts.append(prompt)
             return dict(artigo or ARTIGO)
 
-        def publish(article, category, source, url, image):
+        def publish(article, category, source, url, image, credit=""):
             self.publicadas.append((article, category, source, url, image))
             return "slug-do-panorama"
 

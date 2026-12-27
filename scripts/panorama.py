@@ -38,7 +38,7 @@ SOURCE_URL = "https://www.vascainamente.com.br"
 EXCLUDED_EVENTS = ("escalacao", "gol")  # só valem na hora do jogo
 WEEKDAYS = ["segunda-feira", "terça-feira", "quarta-feira", "quinta-feira", "sexta-feira", "sábado", "domingo"]
 
-FIELD = re.compile(r'^(title|slug|date|excerpt|matchEvent|imageUrl|source|importance):\s*"?(.*?)"?\s*$', re.MULTILINE)
+FIELD = re.compile(r'^(title|slug|date|excerpt|matchEvent|imageUrl|imageCredit|source|importance):\s*"?(.*?)"?\s*$', re.MULTILINE)
 
 
 def day_label(when: datetime, now: datetime) -> str:
@@ -74,6 +74,7 @@ def load_candidates(now: datetime, news_dir: Path = NEWS_DIR) -> list:
             "body": body[:BODY_CHARS],
             "event": (fields.get("matchEvent") or "").strip(),
             "image": fields.get("imageUrl", "").strip(),
+            "credit": fields.get("imageCredit", "").strip(),
             "source": fields.get("source", ""),
             "importance": importance,
             "when": when,
@@ -242,5 +243,6 @@ def run(client, now: datetime, context: dict, ask_model, check_facts, strip_dash
     article["body"] = article["body"].rstrip() + see_also(sources)
     article["importance"] = 3
     article["matchEvent"] = None
-    image = next((s["image"] for s in sources if s["image"]), "")
-    return publish(article, "clube", SOURCE_NAME, SOURCE_URL, image)
+    # só reaproveita foto que já tem crédito do Vasco (matérias antigas podem ter foto de agência)
+    photo = next((s for s in sources if s["image"] and s.get("credit")), {})
+    return publish(article, "clube", SOURCE_NAME, SOURCE_URL, photo.get("image", ""), photo.get("credit", ""))
