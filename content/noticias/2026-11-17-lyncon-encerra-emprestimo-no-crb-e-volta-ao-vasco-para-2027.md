@@ -6,7 +6,7 @@ category: "elenco"
 importance: 2
 source: "GE.Globo"
 sourceUrl: "https://ge.globo.com/al/futebol/noticia/2026/11/17/zagueiro-lyncon-volta-ao-vasco-e-se-despede-de-alagoas-levarei-o-crb-no-meu-coracao.ghtml"
-imageUrl: "https://s2-ge.glbimg.com/rUQOnHIoDLS_e-1rGrGfV0ZRLv4=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/C/b/7D9JQgTguQgnAmxMC4AA/55424570945-3d799afc16-k.jpg"
+imageUrl: ""
 excerpt: "O zagueiro de 21 anos disputou a última partida pelo CRB no empate com o Ceará, pela Série B, e se despediu do clube nas redes sociais nesta terça-feira. Com 23 jogos, um gol e uma assistência pelo Galo, Lyncon retorna ao Vasco após o clube não aceitar a renovação do empréstimo. O defensor vai tentar conquistar espaço no elenco cruz-maltino em 2027."
 seoTitle: "Lyncon volta ao Vasco após empréstimo no CRB"
 seoDescription: "Zagueiro de 21 anos encerra passagem pelo CRB com 23 jogos e retorna ao Vasco para 2027 após clube não aceitar renovação do empréstimo."

@@ -6,7 +6,7 @@ category: "resultado"
 importance: 2
 source: "GE.Globo"
 sourceUrl: "https://ge.globo.com/rs/futebol/times/internacional/noticia/2026/11/04/maripan-e-expulso-em-confusao-no-banco-e-desfalca-o-inter-contra-o-vasco-veja-videos.ghtml"
-imageUrl: "https://s2-ge.glbimg.com/fI5XENQbX36m7sNq-x7DK5kbGtA=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/A/h/O0ZCToTWyGQAHyXBmAUA/maripan-expulso.jfif"
+imageUrl: ""
 excerpt: "O zagueiro Maripán, do Internacional, foi expulso com cartão vermelho direto após se envolver em uma briga no banco durante vitória sobre o Coritiba. Com a suspensão automática, ele está fora do próximo jogo do Inter, que é justamente contra o Vasco, em São Januário."
 seoTitle: "Maripán é expulso e desfalca o Inter contra o Vasco"
 seoDescription: "Zagueiro do Internacional leva cartão vermelho em confusão no banco e está suspenso para o jogo contra o Vasco em São Januário."

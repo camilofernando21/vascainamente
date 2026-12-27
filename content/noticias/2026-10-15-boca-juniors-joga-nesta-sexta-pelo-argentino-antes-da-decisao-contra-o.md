@@ -6,7 +6,7 @@ category: "resultado"
 importance: 1
 source: "GE.Globo"
 sourceUrl: "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/10/15/boca-joga-nesta-sexta-e-corre-para-ter-paredes-e-velasco-contra-o-vasco-veja-onde-assistir-e-horario.ghtml"
-imageUrl: "https://s2-ge.glbimg.com/ChCpnPuRISeQNPgvOaTA8MUoYYw=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/R/0/9DhApAQ2qVasIC5EJhTw/2026-09-09t004001z-1233276118-up1em9901unf1-rtrmadp-3-soccer-sudamericana-boc-sao.jpg"
+imageUrl: ""
 excerpt: "O Boca Juniors enfrenta o Talleres nesta sexta-feira, às 21h30, na Bombonera, pelo Torneio Clausura. O duelo é o último do clube argentino antes da semifinal de volta da Copa Sul-Americana contra o Vasco, marcada para terça-feira no Maracanã. Leandro Paredes e Alan Velasco são dúvidas para o confronto decisivo."
 seoTitle: "Boca joga nesta sexta; Paredes e Velasco são dúvidas contra o Vasco"
 seoDescription: "Boca enfrenta o Talleres nesta sexta pelo Clausura antes da semifinal de volta da Sul-Americana. Paredes e Velasco são dúvidas para encarar o Vasco no Maracanã."

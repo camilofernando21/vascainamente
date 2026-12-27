@@ -6,7 +6,7 @@ category: "elenco"
 importance: 3
 source: "GE.Globo"
 sourceUrl: "https://ge.globo.com/gato-mestre/noticia/2026/12/22/vasco-reduz-lesoes-e-e-o-segundo-time-da-serie-a-com-menos-baixas-medicas-em-2026-veja-balanco.ghtml"
-imageUrl: "https://s2-ge.glbimg.com/f8P1xDVCwMi4UtOxPm4rbgM8jug=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/k/N/PTQ4ehTZyTVR2iBJay6A/gettyimages-2276747380.jpg"
+imageUrl: ""
 excerpt: "O Vasco encerra 2026 como o segundo clube da Série A com menor número de baixas médicas, com 22 lesões registradas ao longo da temporada. O resultado representa uma redução de 12% em relação a 2025, quando o clube somou 25 desfalques por questões clínicas. Carlos Cuesta foi o principal desfalque, e lesões no pé foram o problema mais recorrente."
 seoTitle: "Vasco é 2º com menos lesões na Série A em 2026"
 seoDescription: "Com 22 baixas médicas, o Vasco foi o segundo clube da Série A com menos lesões em 2026, redução de 12% em relação à temporada anterior."

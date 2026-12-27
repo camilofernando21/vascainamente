@@ -6,7 +6,7 @@ category: "clube"
 importance: 4
 source: "Ramadas (X)"
 sourceUrl: "https://x.com/pabloramadas/status/2117988719005257978"
-imageUrl: "https://pbs.twimg.com/media/HWSbg3IWQAA8dun.jpg"
+imageUrl: ""
 excerpt: "O setorista Ramadas informou que Anderson Daronco e Rodrigo D'Alonso, responsável pelo VAR no jogo entre Palmeiras e Vasco, foram suspensos pela CBF. A punição vem após a atuação dos dois na partida da semifinal da Copa do Brasil."
 seoTitle: "CBF suspende Daronco e árbitro do VAR de Palmeiras x Vasco"
 seoDescription: "Segundo o setorista Ramadas, Anderson Daronco e Rodrigo D'Alonso, do VAR, foram suspensos pela CBF após a semifinal da Copa do Brasil."

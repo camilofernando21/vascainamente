@@ -6,7 +6,7 @@ category: "resultado"
 importance: 3
 source: "GE.Globo"
 sourceUrl: "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/10/18/paredes-e-relacionado-pelo-boca-para-semifinal-da-sul-americana-contra-o-vasco.ghtml"
-imageUrl: "https://s2-ge.glbimg.com/JKH0t9HnT3GiWHghKn988GrqQmA=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/4/X/yirISGTkmMSd5TfZhe4A/2026-08-11t232622z-2000473388-up1em8b1t3vop-rtrmadp-3-soccer-sudamericana-boc-rec.jpg"
+imageUrl: ""
 excerpt: "O volante Leandro Paredes, em recuperação de problema muscular, foi incluído na delegação do Boca Juniors para a viagem ao Rio de Janeiro. O capitão argentino desfalcou o Boca na derrota por 1 a 0 na Bombonera e seguirá tratamento no Brasil para tentar estar disponível na terça-feira. A presença do campeão mundial de 2022 é incerta, mas o Boca não abre mão de tê-lo perto."
 seoTitle: "Paredes é relacionado pelo Boca para jogo contra o Vasco"
 seoDescription: "Capitão do Boca Juniors, Leandro Paredes foi relacionado para viajar ao Rio e tentará jogar contra o Vasco na semifinal da Sul-Americana no Maracanã."

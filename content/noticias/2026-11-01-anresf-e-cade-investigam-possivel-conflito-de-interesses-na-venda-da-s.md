@@ -6,7 +6,7 @@ category: "clube"
 importance: 3
 source: "GE.Globo"
 sourceUrl: "https://ge.globo.com/futebol/times/vasco/noticia/2026/11/01/veja-como-esta-a-investigacao-que-apura-um-possivel-conflito-de-interesses-entre-vasco-e-palmeiras.ghtml"
-imageUrl: "https://s2-ge.glbimg.com/ZFFLoNZoFWDDLviz13r0sTzyF84=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/A/i/Pttl1qTt6dNE0La1Xdig/lamacchia-leila-palmeiras-vasco.png"
+imageUrl: ""
 excerpt: "A Anresf analisa se há conflito de interesses na venda da SAF do Vasco para Marcos Lamacchia, enteado da presidente do Palmeiras, Leila Pereira. O Cade investiga separadamente possível ato de concentração. Vasco e Lamacchia têm confiança na aprovação, e a decisão deve sair até dezembro."
 seoTitle: "Anresf e Cade investigam venda da SAF do Vasco"
 seoDescription: "Anresf analisa conflito de interesses na venda da SAF do Vasco a Lamacchia, enteado de Leila Pereira. Cade investiga ato de concentração. Decisão até dezembro."

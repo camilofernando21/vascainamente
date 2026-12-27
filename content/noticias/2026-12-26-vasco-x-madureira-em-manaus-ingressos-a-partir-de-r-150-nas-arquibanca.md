@@ -6,7 +6,7 @@ category: "resultado"
 importance: 3
 source: "GE.Globo"
 sourceUrl: "https://ge.globo.com/am/futebol/noticia/2026/12/26/vasco-tera-ingressos-a-partir-de-r-150-para-jogo-contra-o-madureira-em-manaus.ghtml"
-imageUrl: "https://s2-ge.glbimg.com/puXWrCDMS4IQe-3z7xTszD4PQqM=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2025/s/s/Io7ew5Rz2hNWvmaf2fOQ/whatsapp-image-2025-01-23-at-22.26.58.jpeg"
+imageUrl: ""
 excerpt: "O Vasco divulgou os valores dos ingressos para a estreia na temporada 2027, diante do Madureira, na Arena da Amazônia. As arquibancadas terão entradas a partir de R$ 150 (meia-entrada ou meia solidária). Os preços dos setores VIP e camarotes ainda não foram definidos."
 seoTitle: "Ingressos Vasco x Madureira em Manaus a partir de R$ 150"
 seoDescription: "Vasco divulga preços dos ingressos para o jogo contra o Madureira na Arena da Amazônia. Arquibancadas a partir de R$ 150 na meia-entrada."

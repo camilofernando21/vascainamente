@@ -6,7 +6,7 @@ category: "clube"
 importance: 4
 source: "GE.Globo"
 sourceUrl: "https://ge.globo.com/futebol/times/vasco/noticia/2026/11/27/de-reforcos-a-estrutura-vasco-preve-mais-de-r-500-milhoes-investidos-em-2027.ghtml"
-imageUrl: "https://s2-ge.glbimg.com/FlcY0LWbTgGAUdYBezug_3T76B4=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/c/D/OZWEqlQPqA38fPmCqAcQ/agif26082921373170.jpg"
+imageUrl: ""
 excerpt: "A Almirante Participações estima aportes que podem chegar a R$ 600 milhões no próximo ano. O valor engloba contratações, pagamento de contas, Recuperação Judicial e obras, com ênfase na estrutura das categorias de base. No futebol principal, o contrato obriga investimento mínimo de R$ 100 milhões, mas a expectativa interna é que Marcos Lamacchia supere esse teto."
 seoTitle: "Vasco prevê mais de R$ 500 mi investidos em 2027"
 seoDescription: "Almirante Participações estima aportes entre R$ 500 mi e R$ 600 mi para 2027, cobrindo reforços, infraestrutura, base e Recuperação Judicial."

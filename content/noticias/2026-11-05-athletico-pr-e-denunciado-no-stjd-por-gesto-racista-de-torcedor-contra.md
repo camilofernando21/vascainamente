@@ -6,7 +6,7 @@ category: "clube"
 importance: 4
 source: "GE.Globo"
 sourceUrl: "https://ge.globo.com/futebol/times/vasco/noticia/2026/11/05/athletico-pr-e-denunciado-no-stjd-por-gesto-racista-de-torcedor-contra-atletas-do-vasco.ghtml"
-imageUrl: "https://s2-ge.glbimg.com/Tq5pBzqxkJ-qyMHuXb8RI2xrOmM=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/A/A/ARTUk8Q0GLR3BnH4d4AA/agif26110421074187.jpg"
+imageUrl: ""
 excerpt: "A Procuradoria de Justiça Desportiva denunciou o Athletico-PR por gestos racistas praticados por um torcedor contra atletas do Vasco após a vitória cruz-maltina por 3 a 1 na Arena da Baixada. O julgamento na 5ª Comissão Disciplinar do STJD está marcado para segunda-feira, dia 9 de novembro, às 10h. As punições previstas incluem multa, perda de mando de campo e perda de pontos no Brasileirão."
 seoTitle: "Athletico-PR denunciado no STJD por racismo contra o Vasco"
 seoDescription: "Procuradoria denuncia o Athletico-PR no STJD por gesto racista de torcedor contra jogadores do Vasco. Julgamento é dia 9 de novembro."

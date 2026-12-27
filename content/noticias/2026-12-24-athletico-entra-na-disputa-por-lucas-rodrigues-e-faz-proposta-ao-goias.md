@@ -6,7 +6,7 @@ category: "transferencia"
 importance: 4
 source: "GE.Globo"
 sourceUrl: "https://ge.globo.com/pr/futebol/times/athletico-pr/noticia/2026/12/24/athletico-faz-proposta-pelo-volante-lucas-rodrigues-e-aguarda-definicao-entre-goias-e-vasco.ghtml"
-imageUrl: "https://s2-ge.glbimg.com/nsRhXPwxYp-n1yXaaH9Q4eWN-zw=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/k/E/dD67njSvW0ts4mdeTQFw/hvbsfcbw8aa6fzp.jpg"
+imageUrl: ""
 excerpt: "O Athletico apresentou proposta oficial pelo volante Lucas Rodrigues, promessa de 19 anos do Goiás, e aguarda a definição da negociação com o Vasco. A oferta do clube paranaense é semelhante à do Cruz-Maltino. O Goiás exige garantias bancárias do Vasco, o que gerou um entrave nas tratativas."
 seoTitle: "Athletico faz proposta por Lucas Rodrigues do Goiás"
 seoDescription: "Athletico apresentou proposta por Lucas Rodrigues, de 19 anos, e entra na disputa com o Vasco pelo volante do Goiás. Goiás exige garantias bancárias do Cruz-Maltino."

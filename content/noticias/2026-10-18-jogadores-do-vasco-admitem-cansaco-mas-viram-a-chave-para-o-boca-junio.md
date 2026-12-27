@@ -6,7 +6,7 @@ category: "resultado"
 importance: 2
 source: "GE.Globo"
 sourceUrl: "https://ge.globo.com/futebol/times/vasco/noticia/2026/10/18/jogadores-do-vasco-admitem-cansaco-em-sequencia-mas-viram-chave-para-duelo-contra-o-boca.ghtml"
-imageUrl: "https://s2-ge.glbimg.com/bOnfGEmKN3sfE78G7QeyLmGNGrc=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/w/b/kmfZE6QCiyrcRuinOKbw/rib4983.jpg"
+imageUrl: ""
 excerpt: "Após a derrota por 1 a 0 para o São Paulo, Thiago Mendes, Bruno Duarte e Paulo Henrique reconheceram o desgaste físico e mental da sequência de jogos. Os três, porém, pediram foco imediato na semifinal de volta da Copa Sul-Americana, na terça-feira, no Maracanã."
 seoTitle: "Vasco: jogadores admitem cansaço e focam no Boca"
 seoDescription: "Thiago Mendes, Bruno Duarte e Paulo Henrique reconhecem desgaste após derrota para o São Paulo e viram a chave para a decisão contra o Boca Juniors."

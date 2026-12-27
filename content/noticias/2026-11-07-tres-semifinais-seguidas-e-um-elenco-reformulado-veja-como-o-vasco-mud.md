@@ -6,7 +6,7 @@ category: "resultado"
 importance: 3
 source: "GE.Globo"
 sourceUrl: "https://ge.globo.com/futebol/times/vasco/noticia/2026/11/07/raio-x-mostra-reformulacao-do-vasco-nas-tres-semifinais-seguidas-da-copa-do-brasil-compare-os-times.ghtml"
-imageUrl: "https://s2-ge.glbimg.com/mDEaowMZ-3kADmTxTLIbiVM2Amk=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/b/D/KNij9KQ2KGIZszRluAvQ/mdj8704.jpg"
+imageUrl: ""
 excerpt: "Pelo terceiro ano consecutivo, o Vasco chega à semifinal da Copa do Brasil. Entre as formações de 2024, 2025 e 2026, apenas Léo Jardim, Paulo Henrique, Puma Rodríguez e Lucas Piton resistiram como pilares. O meio-campo e o ataque foram os setores mais transformados no período."
 seoTitle: "Como o Vasco mudou nas três semifinais da Copa do Brasil"
 seoDescription: "Veja como o Vasco se transformou em 2024, 2025 e 2026 nas semifinais da Copa do Brasil: quem ficou, quem saiu e quem chegou ao elenco."

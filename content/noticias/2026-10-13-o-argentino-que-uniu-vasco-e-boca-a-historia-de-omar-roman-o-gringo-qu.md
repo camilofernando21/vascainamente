@@ -6,7 +6,7 @@ category: "clube"
 importance: 2
 source: "GE.Globo"
 sourceUrl: "https://ge.globo.com/futebol/times/vasco/noticia/2026/10/13/a-historia-de-gringo-como-um-argentino-radicado-no-rio-criou-a-amizade-entre-boca-e-vasco.ghtml"
-imageUrl: "https://s2-ge.glbimg.com/GGC_JV4rT2jw3oR4ZVWukNavuOo=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/J/S/LacChAQWmBXFhHFEp0CA/whatsapp-image-2026-10-11-at-17.40.14.v5.jpg"
+imageUrl: ""
 excerpt: "Omar Román nasceu em Buenos Aires, foi morar no Rio nos anos 1980 e se apaixonou pelo Vasco após conhecer Roberto Dinamite. A amizade que ele construiu entre as torcidas dos dois clubes atravessou décadas e chega ao auge na semifinal da Sul-Americana. Seu filho Diego, que torce para os dois times, vai à Bombonera com a delegação vascaína dividido entre duas paixões."
 seoTitle: "Omar Román, o argentino que uniu Vasco e Boca por 40 anos"
 seoDescription: "A história de Omar Román, o 'Gringo' que saiu de Buenos Aires, se apaixonou pelo Vasco e criou uma amizade de 40 anos entre as torcidas dos dois clubes."

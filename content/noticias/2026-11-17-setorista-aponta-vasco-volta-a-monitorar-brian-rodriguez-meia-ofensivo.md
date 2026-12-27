@@ -6,7 +6,7 @@ category: "transferencia"
 importance: 2
 source: "LÉO LACERDA NTV (X)"
 sourceUrl: "https://x.com/leolacerdantv/status/2122694875325792719"
-imageUrl: "https://pbs.twimg.com/media/HXVTMcdWQAA_qNc.jpg"
+imageUrl: ""
 excerpt: "Segundo o setorista Léo Lacerda, do NTV, o Vasco voltou a olhar com atenção para Brian Rodríguez, que atualmente defende o América do México. O jogador uruguaio já esteve ligado ao clube em outras janelas de transferência."
 seoTitle: "Vasco monitora Brian Rodríguez, do América-MEX"
 seoDescription: "Setorista Léo Lacerda aponta que o Vasco voltou a olhar para Brian Rodríguez, meia-ofensivo uruguaio do América do México."

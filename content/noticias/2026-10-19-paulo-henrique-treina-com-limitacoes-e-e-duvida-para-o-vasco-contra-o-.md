@@ -6,7 +6,7 @@ category: "elenco"
 importance: 3
 source: "GE.Globo"
 sourceUrl: "https://ge.globo.com/futebol/times/vasco/noticia/2026/10/19/escalacao-do-vasco-paulo-henrique-treina-mas-e-duvida-para-comecar-o-jogo-contra-o-boca-juniors.ghtml"
-imageUrl: "https://s2-ge.glbimg.com/J6KOl0PY7o4i9-UziolLkMP7QYE=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/N/r/VmOBcxTz2tUskdkJKKgQ/dur-0114.jpg"
+imageUrl: ""
 excerpt: "O lateral-direito sentiu dores no abdômen e na costela após sair no intervalo do jogo contra o São Paulo e não tem presença garantida para a semifinal de volta da Sul-Americana. O departamento médico fará um teste horas antes do duelo no Maracanã. Caso não tenha condições de ser titular, Puma Rodríguez assume a posição."
 seoTitle: "Paulo Henrique é dúvida no Vasco contra o Boca Juniors"
 seoDescription: "Lateral treinou com limitações e passa por avaliação médica antes do jogo desta terça no Maracanã. Puma Rodríguez é o substituto imediato."

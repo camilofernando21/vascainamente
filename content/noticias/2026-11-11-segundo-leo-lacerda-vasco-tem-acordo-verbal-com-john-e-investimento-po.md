@@ -6,7 +6,7 @@ category: "transferencia"
 importance: 4
 source: "LÉO LACERDA NTV (X)"
 sourceUrl: "https://x.com/leolacerdantv/status/2120537715443740727"
-imageUrl: "https://pbs.twimg.com/media/HW2ojRDXcAADDim.png"
+imageUrl: ""
 excerpt: "O setorista Léo Lacerda, da NTV, apurou que o Vasco já tem um acordo verbal com o goleiro John, apalavrado com o clube. A negociação pelo goleiro gira em torno de 5 milhões de euros. Paralelamente, a compra de Cuiabano também está na conta, e o investimento total pode chegar a 15 milhões de euros."
 seoTitle: "Vasco tem acordo verbal com John, diz Léo Lacerda"
 seoDescription: "Segundo o setorista Léo Lacerda, Vasco tem acordo verbal com o goleiro John por cerca de 5 milhões de euros. Com Cuiabano na conta, investimento pode chegar a 15 milhões."

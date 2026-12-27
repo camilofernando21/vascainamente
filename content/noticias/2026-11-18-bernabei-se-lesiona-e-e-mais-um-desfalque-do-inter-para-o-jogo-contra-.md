@@ -6,7 +6,7 @@ category: "resultado"
 importance: 3
 source: "GE.Globo"
 sourceUrl: "https://ge.globo.com/rs/futebol/times/internacional/noticia/2026/11/18/bernabei-nao-viaja-e-inter-chega-ao-rio-com-novidades-para-enfrentar-o-vasco-veja-relacionados.ghtml"
-imageUrl: "https://s2-ge.glbimg.com/ptZOJODi6tjc5xFGaBFllbJ0FAs=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/B/B/erbAUnSGGLYBxRcGR2rQ/55609932414-35894c4c83-k.jpg"
+imageUrl: ""
 excerpt: "O lateral-esquerdo argentino sofreu entorse no joelho direito e está fora dos próximos compromissos. Thiago Maia também não viajou ao Rio por desconforto muscular. Por outro lado, o Inter recuperou Anthoni, Sanabria e Alan Patrick."
 seoTitle: "Bernabei se lesiona e desfalca o Inter contra o Vasco"
 seoDescription: "Lateral-esquerdo argentino tem entorse no joelho e fica fora. Thiago Maia também não viaja. Inter recupera Anthoni, Sanabria e Alan Patrick para São Januário."

@@ -6,7 +6,7 @@ category: "transferencia"
 importance: 3
 source: "Ramadas (X)"
 sourceUrl: "https://x.com/pabloramadas/status/2135740889137852847"
-imageUrl: "https://pbs.twimg.com/media/HaOtBJGXIAEDcgv.jpg"
+imageUrl: ""
 excerpt: "Segundo o setorista Ramadas, o Vasco mantém Nino como grande desejo da diretoria para reforçar o setor defensivo. Mesmo diante dos altos valores exigidos pelo clube russo, o Cruz-Maltino ainda não desistiu da negociação."
 seoTitle: "Nino segue como alvo do Vasco na zaga, diz setorista"
 seoDescription: "Segundo o setorista Ramadas, o Vasco mantém Nino como principal alvo para reforçar a zaga, mesmo diante dos altos valores exigidos pelo clube russo."

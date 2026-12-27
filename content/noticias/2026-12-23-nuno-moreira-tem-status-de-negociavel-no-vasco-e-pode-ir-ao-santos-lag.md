@@ -6,7 +6,7 @@ category: "transferencia"
 importance: 4
 source: "GE.Globo"
 sourceUrl: "https://ge.globo.com/futebol/times/vasco/noticia/2026/12/22/um-ano-depois-de-gol-em-final-nuno-moreira-e-tratado-como-negociavel-e-deve-deixar-o-vasco.ghtml"
-imageUrl: "https://s2-ge.glbimg.com/PEH2O_zk17pV1ZP_WYv3Le74q0I=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2025/r/v/cJqySYSBWQ9jQQtqfttQ/dur-8806.jpg"
+imageUrl: ""
 excerpt: "Um ano após marcar na final da Copa do Brasil, Nuno Moreira perdeu espaço no Vasco em 2026 e é tratado pela diretoria como negociável. Há conversas em andamento com o Santos Laguna, do México, e o clube não se opõe à transferência. O negócio pode chegar a 4 milhões de euros contando metas e bônus."
 seoTitle: "Nuno Moreira é negociável e pode ir ao Santos Laguna"
 seoDescription: "Um ano após gol na final da Copa do Brasil, Nuno Moreira é tratado como negociável pelo Vasco. Santos Laguna negocia transferência por até 4 mi de euros."

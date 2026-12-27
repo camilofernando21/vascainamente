@@ -6,7 +6,7 @@ category: "transferencia"
 importance: 3
 source: "LÉO LACERDA NTV (X)"
 sourceUrl: "https://x.com/leolacerdantv/status/2119137902458220865"
-imageUrl: "https://pbs.twimg.com/media/HWivwaBXUAAGb4W.jpg"
+imageUrl: ""
 excerpt: "O setorista Léo Lacerda, da NTV, apurou que o atacante colombiano Andrés Gómez está no radar de dois clubes europeus. Bournemouth, da Inglaterra, e Bayer Leverkusen, da Alemanha, avaliam o jogador. A informação é exclusiva do setorista."
 seoTitle: "Bournemouth e Leverkusen têm interesse em Andrés Gómez"
 seoDescription: "Segundo o setorista Léo Lacerda, da NTV, Bournemouth e Bayer Leverkusen avaliam o atacante colombiano Andrés Gómez, destaque do Vasco em 2026."

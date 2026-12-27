@@ -6,7 +6,7 @@ category: "transferencia"
 importance: 3
 source: "GE.Globo"
 sourceUrl: "https://ge.globo.com/futebol/times/vasco/noticia/2026/11/02/vasco-tem-negociacoes-para-contratar-lucas-rodrigues-joia-do-goias.ghtml"
-imageUrl: "https://s2-ge.glbimg.com/S6VUyj_yq87-xIidoGdiCfILYvY=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/m/g/MBwu9MSVitM99dWUBVRQ/lucas-rodrigues-brasil-sub-20.jpeg"
+imageUrl: ""
 excerpt: "O Vasco iniciou negociações para contratar Lucas Rodrigues, jogador do Goiás de 19 anos. O clube já fez contatos com o Goiás e sinalizou com uma proposta. O departamento de futebol vascaíno enxerga o jovem como um meia completo com espaço imediato no elenco."
 seoTitle: "Vasco negocia contratação de Lucas Rodrigues, do Goiás"
 seoDescription: "Vasco fez proposta ao Goiás por Lucas Rodrigues, meia de 19 anos que é titular na Série B e convocado para a seleção brasileira sub-20."

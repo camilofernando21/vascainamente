@@ -6,7 +6,7 @@ category: "resultado"
 importance: 4
 source: "GE.Globo"
 sourceUrl: "https://ge.globo.com/futebol/times/vasco/noticia/2026/11/24/arbitro-ignora-var-e-nao-ve-todas-as-imagens-antes-de-manter-expulsao-de-robert-renan-do-vasco.ghtml"
-imageUrl: "https://s2-ge.glbimg.com/lOcnLQYDGdjzOeH-qHAx1GYMFKs=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/f/7/jGYw31RWWcVyMxGFD0Bg/whatsapp-image-2026-11-24-at-12.04.56.jpeg"
+imageUrl: ""
 excerpt: "A CBF divulgou o vídeo da revisão do VAR no lance que resultou na expulsão de Robert Renan contra o Bragantino. As imagens mostram que o árbitro Bráulio da Silva Machado deixou o monitor antes de o árbitro de vídeo terminar de apresentar os ângulos. Para a Comissão de Arbitragem da CBF, o cartão vermelho foi corretamente aplicado."
 seoTitle: "CBF revela árbitro saiu do VAR antes de ver imagens de Robert Renan"
 seoDescription: "Vídeo da CBF mostra árbitro Bráulio deixando monitor do VAR antes de ver todos os ângulos na expulsão de Robert Renan contra o Bragantino."

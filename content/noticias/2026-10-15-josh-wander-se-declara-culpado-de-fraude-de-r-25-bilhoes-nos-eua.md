@@ -6,7 +6,7 @@ category: "clube"
 importance: 3
 source: "GE.Globo"
 sourceUrl: "https://ge.globo.com/futebol/times/vasco/noticia/2026/10/15/ex-dono-da-saf-do-vasco-josh-wander-se-declara-culpado-de-fraude-de-r-25-bilhoes.ghtml"
-imageUrl: "https://s2-ge.glbimg.com/x1ieJ2TvDJLvysyDYJhcjf7TuJg=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2022/7/M/t6Wr7lS2SmLOBOhGYcWg/agif2208311916018.jpg"
+imageUrl: ""
 excerpt: "O ex-dono da SAF do Vasco e sócio-fundador da 777 Partners admitiu participação em esquema de fraude de US$ 500 milhões. A informação foi divulgada pela Procuradoria de Nova York nesta quinta-feira. Cada uma das duas acusações prevê pena máxima de 20 anos de prisão."
 seoTitle: "Josh Wander se declara culpado de fraude de R$ 2,5 bi"
 seoDescription: "Ex-dono da SAF do Vasco admitiu fraude de US$ 500 milhões nos EUA. Pena máxima é de 20 anos de prisão. Sentença será definida em março de 2027."

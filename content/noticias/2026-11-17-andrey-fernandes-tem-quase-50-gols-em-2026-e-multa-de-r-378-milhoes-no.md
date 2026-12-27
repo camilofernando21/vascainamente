@@ -6,7 +6,7 @@ category: "base"
 importance: 3
 source: "GE.Globo"
 sourceUrl: "https://ge.globo.com/futebol/times/vasco/noticia/2026/11/17/joia-do-vasco-que-fez-hat-trick-na-selecao-sub-20-tem-quase-50-gols-em-2026-e-multa-de-r-378-milhoes.ghtml"
-imageUrl: "https://s2-ge.glbimg.com/ZpjBsFzPABQkiJ-lSkUpReKcUSU=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/4/S/krKEtYTVSnmdyUtPMeOw/agif26111621164267.jpg"
+imageUrl: ""
 excerpt: "O atacante de 18 anos soma 42 gols em 49 jogos na temporada e fez hat-trick na goleada da seleção sub-20 sobre o Peru. Contratado profissionalmente no meio do ano, ele tem vínculo até 2029 e multa rescisória de 60 milhões de euros. O planejamento do Vasco é integrá-lo mais ao time principal a partir de 2027."
 seoTitle: "Andrey Fernandes: 42 gols em 2026 e multa de R$ 378 mi"
 seoDescription: "Joia do Vasco tem 42 gols em 49 jogos em 2026, multa de R$ 378 milhões e deve ganhar mais espaço no profissional em 2027."

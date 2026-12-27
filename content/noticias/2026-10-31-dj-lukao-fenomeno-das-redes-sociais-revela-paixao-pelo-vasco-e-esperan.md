@@ -6,7 +6,7 @@ category: "clube"
 importance: 1
 source: "GE.Globo"
 sourceUrl: "https://ge.globo.com/futebol/noticia/2026/10/31/dj-lukao-fenomeno-nas-redes-revela-amor-pelo-vasco-e-sonho-de-ser-campeao-da-copa-do-brasil.ghtml"
-imageUrl: "https://s2-ge.glbimg.com/U6bFhSsiAP-N4MkOqj6-FlskPA8=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/0/t/7LNS59Q5qMzRZhpay3gQ/captura-de-tela-2026-10-31-122307.png"
+imageUrl: ""
 excerpt: "Conhecido pelo bordão 'Sejam bem-vindos ao Espírito Santo', o capixaba DJ Lukão é torcedor do Vasco desde a infância e acompanha de perto a expectativa pela semifinal da Copa do Brasil. Em entrevista ao ge.globo, ele declarou que vai acreditar no clube até o final e contou como o Vasco ajudou na própria carreira musical."
 seoTitle: "DJ Lukão revela paixão pelo Vasco e sonho na Copa do Brasil"
 seoDescription: "Fenômeno das redes sociais com o bordão 'Sejam bem-vindos ao Espírito Santo', DJ Lukão é vascaíno e torce pelo clube na semifinal da Copa do Brasil."

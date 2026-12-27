@@ -6,7 +6,7 @@ category: "transferencia"
 importance: 3
 source: "GE.Globo"
 sourceUrl: "https://ge.globo.com/futebol/times/vasco/noticia/2026/11/24/vasco-monitora-outros-nomes-para-o-meio-campo-alem-de-lucas-rodrigues.ghtml"
-imageUrl: "https://s2-ge.glbimg.com/nsRhXPwxYp-n1yXaaH9Q4eWN-zw=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/k/E/dD67njSvW0ts4mdeTQFw/hvbsfcbw8aa6fzp.jpg"
+imageUrl: ""
 excerpt: "Com a permanência na Série A garantida, o Vasco busca reforçar o meio-campo para 2027. Lucas Rodrigues, do Goiás, segue no radar, mas o clube também observa outros nomes diante dos valores pedidos pelo clube goiano. Eric Ramires, do Bragantino, é um dos que aparecem na lista."
 seoTitle: "Vasco monitora meias além de Lucas Rodrigues"
 seoDescription: "Vasco avalia opções no meio-campo além de Lucas Rodrigues, do Goiás. Eric Ramires é um dos nomes observados pelo clube para reforçar o elenco em 2027."

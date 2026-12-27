@@ -6,7 +6,7 @@ category: "transferencia"
 importance: 3
 source: "LÉO LACERDA NTV (X)"
 sourceUrl: "https://x.com/leolacerdantv/status/2116356843949736020"
-imageUrl: "https://pbs.twimg.com/media/HV7PPyOWQAAlatw.jpg"
+imageUrl: ""
 excerpt: "O setorista Léo Lacerda, do NTV, informou que o Vasco não deve exercer a opção de compra do zagueiro colombiano Carlos Cuesta. O defensor foi contratado por empréstimo junto ao Galatasaray em setembro de 2025 e pode estar se despedindo do clube."
 seoTitle: "Vasco não vai comprar Cuesta, diz Léo Lacerda"
 seoDescription: "Segundo o setorista Léo Lacerda, do NTV, o Vasco não pretende exercer a opção de compra do zagueiro colombiano Carlos Cuesta, emprestado pelo Galatasaray."

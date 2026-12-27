@@ -6,7 +6,7 @@ category: "clube"
 importance: 2
 source: "GE.Globo"
 sourceUrl: "https://ge.globo.com/pr/futebol/times/athletico-pr/noticia/2026/11/06/justica-aumenta-condenacao-de-athletico-e-organizada-por-briga-com-torcida-do-vasco-em-2013.ghtml"
-imageUrl: "https://s2-ge.glbimg.com/0jnxGuaxHlZLYgS2y4___ihIPEc=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/w/z/97KbGaTVaDaoZ62AErAw/athletico-vasco-briga.jpg"
+imageUrl: ""
 excerpt: "O Tribunal de Justiça de Santa Catarina elevou a indenização por danos morais coletivos de R$ 300 mil para R$ 2 milhões, mais juros e correção monetária. A decisão atende recurso do Ministério Público de Santa Catarina, que argumentou que os valores anteriores não cumpriam funções reparatória, punitiva e pedagógica. O Athletico informou que vai recorrer no STJ."
 seoTitle: "Justiça aumenta condenação do Athletico por briga com Vasco em 2013"
 seoDescription: "TJ-SC elevou indenização de R$ 300 mil para R$ 2 milhões por danos morais coletivos após briga entre torcidas na Arena Joinville em 2013. Athletico vai recorrer."

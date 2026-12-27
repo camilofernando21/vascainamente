@@ -6,7 +6,7 @@ category: "transferencia"
 importance: 4
 source: "GE.Globo"
 sourceUrl: "https://ge.globo.com/go/futebol/noticia/2026/11/11/goias-espera-proposta-de-mais-de-r-30-milhoes-do-vasco-pelo-volante-lucas-rodrigues.ghtml"
-imageUrl: "https://s2-ge.glbimg.com/nsRhXPwxYp-n1yXaaH9Q4eWN-zw=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/k/E/dD67njSvW0ts4mdeTQFw/hvbsfcbw8aa6fzp.jpg"
+imageUrl: ""
 excerpt: "O Goiás espera uma oferta oficial do Vasco na casa de 6 milhões de euros pelo volante Lucas Rodrigues. O clube esmeraldino já recebeu uma proposta inicial de aproximadamente 3,5 milhões de euros, mas considera o valor insuficiente. As conversas esquentaram após o diretor Admar Lopes viajar a Goiânia para negociar diretamente com a diretoria do Verdão."
 seoTitle: "Goiás quer 6 mi de euros do Vasco por Lucas Rodrigues"
 seoDescription: "Goiás aguarda proposta oficial do Vasco de 6 milhões de euros por Lucas Rodrigues. Clube já recebeu oferta inicial, mas considera o valor insuficiente."

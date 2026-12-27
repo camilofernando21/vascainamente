@@ -6,7 +6,7 @@ category: "elenco"
 importance: 3
 source: "GE.Globo"
 sourceUrl: "https://ge.globo.com/futebol/times/vasco/noticia/2026/11/18/lyncon-retorna-ao-vasco-com-boa-avaliacao-e-sera-observado-por-pedro-emanuel.ghtml"
-imageUrl: "https://s2-ge.glbimg.com/lOMSyGOnLyLkae2w4wfRk5xGOk0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/0/O/7C03J6T7mcQujSLshyUA/55576369485-be95a07be9-k.jpg"
+imageUrl: ""
 excerpt: "Após o fim do empréstimo no CRB, Lyncon volta ao Vasco bem avaliado pela comissão técnica. Pedro Emanuel quer observá-lo de perto no início da próxima temporada. O clube recusou o pedido do CRB por extensão do empréstimo justamente por ter planos para o zagueiro."
 seoTitle: "Lyncon volta ao Vasco e entra nos planos de Pedro Emanuel"
 seoDescription: "Zagueiro encerra empréstimo no CRB com boa avaliação e deve receber oportunidades no Vasco já no Campeonato Carioca de 2027."

@@ -6,7 +6,7 @@ category: "transferencia"
 importance: 4
 source: "LÉO LACERDA NTV (X)"
 sourceUrl: "https://x.com/leolacerdantv/status/2125781279790833903"
-imageUrl: "https://pbs.twimg.com/media/HYBKamaWsAA9EY8.jpg"
+imageUrl: ""
 excerpt: "Segundo o setorista Léo Lacerda, do canal NTV, o Vasco está muito próximo de fechar com o meia central Jean Lucas, atualmente no Bahia. As conversas estão avançadas e o clube já teria dialogado com o jogador, seus representantes e o clube baiano."
 seoTitle: "Vasco próximo de Jean Lucas, meia do Bahia"
 seoDescription: "Segundo o setorista Léo Lacerda, Vasco está muito próximo de contratar o meia central Jean Lucas, do Bahia. Conversas estão avançadas."

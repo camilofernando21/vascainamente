@@ -6,7 +6,7 @@ category: "clube"
 importance: 2
 source: "GE.Globo"
 sourceUrl: "https://ge.globo.com/futebol/times/vasco/noticia/2026/11/19/vasco-lanca-camisa-em-homenagem-ao-dia-da-consciencia-negra-veja-fotos.ghtml"
-imageUrl: "https://s2-ge.glbimg.com/-mKFPDnmDpnmDjxE6PD2FEMFXoc=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/L/Q/MiJqojRKKqjJTNWgSYTQ/saveclip.app-907643757-18664759228030512-6640950420194058054-n-1-.jpg"
+imageUrl: ""
 excerpt: "O clube apresentou nesta quinta-feira um uniforme comemorativo em parceria com a Braziline. A peça tem cor predominantemente preta com detalhes em verde e amarelo e a cruz de malta ao centro. O modelo não é fornecido pela Nike e não será usado em campo."
 seoTitle: "Vasco lança camisa do Dia da Consciência Negra"
 seoDescription: "Vasco apresenta camisa comemorativa do Dia da Consciência Negra em parceria com a Braziline. Peça custa R$ 239,99 e não será usada em campo."

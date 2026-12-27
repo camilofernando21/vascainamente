@@ -6,7 +6,7 @@ category: "transferencia"
 importance: 3
 source: "Gustavo Tutinha (X)"
 sourceUrl: "https://x.com/gustavotutinha/status/2115467749539422322"
-imageUrl: "https://pbs.twimg.com/media/HVumKObXUAAZMhN.jpg"
+imageUrl: ""
 excerpt: "O setorista Gustavo Tutinha apurou que o Vasco mantém conversas com o zagueiro Joaquim, atualmente no Tigres, do México, visando à temporada de 2027. Com passagem pelo Santos, o defensor já esteve no radar cruz-maltino anteriormente."
 seoTitle: "Vasco tem conversas com zagueiro Joaquim, do Tigres"
 seoDescription: "Segundo o setorista Gustavo Tutinha, o Vasco mantém conversas com o zagueiro Joaquim, do Tigres (México), visando à temporada de 2027."

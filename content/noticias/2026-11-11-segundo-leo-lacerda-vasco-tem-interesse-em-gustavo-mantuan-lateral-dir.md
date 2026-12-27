@@ -6,7 +6,7 @@ category: "transferencia"
 importance: 3
 source: "LÉO LACERDA NTV (X)"
 sourceUrl: "https://x.com/leolacerdantv/status/2120694868829761608"
-imageUrl: "https://pbs.twimg.com/media/HW42pYmX0AAbUz7.jpg"
+imageUrl: ""
 excerpt: "O setorista Léo Lacerda, da NTV, apurou que o Vasco tem interesse na contratação de Gustavo Mantuan, lateral-direito brasileiro que atua no Zenit, da Rússia. O clube já realizou os primeiros contatos em busca de informações sobre o jogador."
 seoTitle: "Vasco tem interesse em Mantuan, do Zenit"
 seoDescription: "Segundo o setorista Léo Lacerda, o Vasco realizou os primeiros contatos para contratar Gustavo Mantuan, lateral-direito brasileiro do Zenit."

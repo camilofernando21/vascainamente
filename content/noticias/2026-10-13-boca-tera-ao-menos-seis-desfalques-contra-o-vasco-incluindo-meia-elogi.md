@@ -6,7 +6,7 @@ category: "resultado"
 importance: 3
 source: "GE.Globo"
 sourceUrl: "https://ge.globo.com/futebol/times/vasco/noticia/2026/10/13/contra-o-vasco-boca-tera-desfalque-de-meia-apontado-como-projeto-de-craque-por-messi.ghtml"
-imageUrl: "https://s2-ge.glbimg.com/FY7YU3gwfj0aqnRHFhfLMgS3hnY=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/o/c/eCIIORTQyVBj4Wxrjqsw/whatsapp-image-2026-10-11-at-22.32.11.v1.jpg"
+imageUrl: ""
 excerpt: "O Boca Juniors chega à Bombonera para a semifinal da Sul-Americana com uma lista extensa de ausências. Além de Paredes, o time de Arruabarrena perde Marchesín, Belmonte, Aranda, Bareiro e Velasco. O mais influente da lista é Tomás Aranda, meia de 19 anos citado por Messi como um dos talentos a acompanhar."
 seoTitle: "Boca tem seis desfalques contra o Vasco na Bombonera"
 seoDescription: "Boca Juniors enfrenta o Vasco com seis baixas confirmadas, incluindo Tomás Aranda, meia de 19 anos elogiado por Messi como projeto de craque."

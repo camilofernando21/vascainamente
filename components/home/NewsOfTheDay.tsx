@@ -107,7 +107,7 @@ export default function NewsOfTheDay({ item }: { item: HomeItem | null }) {
               // below the hero: lazy, never priority
               <NewsImage src={item.imageUrl} sizes="100vw" className="vm-day-img" />
             ) : (
-              <NewsCover label={item.category} />
+              <NewsCover label={item.category} seed={item.slug} />
             )}
           </div>
           <div className="vm-day-shade" />

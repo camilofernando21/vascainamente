@@ -6,7 +6,7 @@ category: "clube"
 importance: 1
 source: "GE.Globo"
 sourceUrl: "https://ge.globo.com/futebol/times/flamengo/noticia/2026/10/21/veja-imagens-do-gramado-do-maracana-um-dia-depois-de-vasco-x-boca-juniors.ghtml"
-imageUrl: "https://s2-ge.glbimg.com/GwYp37KDFn_CXe6Iw5WkeYkCuzc=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/R/I/aqYbbCQjuVuPiKB5ryyw/whatsapp-image-2026-10-21-at-17.25.47.jpeg"
+imageUrl: ""
 excerpt: "O ge visitou o Maracanã na tarde desta quarta-feira para verificar o estado do gramado após a partida entre Vasco e Boca Juniors. O campo passou por tratamento de recuperação logo depois do jogo, mas nenhum trabalho estava em andamento no momento da visita. O Flamengo enfrenta o Estudiantes nesta quinta, menos de 48 horas depois do fim da semifinal da Sul-Americana."
 seoTitle: "Gramado do Maracanã um dia após Vasco x Boca Juniors"
 seoDescription: "Veja como ficou o gramado do Maracanã na tarde desta quarta, um dia após a eliminação do Vasco para o Boca Juniors na Sul-Americana."

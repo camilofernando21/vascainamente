@@ -6,7 +6,7 @@ category: "elenco"
 importance: 3
 source: "GE.Globo"
 sourceUrl: "https://ge.globo.com/futebol/times/vasco/noticia/2026/10/16/colidio-treina-com-o-elenco-e-deve-reforcar-o-vasco-contra-o-sao-paulo.ghtml"
-imageUrl: "https://s2-ge.glbimg.com/tTvcbZ2ZocdguHt4ZasYeZF_jWQ=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/M/6/9fEYrZQfA9cfw5gQ5IVA/dur-0212.jpg"
+imageUrl: ""
 excerpt: "O atacante argentino deixou o jogo contra o Remo com desconforto no glúteo esquerdo, mas exames não indicaram lesão. Colidio participou do treino desta quinta-feira e a resposta do seu corpo na atividade desta sexta definirá se ele estará disponível no Morumbis."
 seoTitle: "Colidio treina e deve jogar contra o São Paulo"
 seoDescription: "Atacante argentino participou do treino desta quinta após susto contra o Remo. Exames não apontaram lesão e ele deve viajar para o Morumbis no sábado."

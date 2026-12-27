@@ -6,7 +6,7 @@ category: "clube"
 importance: 2
 source: "GE.Globo"
 sourceUrl: "https://ge.globo.com/futebol/times/vasco/noticia/2026/10/15/casaca-como-o-grito-marcante-do-vasco-voltou-a-embalar-elenco-e-torcedores-em-2026.ghtml"
-imageUrl: "https://s2-ge.glbimg.com/I1z_Nj6fdP6Z6Ppp1y7gRCQxA28=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/w/g/9DTSR7Ri2I0VZ0DU98vg/whatsapp-image-2026-10-14-at-22.58.16.jpeg"
+imageUrl: ""
 excerpt: "O grito de Casaca voltou a ecoar com força nesta temporada graças a Biro, funcionário do clube desde 2003. O roupeiro foi escolhido pelo elenco para puxar o canto após grandes vitórias, e a tradição chegou até Buenos Aires depois do triunfo na Bombonera."
 seoTitle: "Biro e o Casaca: a tradição que tomou conta do Vasco em 2026"
 seoDescription: "O roupeiro Biro virou peça central na retomada do grito de Casaca no Vasco em 2026, da Copa do Brasil até as ruas de Buenos Aires."

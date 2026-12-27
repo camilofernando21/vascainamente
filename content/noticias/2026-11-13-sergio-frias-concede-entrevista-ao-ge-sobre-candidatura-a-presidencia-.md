@@ -6,7 +6,7 @@ category: "clube"
 importance: 2
 source: "GE.Globo"
 sourceUrl: "https://ge.globo.com/futebol/times/vasco/noticia/2026/11/13/eleicao-do-vasco-ge-entrevista-o-candidato-a-presidente-sergio-frias.ghtml"
-imageUrl: "https://s2-ge.glbimg.com/VyrpEn2_VHhYKz7CK0YXErZ-bo0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2020/4/w/vSZj0ASNmB3NSktNadng/whatsapp-image-2020-09-30-at-19.35.50.jpeg"
+imageUrl: ""
 excerpt: "O ge entrevistou Sérgio Frias, candidato à presidência do Vasco pela chapa 'O Vasco é Eterno'. Sócio há 34 anos e conselheiro há 25 anos, ele falou sobre fiscalização da SAF, reforma de São Januário, esportes olímpicos e dívidas do clube. A entrevista completa está disponível em vídeo."
 seoTitle: "Sérgio Frias fala ao ge sobre candidatura à presidência do Vasco"
 seoDescription: "Candidato pela chapa 'O Vasco é Eterno', Sérgio Frias falou ao ge sobre SAF, São Januário, dívidas e projetos para o clube associativo."

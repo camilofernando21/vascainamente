@@ -6,7 +6,7 @@ category: "elenco"
 importance: 3
 source: "GE.Globo"
 sourceUrl: "https://ge.globo.com/futebol/times/vasco/noticia/2026/10/26/autor-de-gol-contra-boca-adson-fica-fora-de-jogo-do-vasco-contra-corinthians-entenda-o-motivo.ghtml"
-imageUrl: "https://s2-ge.glbimg.com/neQ6yNYxMeiNiNpiCFnXcMi5O5A=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/Z/v/3gDWcFRWCOIhOkwCZaaA/afp-20261014-d37r7wd-v1-midres-fblsudamericanabocavasco.jpg"
+imageUrl: ""
 excerpt: "O atacante Adson não foi relacionado para o jogo contra o Corinthians por decisão técnica de Pedro Emanuel, sem qualquer problema físico envolvido. O treinador afirmou publicamente que não se trata de punição e que o jogador deve retornar ao grupo para o clássico contra o Flamengo. A escolha veio dias depois de Adson marcar o gol da vitória do Vasco na Bombonera pela Copa Sul-Americana."
 seoTitle: "Pedro Emanuel explica ausência de Adson contra o Corinthians"
 seoDescription: "Técnico do Vasco afirma que decisão foi puramente técnica, sem punição, e promete retorno de Adson no clássico contra o Flamengo."

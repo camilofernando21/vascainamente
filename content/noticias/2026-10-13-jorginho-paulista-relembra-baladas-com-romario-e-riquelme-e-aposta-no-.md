@@ -6,7 +6,7 @@ category: "clube"
 importance: 2
 source: "GE.Globo"
 sourceUrl: "https://ge.globo.com/futebol/times/vasco/noticia/2026/10/13/baladas-com-romario-e-riquelme-e-coracao-dividido-os-bastidores-de-jorginho-paulista-entre-vasco-e-boca.ghtml"
-imageUrl: "https://s2-ge.glbimg.com/X3NFNlyGy8hzNbXm4mWlIsbKZ4w=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/C/4/Vp0Gn4SBmPwszwAX1EtA/gettyimages-1563976.jpg"
+imageUrl: ""
 excerpt: "O ex-lateral vestiu as camisas de Vasco e Boca Juniors nos anos mais gloriosos dos dois clubes e guarda histórias únicas dos dois vestiários. Fora de campo, viveu aventuras com Romário e Viola no Rio e saiu para ouvir cúmbia com Riquelme em Buenos Aires. Apesar do coração dividido, Jorginho crê que o Vasco está melhor e vai passar para a final da Sul-Americana."
 seoTitle: "Jorginho Paulista aposta no Vasco contra o Boca na Sul-Americana"
 seoDescription: "Ex-lateral relembra baladas com Romário e Riquelme, bastidores de Vasco e Boca Juniors e aposta na classificação cruzmaltina na Sul-Americana."

@@ -6,7 +6,7 @@ category: "elenco"
 importance: 3
 source: "Canal do Pedrosa (X)"
 sourceUrl: "https://x.com/pedrosa/status/2122770380918038595"
-imageUrl: "https://pbs.twimg.com/media/HXWYZ6LXYAEgtRl.jpg"
+imageUrl: ""
 excerpt: "Segundo o Canal do Pedrosa, o Vasco colocou uma oferta na mesa para manter Jair. A proposta é de um ano com opção de extensão por mais uma temporada, condicionada ao cumprimento de metas. O volante ainda não deu uma resposta ao clube."
 seoTitle: "Vasco faz proposta de renovação a Jair, volante decide"
 seoDescription: "Segundo o Canal do Pedrosa, o Vasco ofereceu contrato '1+1' a Jair. Volante ainda não respondeu e futuro segue indefinido."

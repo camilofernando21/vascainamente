@@ -6,7 +6,7 @@ category: "clube"
 importance: 2
 source: "GE.Globo"
 sourceUrl: "https://ge.globo.com/futebol/times/vasco/noticia/2026/11/12/eleicao-do-vasco-ge-entrevista-o-candidato-a-presidente-pedro-strozenberg.ghtml"
-imageUrl: "https://s2-ge.glbimg.com/gbsAMYKFq24AcbDwO2d7-fFHpa4=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/h/q/I8671FQFqVmWDyR39wyQ/whatsapp-image-2026-11-11-at-20.17.34.jpeg"
+imageUrl: ""
 excerpt: "O ge entrevistou Pedro Strozenberg, candidato à presidência do Vasco pela chapa 'Vasco dos Vascaínos'. Sócio há 42 anos do clube e diretor-presidente do Viva Rio, ele falou sobre fiscalização da SAF, São Januário e a situação financeira do associativo. As eleições presidenciais serão realizadas no próximo sábado."
 seoTitle: "Pedro Strozenberg fala ao ge sobre candidatura no Vasco"
 seoDescription: "Candidato à presidência do Vasco, Pedro Strozenberg foi entrevistado pelo ge e falou sobre SAF, São Januário e associativo. Eleições ocorrem no próximo sábado."

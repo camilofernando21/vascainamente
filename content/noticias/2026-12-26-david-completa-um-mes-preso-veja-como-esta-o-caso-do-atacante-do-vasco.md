@@ -7,7 +7,7 @@ importance: 4
 delicada: true
 source: "GE.Globo"
 sourceUrl: "https://ge.globo.com/futebol/times/vasco/noticia/2026/12/26/david-completa-um-mes-preso-veja-como-esta-o-caso-do-atacante-do-vasco.ghtml"
-imageUrl: "https://s2-ge.glbimg.com/97jDeRrUGeifN0t2VQQHOOPRIMQ=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/Q/e/AiFeWuSRiqI2TK4qhC3A/temp-images-1ee9f602-8be3-47da-97d6-b4109d4d9808.png"
+imageUrl: ""
 excerpt: "O atacante David, do Vasco, chegou a um mês de prisão preventiva neste sábado. Ele está recolhido no Presídio Bangu 8, no Rio de Janeiro, após ser preso no âmbito da Operação A Tropa, que investiga possíveis ligações com organização criminosa, tráfico de drogas e armas e lavagem de dinheiro. O Ministério Público do Espírito Santo defendeu a manutenção da prisão na última semana."
 seoTitle: "David completa um mês preso: como está o caso"
 seoDescription: "Atacante do Vasco completa um mês de prisão preventiva no Presídio Bangu 8. MP do ES defende manutenção da prisão; nova defesa pede liberdade sem sucesso."

@@ -6,7 +6,7 @@ category: "clube"
 importance: 3
 source: "GE.Globo"
 sourceUrl: "https://ge.globo.com/futebol/times/vasco/noticia/2026/10/27/eleicoes-do-vasco-pedro-strozenberg-une-chapas-e-lanca-candidatura-por-fiscalizacao-da-saf-com-lamacchia.ghtml"
-imageUrl: "https://s2-ge.glbimg.com/OpaWtvqkrdYnmAbaqe-w5oVx068=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/t/T/7ikfYdRY2i5tX7pC77ZA/whatsapp-image-2026-10-27-at-20.25.32.jpeg"
+imageUrl: ""
 excerpt: "Pedro Strozenberg lançou oficialmente sua candidatura à presidência do Vasco para o triênio 2027-2029 em evento nesta terça-feira no Rio de Janeiro. O diretor executivo do Viva Rio encabeça a chapa 'Vasco dos vascaínos', que se uniu a outros grupos de oposição, e defende fiscalização rigorosa sobre as finanças da SAF e de Marcos Lamacchia. Internamente, o grupo reconhece que o favoritismo é de Pedrinho e mira o segundo lugar para garantir cadeiras no Conselho Deliberativo."
 seoTitle: "Strozenberg une chapas e lança candidatura à presidência do Vasco"
 seoDescription: "Pedro Strozenberg lança candidatura à presidência do Vasco unindo quatro chapas de oposição e promete fiscalizar a SAF de Marcos Lamacchia."

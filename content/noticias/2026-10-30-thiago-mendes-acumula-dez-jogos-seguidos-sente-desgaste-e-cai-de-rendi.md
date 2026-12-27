@@ -6,7 +6,7 @@ category: "elenco"
 importance: 3
 source: "GE.Globo"
 sourceUrl: "https://ge.globo.com/futebol/times/vasco/noticia/2026/10/30/thiago-mendes-faz-10-jogos-seguidos-acumula-desgaste-e-tem-queda-de-rendimento-no-vasco.ghtml"
-imageUrl: "https://s2-ge.glbimg.com/FjdIigUu7OKmzAXfHyCKQclCKvw=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/O/C/ABN1zDSjmCxj6deJHTEw/agif2610300022372.jpg"
+imageUrl: ""
 excerpt: "O volante é o único jogador do setor do meio-campo do Vasco que não ficou fora de nenhuma partida nos últimos dois meses. Pedro Emanuel reconheceu que o desgaste físico é um fator prejudicial ao rendimento do camisa 23. Internamente, Thiago é visto como 'fominha' e não gosta de ser poupado."
 seoTitle: "Thiago Mendes acumula dez jogos e cai de rendimento no Vasco"
 seoDescription: "Volante do Vasco joga há dez partidas seguidas e sente desgaste. Pedro Emanuel reconhece queda de rendimento e fator físico como causa."

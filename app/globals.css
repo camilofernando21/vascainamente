@@ -690,6 +690,27 @@ html.vm-cursor body:not(.is-touch) *::after {
   opacity: 1;
 }
 
+/* a light sash behind the headline needs a stronger shade; it comes in with the text, so the cover stays bright before */
+.vm-day-window:has(.is-faixa-preta, .is-faixa-clara) .vm-day-shade {
+  background: linear-gradient(to top, rgba(13, 13, 13, 0.95) 0 42%, rgba(13, 13, 13, 0.55) 50%, transparent 62%);
+}
+@media (min-width: 900px) {
+  .vm-day-window:has(.is-faixa-preta, .is-faixa-clara) .vm-day-shade {
+    background:
+      linear-gradient(to right, rgba(13, 13, 13, 0.95) 0 56%, rgba(13, 13, 13, 0.4) 72%, transparent 84%),
+      linear-gradient(to top, rgba(13, 13, 13, 0.9) 0 20%, transparent 50%);
+  }
+}
+@media (min-width: 900px) {
+  /* the big word would be cut in half by that shade */
+  .vm-day-window .is-faixa-preta .vm-cover-word,
+  .vm-day-window .is-faixa-clara .vm-cover-word { transition: opacity 0.9s ease; }
+  .day-open .vm-day-window .is-faixa-preta .vm-cover-word,
+  .day-open .vm-day-window .is-faixa-clara .vm-cover-word,
+  .day-static .vm-day-window .is-faixa-preta .vm-cover-word,
+  .day-static .vm-day-window .is-faixa-clara .vm-cover-word { opacity: 0; }
+}
+
 .vm-day-panel {
   position: absolute;
   left: 6vw;
@@ -5084,6 +5105,33 @@ html.vm-cursor body:not(.is-touch) *::after {
 .vm-cover-word::first-letter {
   text-transform: uppercase;
 }
+
+.vm-cover.is-faixa-preta { background: #0d0d0d; }
+.vm-cover.is-faixa-clara { background: #F0EBE1; }
+.vm-cover.is-vermelha { background: radial-gradient(120% 100% at 50% 45%, #C8003C, #6f0021 75%, #3a0012); }
+.vm-cover-sash {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 260vmax;
+  height: 30vmin;
+  transform: translate(-50%, -50%) rotate(34deg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #F0EBE1;
+}
+.is-faixa-clara .vm-cover-sash { background: #0d0d0d; }
+/* the word stays clear of the sash, up and to the right */
+.vm-cover.is-faixa-preta .vm-cover-word,
+.vm-cover.is-faixa-clara .vm-cover-word { top: 16%; }
+.vm-cover-badge {
+  width: 21vmin;
+  height: 21vmin;
+  transform: rotate(-34deg);
+}
+.is-faixa-clara .vm-cover-word { -webkit-text-stroke-color: rgba(13, 13, 13, 0.3); }
+.is-vermelha .vm-cover-word { -webkit-text-stroke-color: rgba(240, 235, 225, 0.45); }
 
 /* note at the end of an article: how it was made and where to report an error */
 .vm-article-note {

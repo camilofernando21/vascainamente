@@ -6,7 +6,7 @@ category: "clube"
 importance: 3
 source: "Ramadas (X)"
 sourceUrl: "https://x.com/pabloramadas/status/2109395628144947379"
-imageUrl: "https://pbs.twimg.com/media/HUYUJGTWwAAZtSN.jpg"
+imageUrl: ""
 excerpt: "Segundo o setorista Ramadas, o Vasco convocou uma Assembleia Geral Extraordinária para o dia 23 de outubro, das 10h às 20h, em formato híbrido. A reunião terá duas pautas centrais: alteração do Estatuto Social e a operação societária relativa à SAF. Ao todo, 7.195 associados estão aptos a participar."
 seoTitle: "Vasco convoca AGE para 23 de outubro com pauta sobre SAF"
 seoDescription: "Segundo o setorista Ramadas, Vasco realiza Assembleia Geral Extraordinária em 23 de outubro, com pauta sobre SAF e Estatuto Social. 7.195 associados convocados."

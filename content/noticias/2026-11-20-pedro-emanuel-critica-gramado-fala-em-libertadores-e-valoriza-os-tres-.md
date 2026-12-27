@@ -6,7 +6,7 @@ category: "elenco"
 importance: 3
 source: "GE.Globo"
 sourceUrl: "https://ge.globo.com/futebol/times/vasco/noticia/2026/11/19/pedro-emanuel-corneta-gramado-e-destaca-vitoria-dificil-do-vasco-salvamos-os-tres-pontos.ghtml"
-imageUrl: "https://s2-ge.glbimg.com/ZdxR67QUQRxWLurws_wi0p2Ax-I=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/Z/W/QyT6mIT2O6BAuAJUc6mg/5.jpg"
+imageUrl: ""
 excerpt: "Depois da vitória sobre o Internacional, Pedro Emanuel apontou o estado do gramado de São Januário como fator que prejudicou a qualidade do jogo. O técnico também explicou o apagão do Vasco no segundo tempo e manteve o foco na briga por uma vaga na Libertadores."
 seoTitle: "Pedro Emanuel critica gramado e mira Libertadores"
 seoDescription: "Técnico do Vasco falou sobre o gramado de São Januário, o apagão no segundo tempo contra o Inter e a briga por uma vaga na Libertadores."

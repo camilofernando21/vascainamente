@@ -6,7 +6,7 @@ category: "elenco"
 importance: 2
 source: "GE.Globo"
 sourceUrl: "https://ge.globo.com/futebol/times/vasco/noticia/2026/11/23/esposa-de-spinelli-critica-falta-de-oportunidades-ao-atacante-no-vasco-cansada-de-injusticas.ghtml"
-imageUrl: "https://s2-ge.glbimg.com/BkB8bUmv5Cgjx6x2hPFQKrRwgzs=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/y/1/eVUN5BQZABR1OtbHiVpw/agif26101020000542.jpg"
+imageUrl: ""
 excerpt: "Cielo López usou o Instagram nesta segunda-feira para desabafar sobre a perda de espaço de Spinelli no elenco do Vasco. Em duas publicações, ela afirmou estar cansada de injustiças e destacou o profissionalismo do marido. Spinelli é o atacante com mais gols pelo clube na temporada, mas perdeu espaço após reforços contratados no meio do ano."
 seoTitle: "Esposa de Spinelli critica falta de espaço no Vasco"
 seoDescription: "Cielo López desabafou no Instagram sobre a ausência de Spinelli nos jogos do Vasco e disse estar 'cansada de injustiças'. Atacante é o maior goleador do clube em 2026."

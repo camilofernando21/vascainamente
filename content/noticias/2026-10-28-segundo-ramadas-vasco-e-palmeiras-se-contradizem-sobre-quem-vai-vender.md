@@ -6,7 +6,7 @@ category: "clube"
 importance: 3
 source: "Ramadas (X)"
 sourceUrl: "https://x.com/pabloramadas/status/2115461949043638354"
-imageUrl: "https://pbs.twimg.com/media/HVuhbY4WIAAWI3A.jpg"
+imageUrl: ""
 excerpt: "O setorista Ramadas apontou uma contradição entre os dois clubes sobre a venda de ingressos para a torcida vascaína no jogo entre Palmeiras e Vasco. O Palmeiras informa que a carga será vendida pelo site do Vasco. O atendimento do Vasco, por sua vez, orienta que a compra deve ser feita pelo site do Palmeiras."
 seoTitle: "Ingressos Palmeiras x Vasco: clubes se contradizem sobre venda"
 seoDescription: "Ramadas revelou contradição entre Palmeiras e Vasco sobre quem vende ingressos para a torcida visitante no jogo pela Copa do Brasil."

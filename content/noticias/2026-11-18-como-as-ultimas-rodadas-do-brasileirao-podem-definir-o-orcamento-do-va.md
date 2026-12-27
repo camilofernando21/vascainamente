@@ -6,7 +6,7 @@ category: "clube"
 importance: 3
 source: "GE.Globo"
 sourceUrl: "https://ge.globo.com/futebol/times/vasco/noticia/2026/11/18/entenda-como-ultimas-rodadas-do-brasileirao-podem-influenciar-o-orcamento-do-vasco-em-2027.ghtml"
-imageUrl: "https://s2-ge.glbimg.com/p99oYXc7zTY3yzsltESZniihUG4=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2024/Y/l/b4Lu2HQ6OgDEaQWHjyOw/taca-reu1.jpg"
+imageUrl: ""
 excerpt: "Classificação para a Libertadores aumentaria o investimento do novo investidor em reforços para a próxima temporada. O clube já tem posições mapeadas e negociações em andamento. Por contrato, a Almirante Participações precisa aportar no mínimo R$ 100 milhões no futebol em 2027."
 seoTitle: "Últimas rodadas do Brasileirão e o orçamento do Vasco em 2027"
 seoDescription: "Classificação para a Libertadores aumentaria o investimento em reforços. Vasco já mapeou posições e tem negociações em andamento para 2027."

@@ -6,7 +6,7 @@ category: "clube"
 importance: 4
 source: "GE.Globo"
 sourceUrl: "https://ge.globo.com/futebol/times/vasco/noticia/2026/11/25/administrador-judicial-questiona-aumento-de-salarios-no-vasco-e-critica-resposta-do-clube-insuficiente.ghtml"
-imageUrl: "https://s2-ge.glbimg.com/zYLKaiDYJJjBWr-QDJTuCbiOiBc=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/I/3/hefTSWSBycvzQHItjUHg/49.jpg"
+imageUrl: ""
 excerpt: "A Wald Advogados, administradora judicial no processo de recuperação judicial do Vasco, questionou o clube sobre o crescimento da folha salarial do elenco profissional a partir de setembro. A resposta do Vasco, 'basicamente são as novas contratações', foi considerada genérica e insuficiente. O não cumprimento das solicitações pode gerar providências na Justiça, como multas e afastamento de administradores."
 seoTitle: "Administrador judicial critica resposta do Vasco sobre aumento salarial"
 seoDescription: "A Wald Advogados considerou 'insuficiente' a justificativa do Vasco para o aumento de 22% na folha salarial a partir de setembro durante a recuperação judicial."

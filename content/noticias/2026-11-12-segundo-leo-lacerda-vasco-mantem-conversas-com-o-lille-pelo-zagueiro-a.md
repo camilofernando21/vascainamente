@@ -6,7 +6,7 @@ category: "transferencia"
 importance: 3
 source: "LÉO LACERDA NTV (X)"
 sourceUrl: "https://x.com/leolacerdantv/status/2120914829368017285"
-imageUrl: "https://pbs.twimg.com/media/HW8ApgzWIAAEOUU.jpg"
+imageUrl: ""
 excerpt: "O setorista Léo Lacerda, da NTV, apurou que o Vasco tem conversas abertas com o Lille, da França, sobre uma possível negociação envolvendo o zagueiro Alexsandro. O clube francês, porém, não pretende facilitar a saída do jogador e trabalha com a intenção de receber pelo menos 18 milhões de euros pela transferência."
 seoTitle: "Vasco negocia com Lille pelo zagueiro Alexsandro"
 seoDescription: "Segundo Léo Lacerda, da NTV, o Vasco mantém conversas com o Lille pelo zagueiro Alexsandro, mas o clube francês quer pelo menos 18 milhões de euros."

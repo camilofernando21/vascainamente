@@ -6,7 +6,7 @@ category: "clube"
 importance: 4
 source: "GE.Globo"
 sourceUrl: "https://ge.globo.com/futebol/times/vasco/noticia/2026/11/04/anderson-daronco-e-var-de-palmeiras-x-vasco-sao-suspensos-pela-cbf.ghtml"
-imageUrl: "https://s2-ge.glbimg.com/5Y3IxaP7qpt5oYGTY50hGFvxQMM=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/V/h/qgXdAwT4OD0g8S3Y7u4Q/rib2050.jpg"
+imageUrl: ""
 excerpt: "A CBF comunicou ao Vasco e à Ferj na terça-feira que afastaria Anderson Daronco e Rodrigo D'Alonso Ferreira das próximas escalas da Série A e da Copa do Brasil. Na quarta, porém, a entidade negou o afastamento e confirmou que os árbitros seguem à disposição. A reportagem do ge manteve a informação do comunicado feito na reunião."
 seoTitle: "CBF nega afastamento de Daronco e VAR após reunião com Vasco"
 seoDescription: "CBF desmentiu na quarta o afastamento de Daronco e D'Alonso Ferreira, um dia após comunicar ao Vasco e à Ferj que os árbitros estariam fora das próximas escalas."

@@ -6,7 +6,7 @@ category: "transferencia"
 importance: 3
 source: "LÉO LACERDA NTV (X)"
 sourceUrl: "https://x.com/leolacerdantv/status/2120220527541600529"
-imageUrl: "https://pbs.twimg.com/media/HWyJR-AXwAAtqwW.jpg"
+imageUrl: ""
 excerpt: "O setorista Léo Lacerda, da NTV, noticiou um possível interesse do Vasco na contratação de Matheus Pereira, meia-atacante do Cruzeiro. A informação começou a circular em alguns veículos nos últimos dias e ganhou repercussão."
 seoTitle: "Vasco mira Matheus Pereira, do Cruzeiro"
 seoDescription: "Segundo o setorista Léo Lacerda, da NTV, o Vasco demonstra interesse em Matheus Pereira, meia-atacante do Cruzeiro. Sem confirmação oficial do clube."

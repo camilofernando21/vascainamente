@@ -6,7 +6,7 @@ category: "resultado"
 importance: 2
 source: "Ramadas (X)"
 sourceUrl: "https://x.com/pabloramadas/status/2115502263510733286"
-imageUrl: "https://pbs.twimg.com/media/HVvGF2IWIAE2Bqq.jpg"
+imageUrl: ""
 excerpt: "A Comissão Disciplinar da Conmebol rejeitou integralmente a reclamação apresentada pelo Flamengo contra o Estudiantes de La Plata. O clube argentino divulgou comunicado oficial informando que o pedido de medidas cautelares também foi negado. O Flamengo alegava irregularidade na utilização de Marcos Rojo na semifinal da Copa Libertadores 2026."
 seoTitle: "Conmebol rejeita reclamação do Flamengo contra Estudiantes"
 seoDescription: "Comissão Disciplinar da Conmebol rejeita reclamação do Flamengo sobre Marcos Rojo na semifinal da Libertadores 2026. Estudiantes segue na final."

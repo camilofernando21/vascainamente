@@ -6,7 +6,7 @@ category: "elenco"
 importance: 2
 source: "GE.Globo"
 sourceUrl: "https://ge.globo.com/futebol/times/vasco/noticia/2026/10/12/sosa-se-impressiona-com-apoio-de-torcida-do-vasco-na-argentina-mostra-que-nao-estamos-sozinhos.ghtml"
-imageUrl: "https://s2-ge.glbimg.com/yj9f86XQWjMjCOMKEGW68zVI_M8=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/d/A/rqz0gCQTCWUMewY3CYlA/whatsapp-image-2026-10-12-at-11.46.14.jpeg"
+imageUrl: ""
 excerpt: "O volante Santiago Sosa falou à imprensa nesta segunda-feira no estádio do Riestra e destacou o apoio dos vascaínos na chegada da delegação a Buenos Aires. O argentino também apontou a ausência de Paredes como vantagem para o Vasco na Bombonera. Sosa pediu que os torcedores que ficaram no Brasil torçam e cantem muito na terça-feira."
 seoTitle: "Sosa exalta torcida do Vasco em Buenos Aires"
 seoDescription: "Volante Santiago Sosa elogiou o apoio vascaíno em Buenos Aires e apontou ausência de Paredes como vantagem para o jogo contra o Boca na Bombonera."

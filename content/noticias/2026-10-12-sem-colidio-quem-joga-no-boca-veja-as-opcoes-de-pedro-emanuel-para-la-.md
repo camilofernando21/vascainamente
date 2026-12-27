@@ -6,7 +6,7 @@ category: "elenco"
 importance: 4
 source: "GE.Globo"
 sourceUrl: "https://ge.globo.com/futebol/times/vasco/noticia/2026/10/12/quem-substitui-colidio-veja-as-opcoes-do-vasco-contra-o-boca-e-vote.ghtml"
-imageUrl: "https://s2-ge.glbimg.com/TnWUdSzcO0oNFtSbfMvqomiXGfo=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/V/g/qo3QdgTTyQNWqqi3Cixw/agif26083001055676.jpg"
+imageUrl: ""
 excerpt: "Facundo Colidio não pode atuar contra o Boca Juniors por estar inscrito pelo River Plate na fase mata-mata da Sul-Americana. Pedro Emanuel tem ao menos quatro caminhos para preencher a vaga do camisa 9 em La Bombonera nesta terça-feira."
 seoTitle: "Quem substitui Colidio no Vasco contra o Boca?"
 seoDescription: "Colidio está fora da semifinal da Sul-Americana por inscrição no River Plate. Veja as opções de Pedro Emanuel para La Bombonera nesta terça-feira."

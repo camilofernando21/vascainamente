@@ -6,7 +6,7 @@ category: "urgente"
 importance: 5
 source: "GE.Globo"
 sourceUrl: "https://ge.globo.com/futebol/times/vasco/noticia/2026/10/23/socios-do-vasco-aprovam-venda-da-saf-para-marcos-lamacchia.ghtml"
-imageUrl: "https://s2-ge.glbimg.com/Zjw0bAit3YcFl0v5osjjhybfHa8=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2025/3/d/vJ5BLVTMOAJvdiiFm85A/sj.jpg"
+imageUrl: ""
 excerpt: "A Assembleia Geral Extraordinária do Vasco terminou com 90% dos votos favoráveis à proposta da Almirante Participações. Foram 4.675 votos a favor e 437 contra, além de 48 abstenções. O negócio avança agora para o cumprimento das condições contratuais e as aprovações dos órgãos fiscalizadores."
 seoTitle: "Sócios do Vasco aprovam venda da SAF a Lamacchia"
 seoDescription: "Com 90% dos votos favoráveis, a AGE do Vasco aprovou a venda de 90% da SAF para a Almirante Participações, de Marcos Lamacchia. Placar: 4.675 a 437."

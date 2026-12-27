@@ -6,7 +6,7 @@ category: "transferencia"
 importance: 4
 source: "Ramadas (X)"
 sourceUrl: "https://x.com/pabloramadas/status/2136937199820067296"
-imageUrl: "https://pbs.twimg.com/media/HaftC7jW0AAN4PB.jpg"
+imageUrl: ""
 excerpt: "O setorista Ramadas informou que o Vasco fechou a venda do atacante português Nuno Moreira ao Santos Laguna, do México. O negócio é avaliado em US$ 2 milhões, aproximadamente R$ 11,3 milhões. O Cruz-Maltino ainda manterá um percentual dos direitos econômicos do jogador."
 seoTitle: "Vasco vende Nuno Moreira ao Santos Laguna do México"
 seoDescription: "Segundo o setorista Ramadas, o Vasco acertou a venda do atacante Nuno Moreira ao Santos Laguna, do México, por US$ 2 milhões."

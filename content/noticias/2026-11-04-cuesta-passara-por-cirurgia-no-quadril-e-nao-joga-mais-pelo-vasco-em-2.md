@@ -6,7 +6,7 @@ category: "elenco"
 importance: 4
 source: "GE.Globo"
 sourceUrl: "https://ge.globo.com/futebol/times/vasco/noticia/2026/11/04/cuesta-passara-por-cirurgia-e-nao-jogara-mais-pelo-vasco.ghtml"
-imageUrl: "https://s2-ge.glbimg.com/QB3zy9XNS8M9Z3bLWX2Pom_L0Sk=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/n/Z/wDrLSvRCaAilIIf8NGQw/dur-3897.jpg"
+imageUrl: ""
 excerpt: "O zagueiro colombiano Carlos Cuesta precisará de uma cirurgia no quadril para resolver as dores que enfrenta há mais de dois meses. Emprestado pelo Galatasaray até o fim do ano, ele não voltará a atuar pelo Cruz-Maltino na temporada. O Vasco não exercerá a opção de compra do jogador."
 seoTitle: "Cuesta vai operar quadril e está fora do Vasco em 2026"
 seoDescription: "Carlos Cuesta precisará de cirurgia no quadril e não jogará mais pelo Vasco na temporada. Clube não exercerá opção de compra do zagueiro colombiano."

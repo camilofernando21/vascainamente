@@ -6,7 +6,7 @@ category: "resultado"
 importance: 3
 source: "GE.Globo"
 sourceUrl: "https://ge.globo.com/futebol/times/vasco/noticia/2026/10/21/e-agora-vasco-concentra-energias-contra-z-4-no-brasileirao-e-palmeiras-na-copa-do-brasil.ghtml"
-imageUrl: "https://s2-ge.glbimg.com/pPe45dhCvYwyBZLZVMOimduESts=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/i/8/aKJNKRQZ6guTKqBqBWFg/31.jpg"
+imageUrl: ""
 excerpt: "Eliminado da Sul-Americana pelo Boca Juniors, o Vasco volta as atenções ao Brasileirão, onde ocupa a 15ª posição com 35 pontos, três acima do Z-4. Antes de enfrentar o Palmeiras nas semifinais da Copa do Brasil, o Cruzmaltino tem dois jogos decisivos no campeonato nacional."
 seoTitle: "Vasco foca no Z-4 e tem Palmeiras na Copa do Brasil"
 seoDescription: "Eliminado da Sul-Americana, o Vasco volta o foco ao Brasileirão, onde precisa de 11 pontos em 8 jogos para fugir do rebaixamento."

@@ -6,7 +6,7 @@ category: "clube"
 importance: 2
 source: "GE.Globo"
 sourceUrl: "https://ge.globo.com/futebol/times/vasco/noticia/2026/10/13/expresso-da-vitoria-e-maracana-a-historia-da-unica-vitoria-do-vasco-contra-o-boca-ha-75-anos.ghtml"
-imageUrl: "https://s2-ge.glbimg.com/ouI2b9J8QeRvQ7x_7ifuxKtwoK8=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/9/U/WTVAjGRlyqRq8pzQcUxQ/gemini-generated-image-51ias551ias551ia.jpg"
+imageUrl: ""
 excerpt: "Há 75 anos, o Vasco goleou o Boca Juniors por 3 a 0 no Maracanã com um dos maiores times da história do clube. Ipojucan marcou duas vezes e Friaça completou o placar. Desde então, o Cruzmaltino nunca mais venceu os argentinos."
 seoTitle: "A única vitória do Vasco sobre o Boca: 3 a 0 em 1951"
 seoDescription: "Em novembro de 1951, o Expresso da Vitória goleou o Boca Juniors por 3 a 0 no Maracanã. Saiba como foi o único triunfo do Vasco sobre os argentinos."

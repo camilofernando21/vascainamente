@@ -6,7 +6,7 @@ category: "elenco"
 importance: 3
 source: "Ramadas (X)"
 sourceUrl: "https://x.com/pabloramadas/status/2118716348578853224"
-imageUrl: "https://pbs.twimg.com/media/HWcxSVDXgAAFXhi.jpg"
+imageUrl: ""
 excerpt: "O atacante Andrés Gómez não foi chamado pela seleção colombiana para a próxima data FIFA. Com isso, segundo o setorista Ramadas, ele fica à disposição do Vasco para o jogo contra a Chapecoense no dia 14 deste mês."
 seoTitle: "Andrés Gómez não vai à data FIFA e fica no Vasco"
 seoDescription: "Segundo o setorista Ramadas, Andrés Gómez não foi convocado pela Colômbia e estará disponível para o Vasco no jogo contra a Chapecoense no dia 14."

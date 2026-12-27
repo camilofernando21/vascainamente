@@ -6,7 +6,7 @@ category: "feminino"
 importance: 2
 source: "GE.Globo"
 sourceUrl: "https://ge.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/11/25/de-pinheiral-a-copinha-julia-assis-defende-o-vasco-no-torneio-feminino.ghtml"
-imageUrl: "https://s2-ge.glbimg.com/iH--nnZhqfBQi70Sz4R7G5eR9yA=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/Q/A/PS4To1SCq2i7wUMOWzaw/whatsapp-image-2026-11-25-at-09.24.37-1-.jpeg"
+imageUrl: ""
 excerpt: "Natural de Pinheiral, a volante Júlia Assis ficou no banco na estreia do Vasco na Copinha Feminina, derrota por 2 a 1 para o Flamengo no Canindé. A trajetória da jogadora começou no projeto Las Ticas, de Barra Mansa, e passou pelo futsal regional antes de chegar ao Cruz-Maltino. O Vasco volta a campo na sexta-feira contra o Palmeiras, pela segunda rodada da competição."
 seoTitle: "Júlia Assis, de Pinheiral, defende o Vasco na Copinha"
 seoDescription: "Natural de Pinheiral, a volante Júlia Assis integrou o elenco do Vasco na estreia da Copinha Feminina, derrota por 2 a 1 para o Flamengo no Canindé."

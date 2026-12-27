@@ -6,7 +6,7 @@ category: "transferencia"
 importance: 3
 source: "Ramadas (X)"
 sourceUrl: "https://x.com/pabloramadas/status/2120803176530039190"
-imageUrl: "https://pbs.twimg.com/media/HW6bP0yXEAA6BUR.jpg"
+imageUrl: ""
 excerpt: "O volante do Goiás, que está na mira do Vasco, foi cortado da Seleção Brasileira Sub-20 após sofrer um estiramento no joelho esquerdo durante treino. Segundo o setorista Ramadas, a lesão impede o jogador de disputar os amistosos contra o Peru."
 seoTitle: "Lucas Rodrigues é cortado da Seleção Sub-20 com lesão"
 seoDescription: "Segundo Ramadas, o volante do Goiás sofreu estiramento no joelho esquerdo e está fora dos amistosos do Brasil Sub-20 contra o Peru."

@@ -6,7 +6,7 @@ category: "clube"
 importance: 5
 source: "GE.Globo"
 sourceUrl: "https://ge.globo.com/futebol/times/vasco/noticia/2026/10/23/socios-do-vasco-votam-venda-da-saf-para-marcos-lamacchia-entenda-processo.ghtml"
-imageUrl: "https://s2-ge.glbimg.com/aIx6VE1zORr-gUQew7p-oaPsltY=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/g/w/zKZTrMTjK4WsV63AZkfQ/agif2608292151116.jpg"
+imageUrl: ""
 excerpt: "A Assembleia Geral Extraordinária ocorre hoje, das 10h às 20h, em formato híbrido. São 7.195 sócios aptos a votar, e é preciso 50% mais um dos votos para a venda ser aprovada. Além da transferência das ações, os sócios decidem sobre a redução da participação mínima do clube associativo na SAF de 20% para 10%."
 seoTitle: "Sócios do Vasco votam venda da SAF a Lamacchia"
 seoDescription: "AGE define nesta sexta se a SAF do Vasco vai para Marcos Lamacchia. São 7.195 sócios aptos e é preciso maioria simples para aprovação."

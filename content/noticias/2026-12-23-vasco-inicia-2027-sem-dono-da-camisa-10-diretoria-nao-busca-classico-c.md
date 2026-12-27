@@ -6,7 +6,7 @@ category: "elenco"
 importance: 3
 source: "GE.Globo"
 sourceUrl: "https://ge.globo.com/futebol/times/vasco/noticia/2026/12/22/quem-assume-a-camisa-10-vasco-vai-para-2027-com-numero-historico-vago-vote.ghtml"
-imageUrl: "https://s2-ge.glbimg.com/MZ3oDx2VvUnBCzkrC1oY6Pc9P6s=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/p/B/GId8QWSnAaYoKueU5rAg/whatsapp-image-2026-04-18-at-18.00.13.jpeg"
+imageUrl: ""
 excerpt: "O histórico número 10 do Vasco está vago para a temporada 2027. Em 2026, a camisa passou por Philippe Coutinho e Johan Rojas, que foi devolvido ao Monterrey antes do fim do ano. A diretoria não planeja contratar um jogador pelo perfil do número, mas sim reforçar o meio-campo com quem percorra o setor e pise na área."
 seoTitle: "Vasco vai para 2027 sem dono da camisa 10"
 seoDescription: "A camisa 10 do Vasco está vaga para 2027. Coutinho e Rojas usaram o número em 2026, mas a diretoria não busca um 'clássico camisa 10' para a próxima temporada."

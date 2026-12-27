@@ -6,7 +6,7 @@ category: "clube"
 importance: 3
 source: "Vascainamente"
 sourceUrl: "https://www.vascainamente.com.br"
-imageUrl: "https://s2-ge.glbimg.com/dufap0cphXdqMQX7hNT-BOiRLZY=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/x/C/V2aSCOQvGAi0BWYkbnww/captura-de-tela-2026-11-04-200803.png"
+imageUrl: ""
 excerpt: "O Vasco venceu o Athletico-PR de virada por 3 a 1 ontem, na Arena da Baixada, pela 34ª rodada do Brasileirão. A noite foi marcada por reclamações da arbitragem, a confirmação da cirurgia de Cuesta e a confusão em torno do afastamento de árbitros pela CBF."
 seoTitle: "Vasco vence Athletico e mira decisão contra Palmeiras"
 seoDescription: "Vasco virou sobre o Athletico-PR por 3 a 1, Cuesta está fora da temporada e a polêmica com a CBF sobre árbitros segue sem resolução."

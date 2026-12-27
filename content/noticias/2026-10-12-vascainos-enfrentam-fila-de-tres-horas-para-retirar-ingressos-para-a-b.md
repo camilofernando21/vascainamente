@@ -6,7 +6,7 @@ category: "clube"
 importance: 3
 source: "GE.Globo"
 sourceUrl: "https://ge.globo.com/futebol/times/vasco/noticia/2026/10/12/torcida-do-vasco-faz-fila-enorme-e-retirada-ingressos-para-jogo-contra-o-boca-dura-mais-de-tres-horas-em-buenos-aires.ghtml"
-imageUrl: "https://s2-ge.glbimg.com/i8Ut6ZiL9B49sQfKQVlQy2jeIec=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/Y/E/zNXMd8TCAg3piaMG5fmQ/whatsapp-image-2026-10-12-at-15.09.18.jpeg"
+imageUrl: ""
 excerpt: "A torcida do Vasco tomou as ruas de Buenos Aires nesta terça-feira para garantir o ingresso para o jogo contra o Boca Juniors. A espera chegou a mais de três horas, mas os cruzmaltinos transformaram a fila em festa, com cânticos e muita animação mesmo no frio e na chuva. O Vasco garantiu 4 mil ingressos para o setor visitante de La Bombonera."
 seoTitle: "Vascaínos enfrentam fila de 3h por ingressos na Bombonera"
 seoDescription: "Torcida do Vasco faz fila de mais de três horas em Buenos Aires para retirar ingressos da Bombonera. Confusão na logística não apagou a festa cruzmaltina."

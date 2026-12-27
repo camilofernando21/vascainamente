@@ -6,7 +6,7 @@ category: "resultado"
 importance: 4
 source: "GE.Globo"
 sourceUrl: "https://ge.globo.com/futebol/times/vasco/noticia/2026/11/08/andres-gomez-perde-penalti-decisivo-em-vasco-x-palmeiras-e-sai-de-campo-consolado-por-arias.ghtml"
-imageUrl: "https://s2-ge.glbimg.com/BGvyYerUsNqdOALT6wg6jrGjtBk=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/1/S/S6EeKRQ9AOg4fBkgT8Dg/whatsapp-image-2026-11-08-at-7.22.20-pm.jpeg"
+imageUrl: ""
 excerpt: "O atacante colombiano cobrou a última penalidade do confronto nas disputas alternadas e parou em Carlos Miguel, selando a eliminação do Vasco. Abatido, Gómez deixou o gramado e foi consolado por John Arias, do Palmeiras. Lescano também havia perdido cobrança durante a disputa."
 seoTitle: "Gómez perde pênalti e Vasco é eliminado pelo Palmeiras"
 seoDescription: "Andrés Gómez cobrou a última penalidade das disputas alternadas e parou em Carlos Miguel. Vasco está fora da Copa do Brasil 2026."

@@ -6,7 +6,7 @@ category: "clube"
 importance: 2
 source: "GE.Globo"
 sourceUrl: "https://ge.globo.com/futebol/times/vasco/noticia/2026/11/03/eleicoes-2026-raul-lima-neto-lanca-candidatura-a-presidencia-do-vasco.ghtml"
-imageUrl: "https://s2-ge.glbimg.com/uDFRAO1P3YdaRxc-pmaJEoJgaaA=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/B/K/0GOJRpSWOWyyXrA4HCpA/hwdsse4wqaas-z4.jpg"
+imageUrl: ""
 excerpt: "A corrida eleitoral do Vasco ganhou mais um nome oficial. Raul Lima Neto, presidente do Jockey Club Brasileiro, lançou sua candidatura pela Chapa Verde, registrada como 'O Vasco é Para Quem Acredita'. Com isso, o pleito passa a ter quatro candidatos ao cargo máximo do clube associativo."
 seoTitle: "Raul Lima Neto lança candidatura à presidência do Vasco"
 seoDescription: "Raul Lima Neto oficializa candidatura pela Chapa Verde e entra na disputa pela presidência do Vasco. Eleições marcadas para 14 de novembro."

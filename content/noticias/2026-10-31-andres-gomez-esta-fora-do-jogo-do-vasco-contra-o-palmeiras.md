@@ -6,7 +6,7 @@ category: "elenco"
 importance: 3
 source: "GE.Globo"
 sourceUrl: "https://ge.globo.com/futebol/times/vasco/noticia/2026/10/31/andres-gomez-esta-fora-da-partida-do-vasco-contra-o-palmeiras.ghtml"
-imageUrl: "https://s2-ge.glbimg.com/pXQVLMmVaFulKrsTAA_YxQSR3qw=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/w/M/7sjO0uRHAnxVb79liiAw/agif26031521253457.jpg"
+imageUrl: ""
 excerpt: "O colombiano continua com as mesmas dores que o tiraram do clássico contra o Flamengo. Andrés Gómez é desfalque confirmado para a partida de ida da semifinal da Copa do Brasil contra o Palmeiras."
 seoTitle: "Andrés Gómez fora do Vasco x Palmeiras na Copa do Brasil"
 seoDescription: "Andrés Gómez é desfalque confirmado do Vasco na partida de ida da semifinal da Copa do Brasil contra o Palmeiras. Colombiano segue com dores."

@@ -6,7 +6,7 @@ category: "resultado"
 importance: 1
 source: "GE.Globo"
 sourceUrl: "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/10/20/boca-tem-historico-ruim-no-maracana-e-vitoria-solitaria-derrota-mais-elastica-foi-diante-do-vasco.ghtml"
-imageUrl: "https://s2-ge.glbimg.com/7IQwcAzbsj93aH8lHoob9hUD0PE=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/H/Z/4RzVHASLmHmzZ5gcWr6w/flaboca-1.png"
+imageUrl: ""
 excerpt: "O Boca Juniors disputou 13 partidas no Maracanã e venceu apenas uma, em jogo oficial pela Copa Mercosul de 1998. A derrota mais elástica do clube argentino no estádio foi um contundente 3 a 0 sofrido para o Expresso da Vitória em 1951."
 seoTitle: "Boca Juniors tem histórico negativo no Maracanã"
 seoDescription: "Em 13 jogos no Maracanã, o Boca venceu apenas uma vez. A maior derrota foi um 3 a 0 para o Expresso da Vitória do Vasco, em 1951."

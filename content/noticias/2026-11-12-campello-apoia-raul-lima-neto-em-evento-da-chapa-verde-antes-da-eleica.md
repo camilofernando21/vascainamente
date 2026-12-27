@@ -6,7 +6,7 @@ category: "clube"
 importance: 3
 source: "GE.Globo"
 sourceUrl: "https://ge.globo.com/futebol/times/vasco/noticia/2026/11/12/raul-lima-neto-recebe-apoio-de-alexandre-campello-em-evento-de-candidatura-a-presidencia-do-vasco.ghtml"
-imageUrl: "https://s2-ge.glbimg.com/d_rQfd_M-EPdtyIomzQ7GXKiIhM=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/M/H/CIY90FQH6RzW0a0HfLow/whatsapp-image-2026-11-12-at-21.35.00.jpeg"
+imageUrl: ""
 excerpt: "O candidato à presidência do Vasco pela Chapa Verde realizou um evento nesta quinta-feira para apresentar seus projetos. Alexandre Campello, ex-presidente do clube, marcou presença e declarou apoio a Raul. O nome de Jorge Salgado também foi citado como apoiador da chapa, embora ele não tenha comparecido."
 seoTitle: "Campello apoia Raul Lima Neto em evento da Chapa Verde"
 seoDescription: "Ex-presidente Alexandre Campello marcou presença no evento da Chapa Verde nesta quinta-feira e declarou apoio ao candidato Raul Lima Neto na eleição do Vasco."

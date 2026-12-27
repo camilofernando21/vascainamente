@@ -6,7 +6,7 @@ category: "clube"
 importance: 3
 source: "Ramadas (X)"
 sourceUrl: "https://x.com/pabloramadas/status/2118740477952274890"
-imageUrl: "https://pbs.twimg.com/media/HWdHO9FX0AAX7fy.jpg"
+imageUrl: ""
 excerpt: "O Vasco encurtou a distância entre os setores do estádio e ampliou o espaço destinado ao público para a semifinal da Copa do Brasil. A informação foi antecipada pelo setorista Ramadas e pelo canal AVascainos e depois confirmada pelo ge."
 seoTitle: "Vasco altera configuração de São Januário para Palmeiras"
 seoDescription: "Vasco encurtou distância entre setores e ampliou espaço para torcedores em São Januário no jogo contra o Palmeiras, segundo Ramadas."

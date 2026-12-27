@@ -6,7 +6,7 @@ category: "elenco"
 importance: 3
 source: "GE.Globo"
 sourceUrl: "https://ge.globo.com/futebol/times/vasco/noticia/2026/10/22/heroi-em-classificacoes-leo-jardim-e-questionado-ao-ser-vilao-pela-primeira-vez-no-vasco.ghtml"
-imageUrl: "https://s2-ge.glbimg.com/q5-s-UqtMkgZBT0sjnC-63RRjDQ=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/i/Y/kWf1D6TYS4q29HFTqTrA/51.jpg"
+imageUrl: ""
 excerpt: "Herói em sete classificações por pênaltis nos últimos anos, Léo Jardim foi o protagonista negativo da eliminação para o Boca Juniors e vive seu pior momento no clube. Pedro Emanuel defendeu o goleiro e confirmou que ele seguirá como titular. O camisa 1 tem a chance de reagir já no próximo jogo pelo Brasileirão, contra o Corinthians."
 seoTitle: "Léo Jardim falha, é vaiado, mas Pedro Emanuel mantém o goleiro"
 seoDescription: "Após falha contra o Boca e vaias no Maracanã, Léo Jardim vive pior fase no Vasco. Pedro Emanuel defende o goleiro e confirma titular para o próximo jogo."

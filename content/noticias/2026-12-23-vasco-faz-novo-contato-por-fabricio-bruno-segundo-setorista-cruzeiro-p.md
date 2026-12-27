@@ -6,7 +6,7 @@ category: "transferencia"
 importance: 4
 source: "Ramadas (X)"
 sourceUrl: "https://x.com/pabloramadas/status/2135739316265505030"
-imageUrl: "https://pbs.twimg.com/media/HaOrloCXIAAlguh.jpg"
+imageUrl: ""
 excerpt: "De acordo com o setorista Ramadas, o Vasco voltou a procurar o Cruzeiro para tentar avançar na contratação do zagueiro Fabrício Bruno. O clube mineiro espera receber 10 milhões de euros pelo jogador. O Vasco trabalha com a possibilidade de chegar a uma oferta, mas os valores ainda distanciam os clubes."
 seoTitle: "Vasco faz novo contato por Fabrício Bruno"
 seoDescription: "Segundo o setorista Ramadas, Vasco voltou a procurar o Cruzeiro pelo zagueiro Fabrício Bruno. Clube mineiro pede 10 milhões de euros pelo defensor."

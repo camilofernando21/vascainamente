@@ -6,7 +6,7 @@ category: "transferencia"
 importance: 5
 source: "Ramadas (X)"
 sourceUrl: "https://x.com/pabloramadas/status/2115500642395373663"
-imageUrl: "https://pbs.twimg.com/media/HVvEnlpXoAE8XjD.jpg"
+imageUrl: ""
 excerpt: "O setorista Ramadas informou que o Vasco fechou a contratação de Carlos Vinícius para a temporada de 2027. Como o atacante não renovou com o Grêmio, já poderia assinar pré-contrato com outro clube. Além disso, o clube exerceu o direito de compra de Robert Renan."
 seoTitle: "Vasco fecha Carlos Vinícius e compra Robert Renan"
 seoDescription: "Segundo Ramadas, Vasco acerta contratação de Carlos Vinícius para 2027 e exerce opção de compra de Robert Renan em definitivo."

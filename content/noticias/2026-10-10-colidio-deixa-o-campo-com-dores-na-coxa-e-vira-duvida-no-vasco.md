@@ -6,7 +6,7 @@ category: "elenco"
 importance: 4
 source: "GE.Globo"
 sourceUrl: "https://ge.globo.com/futebol/times/vasco/noticia/2026/10/10/colidio-sente-dores-e-substituido-e-preocupa-o-vasco.ghtml"
-imageUrl: "https://s2-ge.glbimg.com/n1jmZo5EsK_KJfYlik5Bf23ZPKE=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/J/O/U4JtMHQkSlJ0w8j9HDlw/dur-2118.jpg"
+imageUrl: ""
 excerpt: "O atacante sentiu desconforto na coxa esquerda no início do segundo tempo do duelo contra o Remo, em São Januário, e precisou ser substituído. Pedro Emanuel acionou Nuno Moreira para a vaga. A lesão preocupa o clube em semana decisiva pela Sul-Americana."
 seoTitle: "Colidio sente dores na coxa e é substituído contra o Remo"
 seoDescription: "Atacante do Vasco deixou o campo com dores na coxa esquerda no segundo tempo do jogo contra o Remo pelo Brasileirão 2026."

@@ -6,7 +6,7 @@ category: "transferencia"
 importance: 3
 source: "GE.Globo"
 sourceUrl: "https://ge.globo.com/futebol/times/vasco/noticia/2026/11/23/chances-perdidas-contra-o-bragantino-reforcam-busca-do-vasco-por-contratacoes-para-o-ataque-em-2027.ghtml"
-imageUrl: "https://s2-ge.glbimg.com/M0Vo4ARF4qnpwzKcLS3DYDJgL9Y=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/4/7/VzWCRoTGyQVmQfpn4IKQ/agif26112218143678.jpg"
+imageUrl: ""
 excerpt: "A derrota para o Bragantino voltou a expor a baixa eficácia ofensiva do Vasco em 2026. O clube já tem Carlos Vinícius, do Grêmio, com pré-contrato assinado, e estuda ao menos mais uma contratação para o setor. O orçamento pode crescer com a classificação para a Libertadores, que ficou mais distante com o resultado deste domingo."
 seoTitle: "Vasco busca reforços no ataque para 2027 após derrota"
 seoDescription: "Chances perdidas contra o Bragantino aceleram planejamento do Vasco. Carlos Vinícius já tem pré-contrato, e clube estuda mais reforços ofensivos para 2027."

@@ -6,7 +6,7 @@ category: "clube"
 importance: 3
 source: "GE.Globo"
 sourceUrl: "https://ge.globo.com/futebol/times/vasco/noticia/2026/11/06/vasco-encurta-distancia-entre-setores-e-amplia-setor-de-visitantes-para-duelo-com-o-palmeiras.ghtml"
-imageUrl: "https://s2-ge.glbimg.com/d2VL3FHhgt8P1xInIIrnzGZUFio=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/Q/B/5FKKTQSEmPPc52P9pg3g/whatsapp-image-2026-11-06-at-11.52.08-1-.jpeg"
+imageUrl: ""
 excerpt: "O Vasco conseguiu aumentar a capacidade do setor visitante de São Januário de 1 mil para 2 mil torcedores para o jogo contra o Palmeiras pela semifinal da Copa do Brasil. A mudança foi autorizada pelo Bepe após negociação que envolveu a diminuição da distância entre as torcidas, possível pelo histórico pacífico entre as duas. O estádio terá capacidade máxima em torno de 22 mil pessoas para a partida."
 seoTitle: "Vasco amplia setor visitante para jogo com Palmeiras"
 seoDescription: "Bepe autoriza aumento do setor visitante de São Januário de 1 mil para 2 mil torcedores para a semifinal da Copa do Brasil entre Vasco e Palmeiras."

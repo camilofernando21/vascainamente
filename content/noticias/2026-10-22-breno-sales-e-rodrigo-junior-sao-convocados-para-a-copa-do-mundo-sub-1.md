@@ -6,7 +6,7 @@ category: "base"
 importance: 2
 source: "Gustavo Tutinha (X)"
 sourceUrl: "https://x.com/gustavotutinha/status/2113342871135039809"
-imageUrl: "https://pbs.twimg.com/media/HVQaFwXXgAAiRaP.jpg"
+imageUrl: ""
 excerpt: "Segundo o setorista Gustavo Tutinha, o zagueiro Breno Sales e o atacante Rodrigo Junior, ambos do Vasco, foram chamados pelo técnico Carlos Eduardo Patetuci para a Copa do Mundo Sub-17 no Catar. Os dois jogadores têm apenas 16 anos e representarão o Cruzmaltino na competição da FIFA."
 seoTitle: "Breno Sales e Rodrigo Junior convocados para Copa do Mundo Sub-17"
 seoDescription: "Segundo Gustavo Tutinha, os jovens vascaínos Breno Sales e Rodrigo Junior foram chamados por Patetuci para a Copa do Mundo Sub-17 no Catar."

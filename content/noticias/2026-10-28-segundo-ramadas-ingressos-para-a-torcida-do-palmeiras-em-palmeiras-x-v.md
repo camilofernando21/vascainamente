@@ -6,7 +6,7 @@ category: "resultado"
 importance: 3
 source: "Ramadas (X)"
 sourceUrl: "https://x.com/pabloramadas/status/2115432380248838421"
-imageUrl: "https://pbs.twimg.com/media/HVuGiPVWYAAzCmC.jpg"
+imageUrl: ""
 excerpt: "O setorista Ramadas informou que a venda de ingressos para a torcida mandante no jogo entre Palmeiras e Vasco, pela Copa do Brasil, foi aberta. Até o momento, não há informações oficiais sobre a cota destinada aos vascaínos."
 seoTitle: "Ingressos Palmeiras x Vasco: venda aberta para mandante"
 seoDescription: "Segundo Ramadas, ingressos para a torcida do Palmeiras em Palmeiras x Vasco, pela Copa do Brasil, já estão à venda. Cota vascaína ainda sem informação."

@@ -6,7 +6,7 @@ category: "elenco"
 importance: 3
 source: "GE.Globo"
 sourceUrl: "https://ge.globo.com/futebol/times/vasco/noticia/2026/11/26/de-titular-absoluto-a-negociavel-como-nuno-perdeu-espaco-e-ve-futuro-indefinido-no-vasco.ghtml"
-imageUrl: "https://s2-ge.glbimg.com/4mWGskGZ7OgH-KHLy3RXevH-9Vk=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/6/z/YhiwXQTcmmWfgBhbyazQ/dur-3122.jpg"
+imageUrl: ""
 excerpt: "Antes titular absoluto do ataque, Nuno Moreira agora integra a lista de jogadores negociáveis para 2027. O português caiu de rendimento na temporada, perdeu espaço com a chegada de reforços e sofreu com lesão nas últimas rodadas. A direção planeja reformulação no setor ofensivo."
 seoTitle: "Nuno Moreira virou negociável no Vasco em 2027"
 seoDescription: "Com queda de rendimento e lesão, Nuno Moreira integra lista de negociáveis do Vasco para 2027. Adson e David também podem sair na reformulação do ataque."

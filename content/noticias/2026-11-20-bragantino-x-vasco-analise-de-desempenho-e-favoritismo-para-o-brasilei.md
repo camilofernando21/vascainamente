@@ -6,7 +6,7 @@ category: "resultado"
 importance: 3
 source: "GE.Globo"
 sourceUrl: "https://ge.globo.com/gato-mestre/dicas/noticia/2026/11/20/palpites-e-dicas-para-bragantino-x-vasco-pelo-brasileirao.ghtml"
-imageUrl: "https://s2-ge.glbimg.com/TVaOrwZ_9uLBuONq4Yr6b4FP3Q0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/5/j/tc5LBoScWSU4DeB0NLIQ/55308316203-f5fb809bc5-o.jpg"
+imageUrl: ""
 excerpt: "O Bragantino é o mandante, mas o Vasco chega embalado por quatro vitórias nos últimos cinco jogos fora de casa. A análise do Gato Mestre aponta um confronto equilibrado, com as duas equipes entre as que menos acumulam cartões amarelos no returno."
 seoTitle: "Bragantino x Vasco: análise e favoritismo"
 seoDescription: "Gato Mestre analisa Bragantino x Vasco pelo Brasileirão: desempenho, estatísticas e favoritismo para a 36ª rodada."

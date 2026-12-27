@@ -6,7 +6,7 @@ category: "elenco"
 importance: 4
 source: "GE.Globo"
 sourceUrl: "https://ge.globo.com/futebol/times/vasco/noticia/2026/10/17/paulo-henrique-e-substituido-com-dores-no-quadril-e-preocupa-o-vasco.ghtml"
-imageUrl: "https://s2-ge.glbimg.com/ULF54dCmCi9AUHqbpHbGkcb8am4=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/1/O/zHFWJVTOWGgjodSUCJmQ/whatsapp-image-2026-10-17-at-10.03.18-pm.jpeg"
+imageUrl: ""
 excerpt: "O lateral reclamou de lesão ainda no primeiro tempo do jogo contra o São Paulo e pediu substituição ao técnico Pedro Emanuel. Segundo informações do campo, Paulo Henrique não voltou do vestiário e segue com muitas dores, o que preocupa para a semifinal de volta da Sul-Americana, na terça-feira."
 seoTitle: "Paulo Henrique é dúvida para Vasco x Boca com dores no quadril"
 seoDescription: "Lateral saiu com dores no quadril no jogo contra o São Paulo e não voltou do vestiário. Situação preocupa para a decisão contra o Boca na terça."

@@ -6,7 +6,7 @@ category: "clube"
 importance: 3
 source: "GE.Globo"
 sourceUrl: "https://ge.globo.com/futebol/times/vasco/noticia/2026/10/11/vasco-e-recebido-com-festa-da-torcida-em-chegada-na-argentina.ghtml"
-imageUrl: "https://s2-ge.glbimg.com/QXPXKs5lWhDr0cQIIE_DIru9pFw=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/A/H/2C9DZIR5mBjN9JFl8jyw/whatsapp-image-2026-10-11-at-20.54.05.jpeg"
+imageUrl: ""
 excerpt: "Mais de 100 vascaínos esperaram o elenco na porta do hotel em Buenos Aires por mais de uma hora. A recepção teve gritos de 'Casaca', bandeiras, cartazes e muita emoção a dois dias do jogo contra o Boca Juniors em La Bombonera. Todos os jogadores pararam para tirar fotos com os torcedores."
 seoTitle: "Torcida do Vasco faz festa em Buenos Aires"
 seoDescription: "Mais de 100 vascaínos receberam a delegação com festa, bandeiras e gritos de 'Casaca' na porta do hotel em Buenos Aires antes do jogo contra o Boca."

@@ -6,7 +6,7 @@ category: "elenco"
 importance: 3
 source: "GE.Globo"
 sourceUrl: "https://ge.globo.com/futebol/times/vasco/noticia/2026/11/24/mentalidade-vencedora-a-expressao-que-domina-os-bastidores-do-vasco-com-pedro-emanuel.ghtml"
-imageUrl: "https://s2-ge.glbimg.com/M0Vo4ARF4qnpwzKcLS3DYDJgL9Y=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/4/7/VzWCRoTGyQVmQfpn4IKQ/agif26112218143678.jpg"
+imageUrl: ""
 excerpt: "O técnico Pedro Emanuel usou a expressão 'mentalidade vencedora' ao menos três vezes na coletiva após a derrota para o Bragantino e levou o mesmo discurso ao vestiário. Para o português, a equipe não pode se contentar com pouco e precisa adotar esse comportamento desde agora, pensando em 2027. Ele também participou ativamente na busca por reforços com perfil de liderança para a próxima temporada."
 seoTitle: "Pedro Emanuel e a 'mentalidade vencedora' no Vasco"
 seoDescription: "Técnico repetiu o termo ao menos três vezes após derrota para o Bragantino e cobrou postura vencedora do elenco visando 2027."

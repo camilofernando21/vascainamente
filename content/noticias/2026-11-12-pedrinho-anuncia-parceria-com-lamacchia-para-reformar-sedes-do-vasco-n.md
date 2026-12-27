@@ -6,7 +6,7 @@ category: "clube"
 importance: 3
 source: "GE.Globo"
 sourceUrl: "https://ge.globo.com/futebol/times/vasco/noticia/2026/11/12/pedrinho-anuncia-parceria-com-lamacchia-para-reformas-no-calabouco-e-na-lagoa-sedes-do-vasco.ghtml"
-imageUrl: "https://s2-ge.glbimg.com/hAKa2bWssCL9MwvEqUsmGcpnWyU=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/1/V/UwQQBATOC1BVayhntGKA/whatsapp-image-2026-11-12-at-22.28.42.jpeg"
+imageUrl: ""
 excerpt: "Em convenção da chapa Sempre Vasco nesta quinta-feira, na Tijuca, o presidente Pedrinho anunciou parceria com a Almirante Participações, de Marcos Lamacchia, para reformar as sedes do clube no Calabouço e na Lagoa. As obras não estão previstas em contrato, pois as sedes pertencem ao clube associativo. Em vídeo exibido no evento, Mário Junqueira, sócio de Lamacchia na SAF, confirmou o compromisso caso Pedrinho seja reeleito."
 seoTitle: "Pedrinho anuncia reforma das sedes do Vasco com Lamacchia"
 seoDescription: "Em convenção da Sempre Vasco, Pedrinho anunciou parceria com a Almirante Participações para reformar as sedes do clube no Calabouço e na Lagoa."

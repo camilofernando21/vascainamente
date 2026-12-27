@@ -6,7 +6,7 @@ category: "clube"
 importance: 3
 source: "GE.Globo"
 sourceUrl: "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/10/31/bastidores-como-venda-da-saf-do-vasco-esquenta-politica-do-palmeiras-as-vesperas-da-semifinal.ghtml"
-imageUrl: "https://s2-ge.glbimg.com/ZFFLoNZoFWDDLviz13r0sTzyF84=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/A/i/Pttl1qTt6dNE0La1Xdig/lamacchia-leila-palmeiras-vasco.png"
+imageUrl: ""
 excerpt: "A relação familiar entre Marcos Lamacchia, dono da Almirante Participações, e a presidente do Palmeiras, Leila Pereira, alimenta disputas internas no clube alviverde. A oposição já pediu o afastamento de José Roberto Lamacchia do Conselho Deliberativo, e a Anresf impôs medidas cautelares que proíbem relações comerciais entre Vasco e Palmeiras durante a análise do caso. O cenário se agrava com o confronto entre os clubes pela semifinal da Copa do Brasil neste domingo."
 seoTitle: "SAF do Vasco esquenta política do Palmeiras"
 seoDescription: "Relação entre Marcos Lamacchia e Leila Pereira agita bastidores do Palmeiras às vésperas da semifinal da Copa do Brasil contra o Vasco."

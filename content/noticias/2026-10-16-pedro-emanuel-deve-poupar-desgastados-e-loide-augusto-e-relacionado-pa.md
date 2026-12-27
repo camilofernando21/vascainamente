@@ -6,7 +6,7 @@ category: "elenco"
 importance: 3
 source: "GE.Globo"
 sourceUrl: "https://ge.globo.com/futebol/times/vasco/noticia/2026/10/16/escalacao-do-vasco-pedro-emanuel-deve-poupar-alguns-titulares-contra-o-sao-paulo.ghtml"
-imageUrl: "https://s2-ge.glbimg.com/jIMHkDw-EbZcicTgF2nHkSGwIDc=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/R/W/kk8KchT6yCTrMckTS3BA/whatsapp-image-2026-10-16-at-16.14.34.jpeg"
+imageUrl: ""
 excerpt: "O Vasco desembarcou em São Paulo nesta sexta-feira com novidades na lista de relacionados: Loide Augusto e Colidio estão confirmados no grupo. Pedro Emanuel deve fazer mudanças pontuais no time para o duelo no Morumbis, de olho no jogo de volta contra o Boca Juniors pela Sul-Americana."
 seoTitle: "Escalação do Vasco para São Paulo: Loide é relacionado"
 seoDescription: "Pedro Emanuel deve poupar desgastados para o Boca e relaciona Loide Augusto e Colidio para o duelo com o São Paulo no Morumbis pelo Brasileirão."

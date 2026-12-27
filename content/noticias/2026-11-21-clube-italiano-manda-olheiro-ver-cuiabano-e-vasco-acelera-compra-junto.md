@@ -6,7 +6,7 @@ category: "transferencia"
 importance: 4
 source: "GE.Globo"
 sourceUrl: "https://ge.globo.com/futebol/times/vasco/noticia/2026/11/21/clube-italiano-envia-olheiro-para-observar-cuiabano-e-vasco-acelera-operacao-de-compra.ghtml"
-imageUrl: "https://s2-ge.glbimg.com/1andDEvQ35GtXhLuZj1ahEA-vxs=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/L/o/v5SRyjROSPwn3WaXWs4g/agif26111919503435.jpg"
+imageUrl: ""
 excerpt: "Olheiros de um clube italiano estiveram em São Januário para observar Cuiabano na vitória sobre o Internacional. O Vasco já enviou proposta de compra ao Nottingham Forest, dono dos direitos econômicos do lateral, e quer acelerar as conversas diante do cenário. Cuiabano e seu estafe manifestaram desejo de permanecer no clube carioca."
 seoTitle: "Italiano manda olheiro ver Cuiabano; Vasco acelera compra"
 seoDescription: "Clube italiano enviou olheiros a São Januário para observar Cuiabano. Vasco acelerou proposta ao Nottingham Forest, dono dos direitos do lateral."

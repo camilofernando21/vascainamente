@@ -6,7 +6,7 @@ category: "elenco"
 importance: 4
 source: "GE.Globo"
 sourceUrl: "https://ge.globo.com/futebol/times/vasco/noticia/2026/10/11/com-bruno-duarte-e-brenner-vasco-embarca-para-argentina-para-jogo-contra-o-boca.ghtml"
-imageUrl: "https://s2-ge.glbimg.com/qcHvXr1nfilG0NYIfnx73I2kLu4=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/d/x/iOTYX9SwKzianf4QaSpA/whatsapp-image-2026-10-11-at-14.04.10-1-.jpeg"
+imageUrl: ""
 excerpt: "O Vasco viajou para a Argentina na tarde deste domingo para a semifinal da Sul-Americana contra o Boca Juniors. Bruno Duarte e Brenner retornam à lista de relacionados. Cauan Barros, Cuesta, Spinelli, Rojas e Colidio estão fora."
 seoTitle: "Vasco embarca para Buenos Aires com Bruno Duarte e Brenner"
 seoDescription: "Vasco viaja à Argentina para a semifinal da Sul-Americana. Bruno Duarte e Brenner retornam. Cuesta, Cauan Barros, Spinelli, Rojas e Colidio ficam fora."

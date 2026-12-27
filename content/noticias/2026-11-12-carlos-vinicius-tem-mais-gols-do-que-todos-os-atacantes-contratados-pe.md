@@ -6,7 +6,7 @@ category: "transferencia"
 importance: 4
 source: "GE.Globo"
 sourceUrl: "https://ge.globo.com/futebol/times/vasco/noticia/2026/11/12/alvo-do-vasco-carlos-vinicius-tem-mais-gols-do-que-todos-os-atacantes-contratados-pelo-clube-em-2026.ghtml"
-imageUrl: "https://s2-ge.glbimg.com/mEFvKsKZMTAU0hhpmC88FM6BMIk=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/Q/k/YmwMrbRAG4fHHicW9WtQ/55639510200-c00c8ccb24-4k.jpg"
+imageUrl: ""
 excerpt: "Alvo do Vasco para 2027, Carlos Vinícius soma 23 gols na temporada, superando a marca coletiva dos cinco reforços ofensivos trazidos pelo clube, que juntos anotaram 21. O clube negocia um pré-contrato com o centroavante, que decidiu não assinar nada antes do fim do Brasileirão."
 seoTitle: "Carlos Vinícius tem mais gols que todos os reforços do Vasco em 2026"
 seoDescription: "Com 23 gols na temporada, Carlos Vinícius supera a marca coletiva dos cinco atacantes contratados pelo Vasco em 2026. Clube negocia pré-contrato para 2027."

@@ -6,7 +6,7 @@ category: "elenco"
 importance: 3
 source: "LÉO LACERDA NTV (X)"
 sourceUrl: "https://x.com/leolacerdantv/status/2117261704711037166"
-imageUrl: "https://pbs.twimg.com/media/HWIF7I2XMAAuKfp.jpg"
+imageUrl: ""
 excerpt: "O setorista Léo Lacerda, do NTV, divulgou informações sobre avaliações físicas realizadas pelo Vasco. Os dados apontam sinais de fadiga em diferentes jogadores do elenco, acendendo alerta na comissão técnica."
 seoTitle: "Vasco tem jogadores com desgaste físico, diz Léo Lacerda"
 seoDescription: "Segundo o setorista Léo Lacerda, avaliações físicas do Vasco apontam sinais de fadiga em diferentes jogadores do elenco."

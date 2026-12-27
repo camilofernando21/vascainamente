@@ -6,7 +6,7 @@ category: "clube"
 importance: 3
 source: "GE.Globo"
 sourceUrl: "https://ge.globo.com/pr/futebol/times/athletico-pr/noticia/2026/11/06/athletico-identifica-torcedor-suspeito-de-gesto-racista-contra-atletas-do-vasco.ghtml"
-imageUrl: "https://s2-ge.glbimg.com/XSVEhS0UXcSyeLeAYheQI1mEjkE=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/g/r/beNzrNRe6dFuGCoJkd0w/torcedor-athletico.png"
+imageUrl: ""
 excerpt: "O Athletico informou que identificou o torcedor envolvido no suposto gesto racista praticado após a vitória do Vasco na Arena da Baixada. O clube enviou as informações às autoridades e registrou boletim de ocorrência. O caso também foi encaminhado à Câmara de Ética e Disciplina do próprio Athletico."
 seoTitle: "Athletico identifica torcedor de gesto racista contra Vasco"
 seoDescription: "Athletico identificou o torcedor suspeito de gesto racista contra jogadores do Vasco, registrou BO e encaminhou o caso à Câmara de Ética. STJD julga na segunda."

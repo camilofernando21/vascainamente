@@ -6,7 +6,7 @@ category: "base"
 importance: 2
 source: "GE.Globo"
 sourceUrl: "https://ge.globo.com/futebol/times/vasco/noticia/2026/10/20/os-riquelmes-do-vasco-as-historias-dos-jogadores-que-tem-nome-inspirado-no-presidente-do-boca.ghtml"
-imageUrl: "https://s2-ge.glbimg.com/XccD4s0Bnchyw8YsjTzlDF44XzA=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/7/n/tN2QqeQnqVyBjSUKAgxg/gettyimages-2269716187.jpg"
+imageUrl: ""
 excerpt: "Às vésperas do confronto entre Vasco e Boca Juniors no Maracanã, o clube tem dois jogadores chamados Riquelme, ambos laterais-esquerdos formados na base. A coincidência vai além do nome: os dois foram batizados em homenagem ao maior ídolo da história do adversário desta noite."
 seoTitle: "Os dois Riquelmes do Vasco antes do duelo com o Boca"
 seoDescription: "Vasco tem dois laterais-esquerdos da base chamados Riquelme, ambos batizados em homenagem ao maior ídolo do Boca Juniors, adversário desta terça."

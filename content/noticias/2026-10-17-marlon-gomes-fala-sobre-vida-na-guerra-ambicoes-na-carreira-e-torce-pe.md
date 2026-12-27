@@ -6,7 +6,7 @@ category: "transferencia"
 importance: 2
 source: "Trivela"
 sourceUrl: "https://trivela.com.br/europa/marlon-gomes-selecao-grandes-ligas-nao-esquece-vasco/"
-imageUrl: "https://trivela.com.br/thumbor/F6cC7g0B1rmzDYvuLmPtsv9EHuw=/1280x720/smart/filters:format(webp)/https%3A%2F%2Fmedia.trivela.com.br%2Fmain%2F2026%2F10%2Fmarlon-selecao.png"
+imageUrl: ""
 excerpt: "Em entrevista à Trivela, o volante Marlon Gomes abriu o jogo sobre os desafios de jogar no Shakhtar Donetsk em meio ao conflito armado na Ucrânia. Quase três anos depois da saída do Vasco, ele revela objetivos na carreira e mantém o clube no coração."
 seoTitle: "Marlon Gomes fala sobre Shakhtar, guerra e Vasco"
 seoDescription: "Em entrevista, Marlon Gomes conta como foi jogar no Shakhtar em meio à guerra na Ucrânia e revela ambições na carreira sem esquecer o Vasco."

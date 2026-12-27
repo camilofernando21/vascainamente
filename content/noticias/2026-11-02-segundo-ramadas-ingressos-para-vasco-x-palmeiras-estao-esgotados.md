@@ -6,7 +6,7 @@ category: "clube"
 importance: 3
 source: "Ramadas (X)"
 sourceUrl: "https://x.com/pabloramadas/status/2117379234247123392"
-imageUrl: "https://pbs.twimg.com/media/HWJxMCoWoAAS9Tf.jpg"
+imageUrl: ""
 excerpt: "O setorista Ramadas divulgou imagens mostrando ingressos esgotados para o jogo de volta da semifinal da Copa do Brasil entre Vasco e Palmeiras. Os setores VIP e Arquibancada aparecem sem disponibilidade na plataforma oficial de vendas."
 seoTitle: "Ingressos para Vasco x Palmeiras esgotados"
 seoDescription: "Segundo o setorista Ramadas, os ingressos para Vasco x Palmeiras pela semifinal da Copa do Brasil estão esgotados nos setores VIP e Arquibancada."

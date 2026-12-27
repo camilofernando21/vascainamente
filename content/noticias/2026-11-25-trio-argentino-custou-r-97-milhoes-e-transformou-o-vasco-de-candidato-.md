@@ -6,7 +6,7 @@ category: "elenco"
 importance: 3
 source: "GE.Globo"
 sourceUrl: "https://ge.globo.com/futebol/times/vasco/noticia/2026/11/25/como-trio-argentino-mudou-roteiro-do-vasco-de-briga-por-z-4-para-sonho-de-libertadores.ghtml"
-imageUrl: "https://s2-ge.glbimg.com/V1ncxQ4K8NevrRm4xf6xcJn1XVQ=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/2/g/JFWbDBRTmMAujVH3OUJw/agif26102920434118.jpg"
+imageUrl: ""
 excerpt: "Sosa, Colidio e Lescano chegaram na última janela e mudaram o patamar competitivo do clube. Com os três como titulares juntos, o Vasco registra quatro vitórias em seis jogos no Brasileirão. A duas rodadas do fim, o time ainda sonha com vaga na próxima Copa Libertadores."
 seoTitle: "Trio argentino custou R$ 97 mi e mudou o Vasco"
 seoDescription: "Sosa, Colidio e Lescano chegaram na última janela, custaram R$ 97 milhões e transformaram o Vasco de candidato ao Z-4 em postulante à Libertadores."

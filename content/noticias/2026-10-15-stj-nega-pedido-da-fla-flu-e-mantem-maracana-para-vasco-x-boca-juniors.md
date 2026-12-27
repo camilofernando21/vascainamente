@@ -6,7 +6,7 @@ category: "clube"
 importance: 4
 source: "Ramadas (X)"
 sourceUrl: "https://x.com/pabloramadas/status/2110772012041789639"
-imageUrl: "https://pbs.twimg.com/media/HUr33VyXsAAC5-d.jpg"
+imageUrl: ""
 excerpt: "O presidente do STJ, ministro Luis Felipe Salomão, decidiu não conhecer do pedido da FLA-FLU Serviços S.A. para suspender a decisão que garantiu o Maracanã ao Vasco. Com isso, segundo o setorista Ramadas, a tentativa de retirar o jogo do estádio via recurso federal foi barrada. Vasco x Boca Juniors segue confirmado para o dia 20 de outubro no Maracanã."
 seoTitle: "STJ nega pedido da FLA-FLU e mantém Maracanã para Vasco x Boca"
 seoDescription: "Ministro Luis Felipe Salomão indeferiu pedido da FLA-FLU Serviços para suspender decisão que garantiu o Maracanã ao Vasco no dia 20 de outubro."

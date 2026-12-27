@@ -6,7 +6,7 @@ category: "resultado"
 importance: 3
 source: "GE.Globo"
 sourceUrl: "https://ge.globo.com/futebol/times/vasco/noticia/2026/11/01/pedrinho-reclama-com-daronco-por-nao-marcacao-de-penalti-a-favor-do-vasco.ghtml"
-imageUrl: "https://s2-ge.glbimg.com/vspP_tunz2DAILiKE5AE6PHbqVk=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/Z/B/iFGS2AQ12C0CTwpdkYPg/rib1216.jpg"
+imageUrl: ""
 excerpt: "Após a derrota por 1 a 0 para o Palmeiras, o presidente do Vasco abordou o árbitro Anderson Daronco no túnel dos vestiários para reclamar de um toque de mão de Barboza na área, aos quatro minutos do segundo tempo. A conversa, flagrada pela TV Globo, terminou com um aperto de mão. O comentarista de arbitragem PC Oliveira concordou com a reclamação vascaína."
 seoTitle: "Pedrinho reclama com Daronco por pênalti não marcado"
 seoDescription: "Presidente do Vasco abordou o árbitro Anderson Daronco após derrota por 1 a 0 para o Palmeiras na semifinal da Copa do Brasil e reclamou de toque de mão de Barboza."

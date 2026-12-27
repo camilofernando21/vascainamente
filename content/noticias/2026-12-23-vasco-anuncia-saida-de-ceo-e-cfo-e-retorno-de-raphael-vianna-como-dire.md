@@ -6,7 +6,7 @@ category: "clube"
 importance: 4
 source: "GE.Globo"
 sourceUrl: "https://ge.globo.com/futebol/times/vasco/noticia/2026/12/22/vasco-anuncia-saida-de-ceo-e-chegada-de-novo-diretor-financeiro.ghtml"
-imageUrl: "https://s2-ge.glbimg.com/Om5H69yq-6WGghwVD6mdgItd46k=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2024/A/1/P03CnLQBiT9PBNhaWp3Q/agenciacorinthians-foto-225345.jpg"
+imageUrl: ""
 excerpt: "A Vasco SAF comunicou oficialmente o encerramento do contrato com a Alvarez & Marsal após a conclusão do processo de recuperação judicial. Com isso, Fred Luz e Gabriel Souza deixam os cargos de CEO e CFO, respectivamente. Raphael Vianna retorna ao clube como diretor financeiro."
 seoTitle: "Vasco anuncia saída de CEO e retorno de Raphael Vianna"
 seoDescription: "Vasco SAF encerra contrato com Alvarez & Marsal. Fred Luz e Gabriel Souza deixam o clube. Raphael Vianna retorna como CFO para 2027."

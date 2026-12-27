@@ -6,7 +6,7 @@ category: "clube"
 importance: 2
 source: "GE.Globo"
 sourceUrl: "https://ge.globo.com/futebol/times/vasco/noticia/2026/11/17/achei-torcedor-que-viralizou-ao-ameacar-jogar-sapato-em-valentim-participou-da-construcao-do-ct-do-vasco.ghtml"
-imageUrl: "https://s2-ge.glbimg.com/U-gbTduF97QNgNUPjBBcBSFjBUg=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/B/b/ignCxkTpOtN1hW4VFKYw/whatsapp-image-2026-11-17-at-17.01.48.jpeg"
+imageUrl: ""
 excerpt: "Márcio Ferreira, o 'Márcio Sapatada', contou sua história no quadro 'Virei meme' do Globo Esporte. O torcedor que ameaçou jogar um sapato em Alberto Valentim durante jogo do Vasco contra o Bangu, em 2019, acabou sendo convidado pelo clube para participar das obras do CT Moacyr Barbosa. Dono de uma empreiteira, ele também se tornou conselheiro do Vasco."
 seoTitle: "Márcio Sapatada participou da construção do CT do Vasco"
 seoDescription: "Torcedor que viralizou ao ameaçar jogar sapato em Valentim foi convidado pelo Vasco para as obras do CT Moacyr Barbosa e virou conselheiro do clube."

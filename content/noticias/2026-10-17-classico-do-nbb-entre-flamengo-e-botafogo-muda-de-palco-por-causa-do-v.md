@@ -6,7 +6,7 @@ category: "resultado"
 importance: 3
 source: "GE.Globo"
 sourceUrl: "https://ge.globo.com/basquete/nbb/noticia/2026/10/17/com-confirmacao-de-jogo-do-vasco-no-maracana-classico-do-nbb-muda-de-palco-e-tera-portoes-fechados.ghtml"
-imageUrl: "https://s2-ge.glbimg.com/u3iIaxj4j-wvhy7Xh0IQrbii7G4=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/7/P/oA0F41Qx2sjAuzzanBVg/747794-flamengoxfluminense-campeonatocarioca-maracanazinho-15-10-2026-foto-paulareis-flamengo008a9869.jpg"
+imageUrl: ""
 excerpt: "O jogo entre Flamengo e Botafogo pelo NBB, previsto para o Maracanãzinho na terça-feira (20), foi transferido para o Tijuca Tênis Clube e terá portões fechados. A mudança ocorre porque o Maracanã receberá Vasco e Boca Juniors pela semifinal da Sul-Americana no mesmo dia. O Vasco garantiu o direito ao estádio na Justiça, e todos os ingressos para a decisão já foram vendidos."
 seoTitle: "NBB muda de palco por causa do Vasco no Maracanã"
 seoDescription: "Clássico Flamengo x Botafogo pelo NBB é transferido para o Tijuca Tênis Clube após Vasco garantir Maracanã para jogo contra o Boca Juniors."

@@ -6,7 +6,7 @@ category: "elenco"
 importance: 3
 source: "LÉO LACERDA NTV (X)"
 sourceUrl: "https://x.com/leolacerdantv/status/2116602837572661593"
-imageUrl: "https://pbs.twimg.com/media/HV-ufFZXsAAXKgX.png"
+imageUrl: ""
 excerpt: "O setorista Canal do Pedrosa divulgou a provável escalação do Vasco para a semifinal da Copa do Brasil. As mudanças mais esperadas estão na zaga, nas laterais e no ataque. Saldívia, Piton e Adson entram entre os titulares."
 seoTitle: "Provável escalação do Vasco contra o Palmeiras"
 seoDescription: "Segundo o setorista Canal do Pedrosa, Vasco deve ter Saldívia, Piton e Adson entre os titulares na semifinal da Copa do Brasil contra o Palmeiras."

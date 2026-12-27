@@ -6,7 +6,7 @@ category: "resultado"
 importance: 2
 source: "GE.Globo"
 sourceUrl: "https://ge.globo.com/futebol/times/vasco/noticia/2026/10/21/meia-do-boca-juniors-responde-a-provocacao-de-thiago-mendes-com-foto-rasgando-escudo-do-vasco.ghtml"
-imageUrl: "https://s2-ge.glbimg.com/bnt5cnogUZwPhnwJ_4udiQLqJhY=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/h/d/z0LQmgRziat4BylDNFVw/whatsapp-image-2026-10-21-at-00.07.03.jpeg"
+imageUrl: ""
 excerpt: "O meia argentino respondeu à provocação do volante vascaíno com uma montagem nas redes sociais após a classificação do Boca. Thiago Mendes havia repostado imagem com o escudo xeneize sendo rasgado depois da vitória na Bombonera, apagou o post e pediu desculpas. A polêmica ainda rendeu ataques racistas ao jogador do Vasco."
 seoTitle: "Flores rasga escudo do Vasco em resposta a Thiago Mendes"
 seoDescription: "Meia do Boca Juniors publicou montagem rasgando escudo do Vasco após eliminação. Ato foi resposta à provocação de Thiago Mendes, que gerou ataques racistas ao volante."

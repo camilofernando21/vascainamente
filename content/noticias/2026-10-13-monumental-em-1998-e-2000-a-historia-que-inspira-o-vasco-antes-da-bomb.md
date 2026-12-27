@@ -6,7 +6,7 @@ category: "clube"
 importance: 3
 source: "GE.Globo"
 sourceUrl: "https://ge.globo.com/futebol/times/vasco/noticia/2026/10/13/das-glorias-no-monumental-a-bombonera-vasco-tenta-repetir-sucesso-de-semifinais-na-argentina.ghtml"
-imageUrl: "https://s2-ge.glbimg.com/fVlboVJ3Y9lhF8sPGQCmciWim9g=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2020/z/T/6raQirRzOl6vZ8leimsg/2000.jpeg"
+imageUrl: ""
 excerpt: "O Vasco enfrenta o Boca Juniors nesta terça-feira na Bombonera em busca de mais uma façanha em Buenos Aires. Dois dos três títulos sul-americanos do clube passaram por semifinais no Monumental, contra o River Plate. Agora o desafio é fazer o mesmo na casa do maior rival dos argentinos."
 seoTitle: "Vasco no Monumental em 98 e 2000: história que inspira a Bombonera"
 seoDescription: "Vasco busca repetir as glórias de 1998 e 2000 no Monumental ao enfrentar o Boca Juniors na Bombonera pela semifinal da Sul-Americana 2026."

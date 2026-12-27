@@ -6,7 +6,7 @@ category: "transferencia"
 importance: 4
 source: "GE.Globo"
 sourceUrl: "https://ge.globo.com/futebol/times/vasco/noticia/2026/12/26/al-ahli-ativa-clausula-de-renovacao-com-matheus-goncalves-em-cenario-positivo-para-o-vasco-entenda.ghtml"
-imageUrl: "https://s2-ge.glbimg.com/MQBaA5oKbiVmj385IqlFrh0mveQ=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/P/Q/DsDBkvQm23HryIhc2PIg/242b4ee7-8b62-4611-bb7c-a9a891541f56alahli-20-matheus-goncalves-00015.png"
+imageUrl: ""
 excerpt: "O Al-Ahli exerceu a cláusula de renovação automática de Matheus Gonçalves, estendendo o contrato do atacante até 2028. A mudança favorece o Vasco, que busca o jogador por empréstimo. Reunião entre o clube saudita e o staff do atleta está marcada para janeiro."
 seoTitle: "Al-Ahli renova com Matheus Gonçalves e favorece Vasco"
 seoDescription: "Al-Ahli ativa cláusula e estende contrato de Matheus Gonçalves até 2028, abrindo caminho para empréstimo ao Vasco. Reunião com o staff do jogador está marcada para 6 de janeiro."

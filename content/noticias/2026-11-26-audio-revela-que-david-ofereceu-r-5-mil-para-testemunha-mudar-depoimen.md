@@ -6,7 +6,7 @@ category: "elenco"
 importance: 5
 source: "GE.Globo"
 sourceUrl: "https://ge.globo.com/futebol/times/vasco/noticia/2026/11/26/em-audio-david-do-vasco-disse-que-ofereceu-r-5-mil-para-testemunha-mudar-depoimento.ghtml"
-imageUrl: "https://s2-ge.glbimg.com/E6ykRwPgH2Ga3hIXIcntfoPlIzI=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/y/D/o2H8QeQlGNbwxxQH7k8w/ddddddd.jpg"
+imageUrl: ""
 excerpt: "A decisão que decretou a prisão preventiva do atacante David cita mensagens e depoimentos que apontam tentativa de interferência no andamento da ação penal. Em áudio, o próprio jogador reconhece ter feito oferta financeira a uma testemunha. A juíza considerou haver indícios concretos de risco à instrução criminal e à integridade das testemunhas."
 seoTitle: "David ofereceu R$ 5 mil a testemunha, revela áudio"
 seoDescription: "Decisão judicial cita áudio em que David reconhece oferta financeira a testemunha e detalha tentativa de interferência na investigação."

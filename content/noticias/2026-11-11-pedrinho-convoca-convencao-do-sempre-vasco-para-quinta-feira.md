@@ -6,7 +6,7 @@ category: "clube"
 importance: 2
 source: "Gustavo Tutinha (X)"
 sourceUrl: "https://x.com/gustavotutinha/status/2120554833790849489"
-imageUrl: "https://pbs.twimg.com/media/HW25Ot1XAAAS35P.jpg"
+imageUrl: ""
 excerpt: "O presidente Pedrinho realiza uma convenção do movimento Sempre Vasco nesta quinta-feira, às 19h, na Casa Vila da Feira, na Tijuca. O setorista Gustavo Tutinha divulgou o evento e destacou a importância da movimentação. Na ocasião, Pedrinho deve apresentar propostas e debater os rumos do clube para o próximo triênio."
 seoTitle: "Pedrinho faz convenção do Sempre Vasco nesta quinta"
 seoDescription: "Presidente Pedrinho realiza convenção do Sempre Vasco nesta quinta, às 19h, na Tijuca. Setorista Tutinha divulgou o evento e destacou a movimentação."

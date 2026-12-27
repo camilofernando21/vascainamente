@@ -6,7 +6,7 @@ category: "transferencia"
 importance: 4
 source: "LÉO LACERDA NTV (X)"
 sourceUrl: "https://x.com/leolacerdantv/status/2120187608231710834"
-imageUrl: "https://pbs.twimg.com/media/HWxiqU6XMAAoo5m.png"
+imageUrl: ""
 excerpt: "O setorista Léo Lacerda, da NTV, apurou que o Vasco prepara uma oferta de 3,5 milhões de euros para contratar o goleiro John junto ao Nottingham Forest. A negociação envolveria também a concretização da compra de Cuiabano, em uma operação combinada com o clube inglês."
 seoTitle: "Vasco prepara oferta por John, do Nottingham Forest"
 seoDescription: "Setorista Léo Lacerda apurou que o Vasco prepara oferta de 3,5 mi de euros ao Nottingham Forest pelo goleiro John, em negociação que também envolve Cuiabano."

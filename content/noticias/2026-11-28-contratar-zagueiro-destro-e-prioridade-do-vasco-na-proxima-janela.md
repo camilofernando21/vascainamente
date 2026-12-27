@@ -6,7 +6,7 @@ category: "transferencia"
 importance: 3
 source: "GE.Globo"
 sourceUrl: "https://ge.globo.com/futebol/times/vasco/noticia/2026/11/28/vasco-tem-contratacao-de-zagueiro-destro-como-prioridade-para-a-janela-para-suprir-carencia.ghtml"
-imageUrl: "https://s2-ge.glbimg.com/KruuF-afcYdQCgHzFoX6ye0_uoE=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2025/l/w/4oYCJHQsa5gUABxKBZyg/agif25081016502696.jpg"
+imageUrl: ""
 excerpt: "O departamento de futebol do Vasco tem como principal missão na próxima janela de transferências resolver a carência histórica por um zagueiro destro titular. Pedro Emanuel, Pedrinho, Admar Lopes e Felipe concordam que essa é a maior lacuna do elenco. Saldivia e Gabriel são as opções atuais e seguem em avaliação."
 seoTitle: "Vasco prioriza zagueiro destro na próxima janela"
 seoDescription: "Departamento de futebol do Vasco quer contratar zagueiro destro titular. Pedro Emanuel e diretoria concordam: é a maior carência do elenco."

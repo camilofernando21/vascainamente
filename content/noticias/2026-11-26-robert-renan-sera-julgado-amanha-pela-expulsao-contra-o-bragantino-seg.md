@@ -6,7 +6,7 @@ category: "elenco"
 importance: 3
 source: "Ramadas (X)"
 sourceUrl: "https://x.com/pabloramadas/status/2125791294630826468"
-imageUrl: "https://pbs.twimg.com/media/HYBT29rW0AAo302.jpg"
+imageUrl: ""
 excerpt: "Segundo o setorista Ramadas, o zagueiro Robert Renan será julgado de forma on-line, em São Paulo, pelo caso da expulsão na partida contra o Bragantino. O post também menciona atualizações sobre a situação de Andrés Gómez, mas o trecho disponível não detalha a punição do meia."
 seoTitle: "Robert Renan será julgado amanhã pela expulsão"
 seoDescription: "Segundo Ramadas, o zagueiro Robert Renan será julgado on-line em São Paulo pela expulsão contra o Bragantino. Vasco prepara defesa."

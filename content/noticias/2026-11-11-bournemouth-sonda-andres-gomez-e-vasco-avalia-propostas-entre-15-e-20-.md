@@ -6,7 +6,7 @@ category: "transferencia"
 importance: 4
 source: "GE.Globo"
 sourceUrl: "https://ge.globo.com/futebol/times/vasco/noticia/2026/11/11/gomez-e-alvo-de-sondagens-da-europa-entenda-a-situacao-do-atacante-do-vasco.ghtml"
-imageUrl: "https://s2-ge.glbimg.com/58NUTZuo46bIF_mRaf_W4ZP38mM=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/Q/C/vi0CFNSLiojarWNtEjPw/74.jpg"
+imageUrl: ""
 excerpt: "O atacante colombiano recebeu contatos do clube inglês nas últimas semanas, com pedidos de informações de scout e valores. O Vasco não tem necessidade financeira de vender, mas não ofereceria grande resistência a uma oferta vantajosa para todas as partes. O departamento de futebol já mapeia opções para a posição, caso a saída se concretize."
 seoTitle: "Bournemouth sonda Gómez e Vasco avalia proposta"
 seoDescription: "Bournemouth buscou informações sobre Andrés Gómez. Vasco cogita propostas de 15 a 20 milhões de euros, mas não tem pressa para vender o atacante."

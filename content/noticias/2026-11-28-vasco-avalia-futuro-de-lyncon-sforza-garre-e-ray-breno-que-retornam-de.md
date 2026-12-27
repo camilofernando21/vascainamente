@@ -6,7 +6,7 @@ category: "elenco"
 importance: 3
 source: "GE.Globo"
 sourceUrl: "https://ge.globo.com/futebol/times/vasco/noticia/2026/11/28/vasco-avalia-futuro-de-quatro-atletas-que-retornam-de-emprestimo-entenda-cada-situacao.ghtml"
-imageUrl: "https://s2-ge.glbimg.com/aOc-tYjxqRBSOXDgP4esXyp7_-E=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/4/b/n7j7cZRS6Rw22IUbnGcA/55576428815-9aabb878d6-k.jpg"
+imageUrl: ""
 excerpt: "O clube estuda os primeiros passos para 2027 e já tem posição sobre cada um dos quatro atletas. Lyncon recebeu a melhor avaliação e será observado no Carioca. Os outros três não estão nos planos e devem ser negociados ou reemprestados."
 seoTitle: "Vasco avalia futuro de Lyncon, Sforza, Garré e Ray Breno"
 seoDescription: "Clube define os rumos dos quatro atletas que retornam de empréstimo: Lyncon tem a melhor avaliação; Garré, Sforza e Ray Breno devem ser negociados em 2027."

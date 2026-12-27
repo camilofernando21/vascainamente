@@ -6,7 +6,7 @@ category: "resultado"
 importance: 4
 source: "GE.Globo"
 sourceUrl: "https://ge.globo.com/rj/futebol/brasileirao-serie-a/noticia/2026/11/19/vasco-x-internacional-onde-assistir-ao-vivo-horario-e-escalacoes.ghtml"
-imageUrl: "https://s2-ge.glbimg.com/D8fwdpSJAoTrMT4qKWZFj_X_GPA=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/E/8/YoAKEYQYebWGtGb3jfAw/sao-januario.jpeg"
+imageUrl: ""
 excerpt: "Vasco e Internacional se enfrentam nesta quinta-feira, às 19h30, em São Januário, pela 35ª rodada do Brasileirão. Premiere e SporTV transmitem ao vivo. Thiago Mendes e Sosa treinaram normalmente e devem ser titulares."
 seoTitle: "Vasco x Inter: onde assistir, horário e escalações"
 seoDescription: "Vasco x Internacional pela 35ª rodada do Brasileirão: onde assistir, horário, prováveis escalações e desfalques dos dois times."

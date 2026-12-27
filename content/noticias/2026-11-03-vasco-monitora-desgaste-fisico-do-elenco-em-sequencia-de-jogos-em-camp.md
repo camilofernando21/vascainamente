@@ -6,7 +6,7 @@ category: "elenco"
 importance: 3
 source: "GE.Globo"
 sourceUrl: "https://ge.globo.com/futebol/times/vasco/noticia/2026/11/03/vasco-adota-cautela-com-sequencia-em-campos-sinteticos-em-meio-a-casos-de-desgaste-no-elenco.ghtml"
-imageUrl: "https://s2-ge.glbimg.com/JFWN_A1kubEE-6Fa50ZN-cfB8kU=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/g/c/JrZWoyT6AuqWGPP658Zw/rib1960.jpg"
+imageUrl: ""
 excerpt: "O Vasco acumulará três jogos seguidos em gramados sintéticos quando enfrentar o Athletico-PR. A sequência preocupa o clube em meio a casos de fadiga no elenco em momento decisivo da temporada. Pedro Emanuel admitiu o alerta e tem promovido rodízio para evitar desfalques."
 seoTitle: "Vasco monitora desgaste em sequência de campos sintéticos"
 seoDescription: "O Vasco acumula três jogos seguidos em gramados sintéticos e enfrenta casos de fadiga no elenco. Pedro Emanuel admite alerta e faz rodízio de titulares."

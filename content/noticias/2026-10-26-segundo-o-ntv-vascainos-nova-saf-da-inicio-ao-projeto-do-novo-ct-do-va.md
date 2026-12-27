@@ -6,7 +6,7 @@ category: "clube"
 importance: 3
 source: "LÉO LACERDA NTV (X)"
 sourceUrl: "https://x.com/leolacerdantv/status/2114903663634272727"
-imageUrl: "https://pbs.twimg.com/media/HVmkfGdXIAAqTZ7.jpg"
+imageUrl: ""
 excerpt: "O canal Na Torcida Vascaínos afirma, com exclusividade, que a nova SAF do Vasco já iniciou o projeto de construção de um novo Centro de Treinamento. A iniciativa envolve a Malki Arquitetura e o escritório Bacci Marin Arquitetos."
 seoTitle: "Nova SAF inicia projeto do novo CT do Vasco"
 seoDescription: "Segundo o canal Na Torcida Vascaínos, a nova SAF do Vasco já deu início ao projeto de um novo CT com Malki Arquitetura e Bacci Marin Arquitetos."

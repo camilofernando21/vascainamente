@@ -6,7 +6,7 @@ category: "transferencia"
 importance: 3
 source: "Canal do Pedrosa (X)"
 sourceUrl: "https://x.com/pedrosa/status/2115465054694908049"
-imageUrl: "https://pbs.twimg.com/media/HVukQIVWIAA5zpO.jpg"
+imageUrl: ""
 excerpt: "O setorista Canal do Pedrosa apurou que o Vasco mantém forte interesse na contratação de Lucas Rodrigues, volante do Goiás e da Seleção Brasileira Sub-20. O desejo do clube pelo jogador é descrito como antigo. A informação surge no mesmo contexto das conversas já reveladas com Carlos Vinícius."
 seoTitle: "Vasco mira Lucas Rodrigues, do Goiás e da Seleção Sub-20"
 seoDescription: "Segundo o Canal do Pedrosa, o Vasco mantém interesse antigo na contratação de Lucas Rodrigues, volante do Goiás e da Seleção Brasileira Sub-20."

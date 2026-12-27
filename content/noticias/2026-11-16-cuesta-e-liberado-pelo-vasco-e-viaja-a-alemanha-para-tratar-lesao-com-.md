@@ -6,7 +6,7 @@ category: "transferencia"
 importance: 4
 source: "GE.Globo"
 sourceUrl: "https://ge.globo.com/futebol/times/vasco/noticia/2026/11/16/cuesta-e-liberado-pelo-vasco-e-vai-para-alemanha-tratar-lesao-com-galatasaray.ghtml"
-imageUrl: "https://s2-ge.glbimg.com/Bg4q2mNJNOYW7m-UZzOLs555MRA=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/9/B/Eo4UT3TPGOJA6yrPBTEA/hxpnhcgwqaadizw.jpg"
+imageUrl: ""
 excerpt: "O zagueiro colombiano, com lesão no quadril há três meses, foi autorizado pelo Vasco a viajar à Alemanha para ser consultado por um especialista indicado pelo Galatasaray. O clube carioca decidiu não exercer a opção de compra, e o vínculo se encerrará em dezembro. Cuesta não voltará a atuar pelo Vasco."
 seoTitle: "Cuesta é liberado pelo Vasco e vai à Alemanha tratar lesão"
 seoDescription: "Zagueiro colombiano foi liberado pelo Vasco para tratar lesão no quadril na Alemanha com suporte do Galatasaray. Vínculo termina em dezembro."

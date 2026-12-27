@@ -6,7 +6,7 @@ category: "resultado"
 importance: 3
 source: "GE.Globo"
 sourceUrl: "https://ge.globo.com/futebol/times/vasco/noticia/2026/11/27/g-7-ou-g-8-veja-cenarios-para-o-vasco-manter-sonho-de-classificacao-a-libertadores.ghtml"
-imageUrl: "https://s2-ge.glbimg.com/BKkhLeQ0TcD0ODa3_YvztFT8JDM=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/n/d/3KgMvgQMqwZBJWmeeEhQ/agif26111420492572.jpg"
+imageUrl: ""
 excerpt: "Com 47 pontos, o Vasco não alcança o G-6 e depende de combinações de resultados para brigar por uma vaga na Libertadores. O resultado da final entre Palmeiras e Estudiantes, neste sábado, define quantas vagas o Brasileirão vai distribuir. A vitória contra o Atlético-MG é obrigatória para o clube manter qualquer chance."
 seoTitle: "Cenários para o Vasco chegar à Libertadores"
 seoDescription: "Com 47 pontos, o Vasco depende de combinações para chegar ao G-7 ou G-8 e garantir vaga na Libertadores. Veja os cenários."

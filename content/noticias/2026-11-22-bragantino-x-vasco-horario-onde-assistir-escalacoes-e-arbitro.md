@@ -6,7 +6,7 @@ category: "resultado"
 importance: 4
 source: "GE.Globo"
 sourceUrl: "https://ge.globo.com/sp/vale-do-paraiba-regiao/futebol/brasileirao-serie-a/noticia/2026/11/22/bragantino-x-vasco-onde-assistir-ao-vivo-horario-e-escalacoes.ghtml"
-imageUrl: "https://s2-ge.glbimg.com/Tlcsa6Hq7dWOt2Go5wL2eBdL2OI=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/V/b/WbEhc2RBapM1u03WamMw/agif26101218270728.jpg"
+imageUrl: ""
 excerpt: "Bragantino e Vasco se enfrentam neste domingo, às 19h30, pela 36ª rodada do Brasileirão, no estádio Cícero de Souza Marques, em Bragança Paulista. Premiere e SporTV transmitem ao vivo. O Vasco chega embalado com quatro vitórias consecutivas, enquanto o Bragantino tenta se recuperar de derrota na rodada anterior."
 seoTitle: "Bragantino x Vasco: onde assistir, horário e escalações"
 seoDescription: "Bragantino x Vasco pela 36ª rodada do Brasileirão: horário, transmissão, prováveis escalações, desfalques e arbitragem do duelo deste domingo."

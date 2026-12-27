@@ -6,7 +6,7 @@ category: "resultado"
 importance: 3
 source: "LÉO LACERDA NTV (X)"
 sourceUrl: "https://x.com/leolacerdantv/status/2117428656607744501"
-imageUrl: "https://pbs.twimg.com/media/HWKeIRQXcAAB-vd.png"
+imageUrl: ""
 excerpt: "O setorista Léo Lacerda, do NTV, informou que Wilton Pereira Sampaio foi indicado pela Comissão de Arbitragem para o jogo de volta da semifinal da Copa do Brasil entre Vasco e Palmeiras. Segundo a publicação, a escolha não caiu bem no lado vascaíno."
 seoTitle: "Wilton Sampaio indicado para Vasco x Palmeiras na Copa do Brasil"
 seoDescription: "Segundo Léo Lacerda, do NTV, Wilton Pereira Sampaio foi indicado para apitar o jogo de volta da semifinal da Copa do Brasil entre Vasco e Palmeiras."

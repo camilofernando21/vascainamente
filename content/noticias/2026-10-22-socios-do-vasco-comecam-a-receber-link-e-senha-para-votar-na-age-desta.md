@@ -6,7 +6,7 @@ category: "clube"
 importance: 3
 source: "Ramadas (X)"
 sourceUrl: "https://x.com/pabloramadas/status/2113331626411204981"
-imageUrl: "https://pbs.twimg.com/media/HVQPtYGXwAApcmx.jpg"
+imageUrl: ""
 excerpt: "Segundo o setorista Ramadas, a empresa responsável pela votação da Assembleia Geral Extraordinária do Vasco já iniciou o envio das credenciais de acesso aos sócios estatutários. A votação online acontece nesta sexta-feira, dia 23, das 10h às 20h."
 seoTitle: "Vasco: sócios recebem credenciais para AGE desta sexta"
 seoDescription: "Segundo o setorista Ramadas, a Eleja Online começou a enviar link e senha aos sócios do Vasco para a votação da AGE nesta sexta-feira, 23/10."

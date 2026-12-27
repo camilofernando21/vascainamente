@@ -6,7 +6,7 @@ category: "resultado"
 importance: 3
 source: "GE.Globo"
 sourceUrl: "https://ge.globo.com/futebol/times/vasco/noticia/2026/10/16/vasco-x-boca-juniors-arbitro-da-partida-foi-alvo-de-reclamacoes-na-argentina-em-jogos-contra-brasileiros.ghtml"
-imageUrl: "https://s2-ge.glbimg.com/txLHMrLbfc5d6bT8Qav8lCZTbXs=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/l/1/qC8etVSwauHLdngclIkw/2026-05-20t022624z-1453481505-up1em5k06ryp3-rtrmadp-3-soccer-libertadores-boj-cru.jpg"
+imageUrl: ""
 excerpt: "A Conmebol confirmou Jesús Valenzuela como árbitro do jogo de volta entre Vasco e Boca Juniors, na terça-feira, no Maracanã. O venezuelano apitou Boca x Cruzeiro e Boca x Fortaleza e acumulou reclamações dos argentinos nas duas ocasiões. O Cruzmaltino joga pelo empate após vencer o jogo de ida por 1 a 0 na Bombonera."
 seoTitle: "Árbitro de Vasco x Boca tem histórico de polêmicas com argentinos"
 seoDescription: "Jesús Valenzuela foi confirmado para apitar Vasco x Boca no Maracanã. Venezuelano acumulou reclamações dos argentinos em Boca x Cruzeiro e Boca x Fortaleza."

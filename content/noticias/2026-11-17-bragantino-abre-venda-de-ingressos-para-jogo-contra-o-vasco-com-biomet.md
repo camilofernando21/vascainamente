@@ -6,7 +6,7 @@ category: "resultado"
 importance: 3
 source: "GE.Globo"
 sourceUrl: "https://ge.globo.com/sp/vale-do-paraiba-regiao/futebol/times/bragantino/noticia/2026/11/17/com-biometria-facial-obrigatoria-bragantino-inicia-venda-de-ingressos-para-jogo-contra-o-vasco-pelo-brasileirao.ghtml"
-imageUrl: "https://s2-ge.glbimg.com/Tlcsa6Hq7dWOt2Go5wL2eBdL2OI=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/V/b/WbEhc2RBapM1u03WamMw/agif26101218270728.jpg"
+imageUrl: ""
 excerpt: "Os ingressos para Bragantino x Vasco, pela 36ª rodada do Brasileirão, já estão à venda. O jogo acontece no domingo, dia 22, às 19h30, no estádio Cícero de Souza Marques, em Bragança Paulista. A entrada será feita exclusivamente por biometria facial, sem ingresso físico nem QR Code."
 seoTitle: "Ingressos Bragantino x Vasco à venda com biometria"
 seoDescription: "Ingressos para Bragantino x Vasco pela 36ª rodada do Brasileirão já estão à venda. Entrada obrigatória por biometria facial. Visitante a partir de quinta-feira."

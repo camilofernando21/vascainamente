@@ -6,7 +6,7 @@ category: "clube"
 importance: 3
 source: "Ramadas (X)"
 sourceUrl: "https://x.com/pabloramadas/status/2113787673986916573"
-imageUrl: "https://pbs.twimg.com/media/HVWur4XW4AEifET.jpg"
+imageUrl: ""
 excerpt: "O setorista Ramadas informou que a Almirante Participações já tem Admar Lopes garantido como Diretor Executivo do Vasco para 2027. A informação surge logo após a aprovação da venda da SAF pelos sócios cruzmaltinos."
 seoTitle: "Almirante garante Admar Lopes no Vasco para 2027"
 seoDescription: "Segundo o setorista Ramadas, a Almirante Participações já tem Admar Lopes confirmado como Diretor Executivo do Vasco para a temporada de 2027."

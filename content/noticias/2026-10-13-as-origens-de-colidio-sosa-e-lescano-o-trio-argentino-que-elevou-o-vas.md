@@ -6,7 +6,7 @@ category: "elenco"
 importance: 2
 source: "GE.Globo"
 sourceUrl: "https://ge.globo.com/futebol/times/vasco/noticia/2026/10/13/argentina-o-berco-do-trio-de-reforcos-que-mudou-o-patamar-do-vasco-no-ano.ghtml"
-imageUrl: "https://s2-ge.glbimg.com/dpmW_T8osqBwSPnzHAHmX4KxbZo=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/g/W/aU4SgfSAaZZeJaiA8P8Q/gemini-generated-image-3e0zbs3e0zbs3e0z.jpg"
+imageUrl: ""
 excerpt: "Os três reforços argentinos chegaram ao Vasco em 2026 e mudaram o patamar do clube na temporada. A véspera do jogo contra o Boca Juniors em Buenos Aires revelou histórias de infância, família e o caminho até São Januário. Colidio, Sosa e Lescano têm raízes diferentes na Argentina, mas um destino em comum: o Cruzmaltino."
 seoTitle: "Colidio, Sosa e Lescano: as origens do trio argentino do Vasco"
 seoDescription: "Conheça as histórias de infância e os caminhos de Colidio, Sosa e Lescano até o Vasco, o trio argentino que elevou o clube na temporada 2026."

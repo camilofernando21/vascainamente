@@ -6,7 +6,7 @@ category: "elenco"
 importance: 2
 source: "GE.Globo"
 sourceUrl: "https://ge.globo.com/futebol/times/vasco/noticia/2026/10/11/leo-jardim-se-esquiva-sobre-indefinicao-por-maracana-para-vasco-x-boca-nos-preocupamos-com-os-jogos.ghtml"
-imageUrl: "https://s2-ge.glbimg.com/U7606q63xWyIyF9aM2mg3Kd7JyI=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/T/m/szfTouSp6lAyQNYGokgQ/agif26092011084388.jpg"
+imageUrl: ""
 excerpt: "O goleiro reconheceu as idas e vindas na batalha judicial pelo estádio, mas garantiu que o elenco está de cabeça voltada para o jogo de ida da semifinal da Sul-Americana, na terça-feira. Para Léo Jardim, o aspecto mental será decisivo na Argentina. O Vasco embarcou para Buenos Aires neste sábado após treino regenerativo no CT Moacyr Barbosa."
 seoTitle: "Léo Jardim foca na Bombonera e deixa Maracanã com diretoria"
 seoDescription: "Goleiro do Vasco reconhece indefinição sobre estádio da volta, mas garante que elenco pensa só na Bombonera. Clube viajou a Buenos Aires neste sábado."

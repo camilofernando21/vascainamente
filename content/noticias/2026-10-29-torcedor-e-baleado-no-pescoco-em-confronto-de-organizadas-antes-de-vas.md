@@ -6,7 +6,7 @@ category: "clube"
 importance: 4
 source: "GE.Globo"
 sourceUrl: "https://ge.globo.com/futebol/times/vasco/noticia/2026/10/29/vasco-x-flamengo-torcedor-e-baleado-em-confronto-de-organizadas-em-duque-de-caxias.ghtml"
-imageUrl: "https://s2-ge.glbimg.com/Jh-XKzv1oP5xLg9TGV_lYFN5a6I=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/e/7/9URGqYSSGR157EimDS8w/hmmrc-hospital-dr-moacyr-do-carmo-fachada.jpeg"
+imageUrl: ""
 excerpt: "Um homem foi atingido por disparo de arma de fogo no pescoço durante confronto entre torcidas organizadas de Vasco e Flamengo em Duque de Caxias, na tarde desta quinta-feira. A vítima foi levada ao Hospital Municipal Dr. Moacyr Rodrigues do Carmo e está internada em estado grave. O caso é investigado como tentativa de homicídio pela 59ª DP."
 seoTitle: "Torcedor baleado em confronto antes de Vasco x Flamengo"
 seoDescription: "Homem foi atingido no pescoço em briga de organizadas em Duque de Caxias antes do clássico. Vítima está em estado grave após cirurgia."

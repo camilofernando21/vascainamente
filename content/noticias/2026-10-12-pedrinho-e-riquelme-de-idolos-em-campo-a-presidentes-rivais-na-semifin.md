@@ -6,7 +6,7 @@ category: "clube"
 importance: 3
 source: "GE.Globo"
 sourceUrl: "https://ge.globo.com/futebol/times/vasco/noticia/2026/10/12/pedrinho-x-riquelme-idolos-em-campo-se-reencontram-em-vasco-x-boca-como-presidentes.ghtml"
-imageUrl: "https://s2-ge.glbimg.com/vsJT1v4yqhhc63jP5b2o330blGQ=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/T/9/jMmY1nRVGcdlBGIQ8Luw/gemini-generated-image-784bi4784bi4784b.jpg"
+imageUrl: ""
 excerpt: "Pedrinho e Riquelme se reencontram nesta terça-feira, agora como presidentes de Vasco e Boca Juniors, na semifinal da Copa Sul-Americana de 2026 em La Bombonera. Os dois foram peças centrais das gerações mais vitoriosas de seus clubes e agora buscam seu primeiro título como dirigentes. Uma disputa que vai muito além do campo."
 seoTitle: "Pedrinho x Riquelme: ídolos viram presidentes rivais na Sul-Americana"
 seoDescription: "Pedrinho e Riquelme se reencontram como presidentes de Vasco e Boca Juniors na semifinal da Sul-Americana de 2026. Relembre a história dos dois ídolos."

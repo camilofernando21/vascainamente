@@ -6,7 +6,7 @@ category: "clube"
 importance: 3
 source: "GE.Globo"
 sourceUrl: "https://ge.globo.com/futebol/times/vasco/noticia/2026/11/10/vasco-fecha-participacoes-em-copas-com-r-33-milhoes-em-premiacoes.ghtml"
-imageUrl: "https://s2-ge.glbimg.com/zYLKaiDYJJjBWr-QDJTuCbiOiBc=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/I/3/hefTSWSBycvzQHItjUHg/49.jpg"
+imageUrl: ""
 excerpt: "O clube encerrou a temporada eliminado em semifinais na Copa do Brasil e na Sul-Americana, mas garantiu uma arrecadação relevante. As duas campanhas somaram R$ 33,1 milhões, valor que entra no planejamento financeiro para 2027."
 seoTitle: "Vasco arrecada R$ 33,1 mi em premiações nas copas"
 seoDescription: "Eliminado em semifinais na Copa do Brasil e na Sul-Americana, o Vasco fecha 2026 com R$ 33,1 milhões em premiações para planejar 2027."

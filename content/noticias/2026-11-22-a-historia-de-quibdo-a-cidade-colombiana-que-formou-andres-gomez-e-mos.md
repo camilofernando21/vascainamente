@@ -6,7 +6,7 @@ category: "resultado"
 importance: 2
 source: "GE.Globo"
 sourceUrl: "https://ge.globo.com/futebol/times/vasco/noticia/2026/11/22/bragantino-x-vasco-como-um-dos-lugares-mais-perigosos-da-colombia-formou-gomez-mosquera-e-arias.ghtml"
-imageUrl: "https://s2-ge.glbimg.com/680ldaDoiWh6a2FttegNppRuKik=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2023/V/b/HoFFZOSAO6gDzkikPCOg/52994225457-509bf39d64-k.jpg"
+imageUrl: ""
 excerpt: "Andrés Gómez, do Vasco, e Henry Mosquera, do Bragantino, nasceram em Quibdó, uma das regiões mais pobres e violentas da Colômbia. Os dois iniciaram suas carreiras em projetos esportivos comunitários que tiravam crianças das ruas. A história une os dois colombianos que se enfrentam neste domingo pelo Brasileirão."
 seoTitle: "Quibdó: a cidade que formou Gómez e Mosquera"
 seoDescription: "Andrés Gómez, do Vasco, e Henry Mosquera, do Bragantino, nasceram em Quibdó, uma das regiões mais pobres da Colômbia, e se formaram em projetos comunitários de futebol."

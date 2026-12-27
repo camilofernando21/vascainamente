@@ -6,7 +6,7 @@ category: "elenco"
 importance: 4
 source: "GE.Globo"
 sourceUrl: "https://ge.globo.com/futebol/times/vasco/noticia/2026/11/26/vasco-pode-rescindir-contrato-de-david-por-justa-causa-apos-prisao-especialista-explica-regras.ghtml"
-imageUrl: "https://s2-ge.glbimg.com/E6ykRwPgH2Ga3hIXIcntfoPlIzI=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/y/D/o2H8QeQlGNbwxxQH7k8w/ddddddd.jpg"
+imageUrl: ""
 excerpt: "A prisão preventiva do atacante David não permite, por si só, a rescisão do contrato por justa causa. O vínculo vai até dezembro de 2028, e a legislação exige condenação criminal definitiva para esse caminho. O clube pode, no entanto, suspender o contrato caso o jogador fique impedido de atuar por mais de 90 dias."
 seoTitle: "Prisão de David: Vasco pode rescindir o contrato?"
 seoDescription: "A prisão preventiva de David não permite rescisão imediata por justa causa. Entenda o que a lei prevê e quais caminhos o Vasco tem disponíveis."

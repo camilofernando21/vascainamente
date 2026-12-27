@@ -6,7 +6,7 @@ category: "clube"
 importance: 3
 source: "Ramadas (X)"
 sourceUrl: "https://x.com/pabloramadas/status/2118537246076760202"
-imageUrl: "https://pbs.twimg.com/media/HWaOZRHWAAANiR3.jpg"
+imageUrl: ""
 excerpt: "De acordo com informações divulgadas pelo canal AVascainos e repostadas pelo setorista Ramadas, o Corpo de Bombeiros e o Governo do Estado já emitiram o laudo de prevenção e combate a incêndio e pânico. A decisão sobre a nova capacidade do estádio ficaria agora exclusivamente nas mãos do BEPE."
 seoTitle: "Nova capacidade de São Januário depende do BEPE"
 seoDescription: "Segundo canal AVascainos, Corpo de Bombeiros já emitiu o laudo de São Januário. Decisão sobre nova capacidade ficaria agora nas mãos do BEPE."

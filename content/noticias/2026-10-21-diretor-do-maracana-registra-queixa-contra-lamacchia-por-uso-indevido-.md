@@ -6,7 +6,7 @@ category: "clube"
 importance: 3
 source: "GE.Globo"
 sourceUrl: "https://ge.globo.com/futebol/times/vasco/noticia/2026/10/21/diretor-do-maracana-registra-queixa-contra-marcos-lamacchia-por-uso-de-camarote-apos-derrota-do-vasco.ghtml"
-imageUrl: "https://s2-ge.glbimg.com/0SDoYKui5Dj0X4V2e3GReEi461A=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/Z/Q/wEcsznS8qANu5LWAFvYQ/a1.jpg"
+imageUrl: ""
 excerpt: "O diretor comercial do Consórcio Maracanã, Dilson Motta, registrou queixa na Polícia Civil contra Marcos Lamacchia, futuro dono da SAF do Vasco, por ocupar camarotes reservados a Flamengo e Fluminense durante a semifinal da Sul-Americana. O grupo de oito vascaínos, que incluía Lamacchia, se recusou inicialmente a deixar o local. O impasse foi encerrado após a realocação para o camarote 310."
 seoTitle: "Diretor do Maracanã registra queixa contra Lamacchia"
 seoDescription: "Dilson Motta, do Consórcio Maracanã, registrou queixa contra Lamacchia por ocupar camarotes de Flamengo e Fluminense após jogo do Vasco."

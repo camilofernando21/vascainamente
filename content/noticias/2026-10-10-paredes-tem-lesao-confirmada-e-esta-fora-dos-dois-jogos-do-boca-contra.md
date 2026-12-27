@@ -6,7 +6,7 @@ category: "resultado"
 importance: 3
 source: "GE.Globo"
 sourceUrl: "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/10/10/paredes-tem-lesao-no-musculo-posterior-da-coxa-e-desfalca-boca-juniors-nos-jogos-contra-o-vasco.ghtml"
-imageUrl: "https://s2-ge.glbimg.com/dMB6Y2ae60A9-XFkFXpPPTWtx3w=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/P/H/CbzytUSDOtGhsMiD297Q/afp-20261003-d24k9ta-v1-midres-fblargbocaunion.jpg"
+imageUrl: ""
 excerpt: "Exames realizados neste sábado confirmaram lesão de grau 2 no músculo isquiotibial da coxa esquerda do volante. Paredes havia saído com apenas 15 minutos em campo no empate com o Instituto, nesta sexta. O argentino é um dos principais jogadores do Boca e desfalcará o rival nas duas partidas da semifinal da Sul-Americana."
 seoTitle: "Paredes confirma lesão e desfalca Boca contra o Vasco"
 seoDescription: "Exames confirmaram lesão de grau 2 no isquiotibial de Paredes. O volante está fora dos dois jogos do Boca na semifinal da Sul-Americana contra o Vasco."

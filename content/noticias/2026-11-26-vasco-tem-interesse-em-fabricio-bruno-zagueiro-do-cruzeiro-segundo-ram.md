@@ -6,7 +6,7 @@ category: "transferencia"
 importance: 3
 source: "Ramadas (X)"
 sourceUrl: "https://x.com/pabloramadas/status/2125789442124231018"
-imageUrl: "https://pbs.twimg.com/media/HYBSOlOXwAAc-ct.jpg"
+imageUrl: ""
 excerpt: "Segundo o setorista Ramadas, o Vasco tem interesse na contratação do zagueiro Fabrício Bruno, atualmente no Cruzeiro. O defensor está no radar do clube para reforçar o sistema defensivo."
 seoTitle: "Vasco mira Fabrício Bruno, do Cruzeiro"
 seoDescription: "Segundo o setorista Ramadas, o Vasco tem interesse na contratação do zagueiro Fabrício Bruno, atualmente no Cruzeiro, para reforçar a defesa."

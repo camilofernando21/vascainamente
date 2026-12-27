@@ -6,7 +6,7 @@ category: "elenco"
 importance: 3
 source: "GE.Globo"
 sourceUrl: "https://ge.globo.com/futebol/times/vasco/noticia/2026/11/20/colidio-aponta-tres-jogos-restantes-como-finais-e-mira-g-8-vasco-precisa-estar-na-libertadores.ghtml"
-imageUrl: "https://s2-ge.glbimg.com/hDlfNkt6rjt374FWS7d_x8xkg9Y=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/2/N/dGMcuUSRyftBBlHBkfTA/31.jpg"
+imageUrl: ""
 excerpt: "Depois da vitória sobre o Internacional, Colidio afirmou que o Vasco precisa estar na Libertadores e que os três compromissos restantes serão tratados como finais. O argentino foi protagonista do triunfo com gol e assistência. Pedro Emanuel também falou concretamente sobre a briga por uma vaga na fase preliminar da competição continental."
 seoTitle: "Colidio mira Libertadores e chama jogos do Vasco de 'finais'"
 seoDescription: "Após vitória sobre o Inter, Colidio cobrou vaga na Libertadores e chamou os três jogos restantes de 'finais'. Pedro Emanuel também falou sobre o objetivo."

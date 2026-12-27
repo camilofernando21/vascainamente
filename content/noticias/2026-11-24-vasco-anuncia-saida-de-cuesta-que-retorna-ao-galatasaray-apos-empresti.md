@@ -6,7 +6,7 @@ category: "transferencia"
 importance: 4
 source: "GE.Globo"
 sourceUrl: "https://ge.globo.com/futebol/times/vasco/noticia/2026/11/24/vasco-oficializa-saida-de-cuesta.ghtml"
-imageUrl: "https://s2-ge.glbimg.com/Bg4q2mNJNOYW7m-UZzOLs555MRA=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/9/B/Eo4UT3TPGOJA6yrPBTEA/hxpnhcgwqaadizw.jpg"
+imageUrl: ""
 excerpt: "O Vasco confirmou a liberação do zagueiro Cuesta dos últimos compromissos da temporada. O colombiano estava tratando uma lesão no quadril na Alemanha e o clube decidiu não exercer a opção de compra. Rojas também foi liberado e já retornou à Colômbia."
 seoTitle: "Vasco anuncia saída de Cuesta, que volta ao Galatasaray"
 seoDescription: "Vasco confirma saída do zagueiro Cuesta, que retorna ao Galatasaray após empréstimo. Clube não exerceu opção de compra. Rojas também foi liberado."

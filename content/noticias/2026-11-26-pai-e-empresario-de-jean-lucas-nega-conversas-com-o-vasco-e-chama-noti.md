@@ -6,7 +6,7 @@ category: "transferencia"
 importance: 3
 source: "Ramadas (X)"
 sourceUrl: "https://x.com/pabloramadas/status/2125937330364031442"
-imageUrl: "https://pbs.twimg.com/media/HYDYuzmWoAAaKPT.jpg"
+imageUrl: ""
 excerpt: "Marcelo Souza, pai e procurador do meia Jean Lucas, se pronunciou nas redes sociais para desmentir as informações que ligam o jogador ao Vasco. Em publicação, classificou as notícias como 'fake news' e pediu que parassem de 'falar mentiras'. O caso contraria apuração recente do setorista Léo Lacerda, que apontava negociação avançada."
 seoTitle: "Pai de Jean Lucas nega conversas com o Vasco"
 seoDescription: "Marcelo Souza, pai e empresário do meia do Bahia, chamou de 'fake news' as notícias que ligam Jean Lucas ao Vasco e negou qualquer contato com o clube."

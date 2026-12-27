@@ -6,7 +6,7 @@ category: "transferencia"
 importance: 3
 source: "Gustavo Tutinha (X)"
 sourceUrl: "https://x.com/gustavotutinha/status/2115450803288756692"
-imageUrl: "https://pbs.twimg.com/media/HVuW9DsXwAA89a6.png"
+imageUrl: ""
 excerpt: "O setorista Gustavo Tutinha apurou que o Vasco mantém conversas com o atacante Carlos Vinícius, atualmente no Grêmio, desde o meio do ano. O clube pode estar próximo de concretizar sua primeira contratação para a temporada seguinte."
 seoTitle: "Vasco mantém conversas com Carlos Vinícius, do Grêmio"
 seoDescription: "Segundo o setorista Gustavo Tutinha, o Vasco conversa com o atacante Carlos Vinícius desde o meio do ano e pode ter sua primeira contratação para 2027."

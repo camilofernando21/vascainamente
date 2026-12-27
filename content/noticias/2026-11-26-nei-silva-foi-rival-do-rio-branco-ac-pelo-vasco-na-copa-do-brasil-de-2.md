@@ -6,7 +6,7 @@ category: "clube"
 importance: 1
 source: "GE.Globo"
 sourceUrl: "https://ge.globo.com/ac/futebol/times/rio-branco-ac/noticia/2026/11/26/tecnico-do-rio-branco-ac-nei-silva-foi-rival-do-clube-como-jogador-pelo-vasco-na-copa-do-brasil-de-2015.ghtml"
-imageUrl: "https://s2-ge.glbimg.com/UFkc3Cwq076tF6ndOlaedEOWpF8=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/F/A/HYsF79RSAuOfiqnRIJBA/1001217780.jpg"
+imageUrl: ""
 excerpt: "Anunciado como novo técnico do Rio Branco-AC para 2027, Nei Silva tem uma ligação curiosa com o clube acreano. O ex-lateral-direito atuou pelo Vasco nos dois confrontos contra o Estrelão pela primeira fase da Copa do Brasil de 2015. O Cruz-Maltino venceu as duas partidas e avançou no torneio."
 seoTitle: "Nei Silva jogou pelo Vasco contra o Rio Branco em 2015"
 seoDescription: "Novo técnico do Rio Branco-AC para 2027, Nei Silva atuou pelo Vasco nos dois confrontos contra o Estrelão na Copa do Brasil de 2015."

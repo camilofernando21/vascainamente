@@ -6,7 +6,7 @@ category: "resultado"
 importance: 4
 source: "GE.Globo"
 sourceUrl: "https://ge.globo.com/futebol/times/vasco/noticia/2026/10/13/andres-gomez-do-vasco-e-expulso-e-deixa-jogo-contra-o-boca-juniors-revoltado-veja-lance.ghtml"
-imageUrl: "https://s2-ge.glbimg.com/oL-aVoAVHUQLwhQbqOtd3L5bVKM=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/w/5/QimrBhThqB3sOYPVHFGg/2026-10-14t020249z-1777912196-up1emae05iz8q-rtrmadp-3-soccer-sudamericana-boj-vas.jpg"
+imageUrl: ""
 excerpt: "O atacante colombiano levou dois cartões amarelos em sequência no segundo tempo e deixou o campo revoltado. A expulsão aconteceu em momento de pressão do Boca Juniors e forçou Pedro Emanuel a reorganizar o time. O Vasco terminou a etapa com dez jogadores."
 seoTitle: "Andrés Gómez expulso na Bombonera após empurrar árbitro"
 seoDescription: "Atacante do Vasco levou dois amarelos em sequência no segundo tempo e deixou o campo revoltado. Veja o lance na Bombonera."

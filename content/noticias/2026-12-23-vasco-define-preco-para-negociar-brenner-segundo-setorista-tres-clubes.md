@@ -6,7 +6,7 @@ category: "transferencia"
 importance: 4
 source: "Ramadas (X)"
 sourceUrl: "https://x.com/pabloramadas/status/2135738569440297441"
-imageUrl: "https://pbs.twimg.com/media/HaOq6JUX0AAyyyX.jpg"
+imageUrl: ""
 excerpt: "De acordo com o setorista Ramadas, o Vasco fixou o valor para liberar o atacante Brenner. Três clubes da MLS já entraram em contato, e o empresário do jogador quer definir o próximo destino até o início de janeiro."
 seoTitle: "Vasco define preço para vender Brenner à MLS"
 seoDescription: "Setorista aponta que Vasco quer 3 milhões de euros por Brenner. Três clubes da MLS fizeram contato e decisão pode sair até janeiro."

@@ -6,7 +6,7 @@ category: "elenco"
 importance: 2
 source: "Trivela"
 sourceUrl: "https://trivela.com.br/europa/vasco-marlon-gomes-bastidores-ida-shakhtar-guerra/"
-imageUrl: "https://trivela.com.br/thumbor/rLHBIdRl3_PPU5rS-lU6_YDswqU=/1280x720/smart/filters:format(webp)/https%3A%2F%2Fmedia.trivela.com.br%2Fmain%2F2026%2F10%2Fmarlon-gomes.png"
+imageUrl: ""
 excerpt: "Aos 20 anos, Marlon Gomes deixou o Vasco para se aventurar no Shakhtar Donetsk, clube que atua em país em guerra com a Rússia. O volante revelou ter recebido conselhos de um ex-vascaíno para encarar o desafio e crescer fora de campo também."
 seoTitle: "Marlon Gomes revela conselho de ex-Vasco no Shakhtar"
 seoDescription: "Marlon Gomes contou que um ex-jogador do Vasco o aconselhou a amadurecer durante sua passagem pelo Shakhtar Donetsk, em país em guerra."

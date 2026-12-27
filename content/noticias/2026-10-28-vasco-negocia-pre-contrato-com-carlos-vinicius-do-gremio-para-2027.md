@@ -6,7 +6,7 @@ category: "transferencia"
 importance: 4
 source: "GE.Globo"
 sourceUrl: "https://ge.globo.com/futebol/times/vasco/noticia/2026/10/28/vasco-negocia-a-contratacao-de-carlos-vinicius-do-gremio-para-2027.ghtml"
-imageUrl: "https://s2-ge.glbimg.com/n4WjW0WIyNjA3er3lZlA6ThffcY=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/z/J/Q77UlMRMmDMll5Um94Wg/55506815381-8bc6f7bab1-k.jpg"
+imageUrl: ""
 excerpt: "O Vasco tenta a contratação de Carlos Vinícius para a temporada 2027. O centroavante está em fim de vínculo com o Grêmio e chegaria ao clube carioca sem custos de transferência. Há otimismo nos bastidores de São Januário, mas o atacante só deve assinar qualquer acordo após o Campeonato Brasileiro."
 seoTitle: "Vasco negocia pré-contrato com Carlos Vinícius para 2027"
 seoDescription: "Vasco tenta contratar Carlos Vinícius, do Grêmio, para 2027. Centroavante em fim de contrato chegaria sem custos de transferência. Há otimismo em São Januário."

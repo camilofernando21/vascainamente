@@ -6,7 +6,7 @@ category: "resultado"
 importance: 3
 source: "Ramadas (X)"
 sourceUrl: "https://x.com/pabloramadas/status/2115086135504568689"
-imageUrl: "https://pbs.twimg.com/media/HVpLkXAXIAEkF5U.jpg"
+imageUrl: ""
 excerpt: "O setorista Ramadas apurou que Jorge Carrascal foi o único dos pendurados do Flamengo a receber cartão amarelo no jogo anterior. Com isso, o meia colombiano não poderá enfrentar o Vasco no clássico de quinta-feira."
 seoTitle: "Carrascal suspenso: desfalque do Flamengo no clássico"
 seoDescription: "Segundo o setorista Ramadas, Jorge Carrascal foi advertido e será o único desfalque do Flamengo por suspensão no clássico contra o Vasco na quinta-feira."

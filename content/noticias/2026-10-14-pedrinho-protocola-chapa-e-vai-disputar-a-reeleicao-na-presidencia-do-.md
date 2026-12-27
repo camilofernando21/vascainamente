@@ -6,7 +6,7 @@ category: "clube"
 importance: 3
 source: "GE.Globo"
 sourceUrl: "https://ge.globo.com/futebol/times/vasco/noticia/2026/10/14/pedrinho-protocola-chapa-para-tentar-reeleicao-como-presidente-do-vasco.ghtml"
-imageUrl: "https://s2-ge.glbimg.com/Xpa4kIuNlwRs2290g79bVZAHCuQ=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/1/o/AAQRHvRQe6P1cv08Oz6Q/agif24081019383291.jpg"
+imageUrl: ""
 excerpt: "O atual presidente do Vasco formalizou nesta quarta-feira sua candidatura à reeleição para o triênio 2027-2029. A chapa foi montada com o apoio de José Roberto Lamacchia, Marcos Lamacchia e Mário Junqueira. As eleições estão marcadas para novembro."
 seoTitle: "Pedrinho protocola chapa para reeleição no Vasco"
 seoDescription: "Pedrinho formalizou candidatura à reeleição na presidência do Vasco para o triênio 2027-2029. Eleições acontecem em novembro."

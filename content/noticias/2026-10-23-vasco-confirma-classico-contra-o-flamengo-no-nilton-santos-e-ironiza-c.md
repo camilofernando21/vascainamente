@@ -6,7 +6,7 @@ category: "resultado"
 importance: 3
 source: "GE.Globo"
 sourceUrl: "https://ge.globo.com/futebol/times/vasco/noticia/2026/10/23/dirigente-diz-que-vasco-x-flamengo-sera-no-nilton-santos-e-ironiza-preocupado-com-gramado-do-maracana.ghtml"
-imageUrl: "https://s2-ge.glbimg.com/93QyU7Rc_iMd2uWcVDLImZvZPYA=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/n/K/sST4woSqSALSghoWG5NA/whatsapp-image-2026-10-17-at-4.13.40-pm.jpeg"
+imageUrl: ""
 excerpt: "O dirigente Alan Belaciano confirmou que o Vasco mandará o clássico contra o Flamengo no Nilton Santos. O clube tentou levar a partida para São Januário, mas não obteve autorização da polícia e da CBF. Belaciano ainda ironizou o consórcio do Maracanã, dizendo que o Vasco está 'preocupado com o gramado' do estádio."
 seoTitle: "Vasco confirma clássico contra Flamengo no Nilton Santos"
 seoDescription: "Dirigente Alan Belaciano confirmou o Nilton Santos para o clássico e ironizou o consórcio do Maracanã ao citar preocupação com o gramado do estádio."

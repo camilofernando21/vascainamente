@@ -6,7 +6,7 @@ category: "elenco"
 importance: 3
 source: "GE.Globo"
 sourceUrl: "https://ge.globo.com/futebol/times/vasco/noticia/2026/11/03/quem-e-o-9-centroavantes-do-vasco-nao-engatam-e-briga-no-ataque-esta-em-aberto.ghtml"
-imageUrl: "https://s2-ge.glbimg.com/CzsVqHrAaBv3qxNj6Anq2EbK6sY=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/d/w/7j4nk3RbCclbe3IKoaCw/5.jpg"
+imageUrl: ""
 excerpt: "Desde as saídas de Rayan e Vegetti, o Vasco contratou atacantes para a posição, mas nenhum se consolidou como referência. Bruno Duarte, Brenner, David e Spinelli somam apenas sete gols no Brasileirão. Para 2027, o clube negocia um pré-contrato com Carlos Vinícius, do Grêmio, e há otimismo nos bastidores."
 seoTitle: "Vasco não tem dono da camisa 9 no Brasileirão"
 seoDescription: "Nenhum centroavante do Vasco se firmou no Brasileirão. Bruno Duarte, Brenner, David e Spinelli somam sete gols. Clube negocia pré-contrato com Carlos Vinícius."

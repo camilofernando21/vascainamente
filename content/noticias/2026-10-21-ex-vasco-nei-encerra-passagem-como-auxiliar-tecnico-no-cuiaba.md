@@ -6,7 +6,7 @@ category: "clube"
 importance: 1
 source: "GE.Globo"
 sourceUrl: "https://ge.globo.com/mt/futebol/times/cuiaba/noticia/2026/10/21/lembra-dele-ex-inter-e-vasco-se-despede-do-cuiaba-na-reta-final-da-serie-b.ghtml"
-imageUrl: "https://s2-ge.glbimg.com/PiR5AqcU6vEvLXdfZN6UeTxlLYI=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/N/q/sGQtieSIqk9jGmu6ThEA/nei-silva-cuiaba.jpg"
+imageUrl: ""
 excerpt: "O ex-lateral-direito Nei, que defendeu o Vasco e foi campeão carioca em 2015, anunciou o fim do seu ciclo como auxiliar técnico no Cuiabá. Aos 40 anos, o profissional integrou a comissão técnica do Dourado durante a Série B de 2026. A saída acontece na reta final da competição, com o clube mato-grossense fora da briga pelo acesso."
 seoTitle: "Ex-Vasco, Nei deixa o Cuiabá na Série B 2026"
 seoDescription: "Nei, ex-lateral do Vasco e campeão carioca em 2015, anunciou o fim do ciclo como auxiliar técnico no Cuiabá durante a Série B de 2026."

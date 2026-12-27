@@ -6,7 +6,7 @@ category: "resultado"
 importance: 3
 source: "GE.Globo"
 sourceUrl: "https://ge.globo.com/futebol/times/vasco/noticia/2026/10/31/vasco-chega-a-sao-paulo-para-enfrentar-o-palmeiras-na-copa-do-brasil-veja-a-provavel-escalacao.ghtml"
-imageUrl: "https://s2-ge.glbimg.com/cirJnc-gMR9bvvpIn6PmfYZudOA=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/5/F/KOW1c6TvijSs1Io4hJAA/agif26102920080512.jpg"
+imageUrl: ""
 excerpt: "O Vasco desembarcou em São Paulo neste sábado para o jogo de ida da semifinal da Copa do Brasil contra o Palmeiras. Andrés Gómez está fora por lesão, e Pedro Emanuel tem dúvidas na lateral esquerda e na ponta direita. A provável escalação inclui Léo Jardim, Saldívia, Robert Renan, Piton ou Cuiabano, e Adson ou Marino na ponta."
 seoTitle: "Vasco em SP: escalação provável para semifinal da Copa do Brasil"
 seoDescription: "Vasco chegou a São Paulo para a semifinal da Copa do Brasil contra o Palmeiras. Andrés Gómez é desfalque e Pedro Emanuel tem dúvidas na escalação."

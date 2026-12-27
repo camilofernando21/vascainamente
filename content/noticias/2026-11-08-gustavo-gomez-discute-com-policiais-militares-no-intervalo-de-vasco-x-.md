@@ -6,7 +6,7 @@ category: "resultado"
 importance: 3
 source: "GE.Globo"
 sourceUrl: "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/11/08/gustavo-gomez-se-desentende-com-a-policia-militar-em-vasco-x-palmeiras-veja-video.ghtml"
-imageUrl: "https://s2-ge.glbimg.com/q6t2Y-C6CmxZz4-wEzxSn3xGcSE=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/a/B/b7dSm5SuqHeSdFVqy3Aw/whatsapp-image-2026-11-08-at-17.56.01.jpeg"
+imageUrl: ""
 excerpt: "Os minutos finais do primeiro tempo em São Januário foram marcados por uma confusão entre o zagueiro do Palmeiras e membros da Polícia Militar do Rio de Janeiro. Jhon Arias havia recebido amarelo por reclamação, e Gómez se envolveu em bate-boca com dois PMs em campo. Bruno Fuchs tentou apartar e ainda discutiu com um policial na saída para os vestiários."
 seoTitle: "Gómez discute com PM no intervalo de Vasco x Palmeiras"
 seoDescription: "Zagueiro do Palmeiras se envolveu em bate-boca com policiais militares nos minutos finais do primeiro tempo em São Januário. Veja o vídeo."

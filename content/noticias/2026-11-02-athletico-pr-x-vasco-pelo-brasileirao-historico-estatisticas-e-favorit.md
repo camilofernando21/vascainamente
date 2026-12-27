@@ -6,7 +6,7 @@ category: "resultado"
 importance: 3
 source: "GE.Globo"
 sourceUrl: "https://ge.globo.com/gato-mestre/dicas/noticia/2026/11/02/palpites-e-dicas-para-athletico-pr-x-vasco-pelo-brasileirao.ghtml"
-imageUrl: "https://s2-ge.glbimg.com/irUaSUhfaqYUM9ekBB_n7YH3M_w=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/W/7/B4phR3SjKNNBYBcd7Frw/torcidacapbr26-1600-scaled.jpg"
+imageUrl: ""
 excerpt: "O Vasco não vence o Athletico-PR como visitante pelo Brasileirão desde 1998. A partida acontece em meio de semana, com o time carioca de olho no segundo jogo da semifinal da Copa do Brasil no domingo seguinte. As estatísticas de mando e desempenho fora de casa pintam um cenário desafiador para o Cruz-Maltino."
 seoTitle: "Athletico-PR x Vasco: histórico e estatísticas"
 seoDescription: "Vasco não vence o Athletico-PR fora de casa desde 1998. Veja histórico, estatísticas e favoritismos para o duelo pelo Brasileirão."

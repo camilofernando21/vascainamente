@@ -6,7 +6,7 @@ category: "transferencia"
 importance: 3
 source: "LÉO LACERDA NTV (X)"
 sourceUrl: "https://x.com/leolacerdantv/status/2125545752122327529"
-imageUrl: "https://pbs.twimg.com/media/HX8N-WoXMAAHpEh.png"
+imageUrl: ""
 excerpt: "Segundo o setorista Léo Lacerda, pessoas ligadas ao departamento de futebol do Vasco conversaram com representantes de Éric Ramírez após a derrota para o Red Bull Bragantino. O Cruz-Maltino tem interesse no meia-central para a próxima temporada."
 seoTitle: "Vasco tem interesse em Éric Ramírez para 2027"
 seoDescription: "Segundo o setorista Léo Lacerda, o Vasco conversou com representantes de Éric Ramírez e demonstrou interesse no meia-central para a temporada 2027."

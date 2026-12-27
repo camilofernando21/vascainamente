@@ -6,7 +6,7 @@ category: "elenco"
 importance: 3
 source: "Ramadas (X)"
 sourceUrl: "https://x.com/pabloramadas/status/2116588193319358891"
-imageUrl: "https://pbs.twimg.com/media/HV-hvPzXQAE8nby.jpg"
+imageUrl: ""
 excerpt: "O setorista Ramadas divulgou a lista de relacionados do Vasco para a partida de ida da semifinal da Copa do Brasil contra o Palmeiras. O elenco viaja para São Paulo sob o comando de Pedro Emanuel. Robert Renan aparece entre os convocados."
 seoTitle: "Vasco divulga relacionados para Palmeiras x Vasco"
 seoDescription: "Segundo Ramadas, o Vasco viaja para São Paulo com lista de relacionados definida para a semifinal da Copa do Brasil contra o Palmeiras."

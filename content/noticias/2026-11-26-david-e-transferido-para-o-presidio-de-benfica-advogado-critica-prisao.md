@@ -6,7 +6,7 @@ category: "elenco"
 importance: 5
 source: "GE.Globo"
 sourceUrl: "https://ge.globo.com/futebol/times/vasco/noticia/2026/11/26/david-do-vasco-sera-transferido-para-cadeia-em-benfica.ghtml"
-imageUrl: "https://s2-ge.glbimg.com/97jDeRrUGeifN0t2VQQHOOPRIMQ=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/Q/e/AiFeWuSRiqI2TK4qhC3A/temp-images-1ee9f602-8be3-47da-97d6-b4109d4d9808.png"
+imageUrl: ""
 excerpt: "O atacante deixou a 14ª DP do Leblon na tarde desta quinta-feira com destino ao presídio de Benfica, na Zona Norte do Rio. O advogado classifica a prisão como descabida e desproporcional e afirma que vai recorrer com habeas corpus. O Vasco diz que acompanha o caso e não fará comentários adicionais."
 seoTitle: "David é transferido para presídio de Benfica"
 seoDescription: "Atacante do Vasco deixou a DP do Leblon e foi levado ao presídio de Benfica. Advogado critica prisão e anuncia habeas corpus."

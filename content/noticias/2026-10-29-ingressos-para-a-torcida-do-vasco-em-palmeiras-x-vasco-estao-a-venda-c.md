@@ -6,7 +6,7 @@ category: "resultado"
 importance: 3
 source: "Ramadas (X)"
 sourceUrl: "https://x.com/pabloramadas/status/2115787400244810145"
-imageUrl: "https://pbs.twimg.com/media/HVzJa8NW8AASZDo.jpg"
+imageUrl: ""
 excerpt: "O Vasco divulgou os valores dos ingressos para o setor visitante no jogo contra o Palmeiras, pela semifinal da Copa do Brasil. A venda já foi aberta para sócios e público geral. Os preços variam conforme a categoria do torcedor."
 seoTitle: "Ingressos do Vasco para Palmeiras x Vasco à venda"
 seoDescription: "Vasco divulga valores e canais de venda de ingressos para o setor visitante na semifinal da Copa do Brasil contra o Palmeiras no Nubank Parque."

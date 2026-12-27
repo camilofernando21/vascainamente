@@ -6,7 +6,7 @@ category: "clube"
 importance: 3
 source: "GE.Globo"
 sourceUrl: "https://ge.globo.com/futebol/times/vasco/noticia/2026/11/26/vasco-deixa-de-gastar-r-57-milhoes-apos-saidas-precoces-e-ganha-mais-margem-para-reforcos-em-2027.ghtml"
-imageUrl: "https://s2-ge.glbimg.com/f8P1xDVCwMi4UtOxPm4rbgM8jug=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/k/N/PTQ4ehTZyTVR2iBJay6A/gettyimages-2276747380.jpg"
+imageUrl: ""
 excerpt: "A liberação antecipada dos empréstimos de Carlos Cuesta e Johan Rojas evita gastos de R$ 50,7 milhões em opções de compra. O alívio financeiro soma ainda as saídas esperadas de pelo menos outros cinco jogadores do elenco, com impacto direto na folha mensal. A diretoria aguarda a definição da competição internacional para planejar o investimento em reforços."
 seoTitle: "Vasco economiza R$ 50,7 mi com saídas de Cuesta e Rojas"
 seoDescription: "Liberação antecipada dos empréstimos de Cuesta e Rojas poupa R$ 50,7 milhões em opções de compra e abre margem para reforços do Vasco em 2027."

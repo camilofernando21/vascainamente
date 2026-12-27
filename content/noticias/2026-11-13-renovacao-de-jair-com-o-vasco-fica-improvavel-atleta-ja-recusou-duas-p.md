@@ -6,7 +6,7 @@ category: "elenco"
 importance: 3
 source: "GE.Globo"
 sourceUrl: "https://ge.globo.com/futebol/times/vasco/noticia/2026/11/13/vasco-e-jair-vivem-impasse-e-renovacao-de-contrato-fica-improvavel-entenda-cenario.ghtml"
-imageUrl: "https://s2-ge.glbimg.com/nXABpPNXxRdKpeaqBcgNsFIMpGw=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/9/V/y3PqcFSkAxL5DzcBQBMg/dur-6257.jpg"
+imageUrl: ""
 excerpt: "A permanência de Jair no Vasco para 2027 está cada vez mais distante. O volante já recusou duas ofertas de renovação, ambas por mais um ano com redução salarial. O clube dificilmente renovará sem o corte, e o jogador aguarda uma nova proposta enquanto recebe sondagens de outros clubes."
 seoTitle: "Renovação de Jair com o Vasco fica improvável"
 seoDescription: "Jair já recusou duas propostas do Vasco com redução salarial. Clube dificilmente cede, e permanência para 2027 está cada vez mais distante."

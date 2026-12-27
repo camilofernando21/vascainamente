@@ -6,7 +6,7 @@ category: "clube"
 importance: 3
 source: "Vascainamente"
 sourceUrl: "https://www.vascainamente.com.br"
-imageUrl: "https://pbs.twimg.com/media/HaP6cW2XoAAZGqH.jpg"
+imageUrl: ""
 excerpt: "O Vasco tem prazo para apresentar à Anresf um plano de remediação na venda da SAF. No mercado, o clube trata de reforços e de possíveis saídas."
 seoTitle: "Vasco hoje: SAF, reforços e possíveis saídas"
 seoDescription: "Anresf abre prazo para ajustes na venda da SAF do Vasco. Veja também as novidades do mercado e a estreia prevista na Taça Guanabara."

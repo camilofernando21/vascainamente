@@ -6,7 +6,7 @@ category: "clube"
 importance: 3
 source: "Gustavo Tutinha (X)"
 sourceUrl: "https://x.com/gustavotutinha/status/2110783257654460925"
-imageUrl: "https://pbs.twimg.com/media/HUsCLK6W8AIoTbG.jpg"
+imageUrl: ""
 excerpt: "Segundo o setorista Gustavo Tutinha, o presidente Pedrinho avisou que o contrato e todo o processo de licitação do Maracanã serão minuciosamente investigados. O Vasco e o novo investidor, a Almirante Participações, entram de vez na briga pelo estádio. A declaração teria sido feita no dia da aprovação da proposta pelo Conselho Deliberativo."
 seoTitle: "Vasco vai investigar processo licitatório do Maracanã"
 seoDescription: "Segundo o setorista Gustavo Tutinha, Pedrinho avisou que o contrato e todo o processo de licitação do Maracanã serão minuciosamente investigados pelo Vasco."

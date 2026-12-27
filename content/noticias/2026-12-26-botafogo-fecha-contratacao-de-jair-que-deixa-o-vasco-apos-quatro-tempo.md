@@ -6,7 +6,7 @@ category: "transferencia"
 importance: 4
 source: "Ramadas (X)"
 sourceUrl: "https://x.com/pabloramadas/status/2136912915433508903"
-imageUrl: "https://pbs.twimg.com/media/HafW97DXgAINDzC.jpg"
+imageUrl: ""
 excerpt: "Segundo o setorista Ramadas, o volante Jair acertou com o Botafogo para 2027. O jogador não chegou a um acordo para renovar o contrato com o Cruz-Maltino e encerra uma passagem de quatro temporadas por São Januário."
 seoTitle: "Jair acerta com o Botafogo e deixa o Vasco"
 seoDescription: "Segundo o setorista Ramadas, o volante Jair fechou com o Botafogo para 2027 após não renovar com o Vasco. Foram 96 jogos em quatro temporadas por São Januário."

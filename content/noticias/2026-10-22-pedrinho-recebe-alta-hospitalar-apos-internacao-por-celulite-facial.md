@@ -6,7 +6,7 @@ category: "clube"
 importance: 2
 source: "GE.Globo"
 sourceUrl: "https://ge.globo.com/futebol/times/vasco/noticia/2026/10/22/pedrinho-do-vasco-deixa-o-hospital-apos-internacao-por-celulite-facial.ghtml"
-imageUrl: "https://s2-ge.glbimg.com/99sLg3m9hI_sRj2tAaz1avSt8Ng=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/A/E/tWpiodRtm2q0cmO2Whzw/agif26012919362586.jpg"
+imageUrl: ""
 excerpt: "O presidente do Vasco deixou o hospital nesta quinta-feira, dias após ser internado com celulite facial. Pedrinho usou as redes sociais para agradecer as mensagens de apoio recebidas durante o período de recuperação. O dirigente não havia acompanhado o jogo contra o Boca Juniors por causa da internação."
 seoTitle: "Pedrinho recebe alta após celulite facial"
 seoDescription: "Presidente do Vasco deixou o hospital nesta quinta-feira após internação por celulite facial. Pedrinho agradeceu apoio nas redes sociais."

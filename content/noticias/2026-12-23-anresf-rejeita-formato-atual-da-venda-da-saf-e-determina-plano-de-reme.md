@@ -6,7 +6,7 @@ category: "clube"
 importance: 5
 source: "Ramadas (X)"
 sourceUrl: "https://x.com/pabloramadas/status/2135826911460983152"
-imageUrl: "https://pbs.twimg.com/media/HaP6cW2XoAAZGqH.jpg"
+imageUrl: ""
 excerpt: "A 2ª Turma de Julgamento da ANRESF decidiu, por unanimidade, que a aquisição de 90% da SAF pela Almirante Participações configura controle ou influência significativa vedada entre clubes da mesma competição. No formato proposto, a operação não pode ser concluída. A agência determinou a apresentação de um plano de remediação antes de aprovar o negócio."
 seoTitle: "ANRESF rejeita formato da venda da SAF do Vasco"
 seoDescription: "A ANRESF decidiu por unanimidade que a aquisição de 90% da SAF do Vasco pela Almirante Participações não pode ser concluída no formato proposto."

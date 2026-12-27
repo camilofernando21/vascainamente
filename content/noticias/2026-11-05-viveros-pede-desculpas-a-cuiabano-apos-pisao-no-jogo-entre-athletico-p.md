@@ -6,7 +6,7 @@ category: "resultado"
 importance: 2
 source: "GE.Globo"
 sourceUrl: "https://ge.globo.com/pr/futebol/times/athletico-pr/noticia/2026/11/05/viveros-publica-pedido-de-desculpas-a-cuiabano-apos-pisao-em-athletico-x-vasco.ghtml"
-imageUrl: "https://s2-ge.glbimg.com/VqvZGadYkFffTSrUl9XhwMVH8hE=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/2/U/HHD2HUTo63BnLMc2DL7w/viveros-gif.gif"
+imageUrl: ""
 excerpt: "O atacante Viveros, do Athletico-PR, usou as redes sociais para pedir desculpas a Cuiabano pelo pisão na barriga do lateral do Vasco durante a partida pela Série A. O colombiano afirmou que não teve a intenção de machucar o adversário e lamentou o ocorrido. Viveros foi expulso com cartão vermelho direto na jogada e foi denunciado pelo STJD."
 seoTitle: "Viveros pede desculpas a Cuiabano após pisão em Athletico x Vasco"
 seoDescription: "Atacante do Athletico-PR publicou pedido de desculpas nas redes sociais após pisão em Cuiabano, do Vasco. Viveros foi expulso e denunciado pelo STJD."

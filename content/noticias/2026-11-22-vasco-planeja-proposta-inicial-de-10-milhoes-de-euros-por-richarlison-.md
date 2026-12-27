@@ -6,7 +6,7 @@ category: "transferencia"
 importance: 4
 source: "Ramadas (X)"
 sourceUrl: "https://x.com/pabloramadas/status/2124603189844414644"
-imageUrl: "https://pbs.twimg.com/media/HXwa5_HWIAAyQfC.jpg"
+imageUrl: ""
 excerpt: "Segundo o setorista Ramadas, o Vasco pretende fazer uma oferta inicial de 10 milhões de euros ao Tottenham pelo atacante Richarlison. O mesmo repórter lembra que, na janela anterior, o clube chegou a oferecer 20 milhões de euros pelo jogador."
 seoTitle: "Vasco planeja proposta de €10 mi por Richarlison"
 seoDescription: "Segundo o setorista Ramadas, Vasco deve fazer oferta inicial de 10 milhões de euros ao Tottenham para tentar contratar Richarlison em 2026."

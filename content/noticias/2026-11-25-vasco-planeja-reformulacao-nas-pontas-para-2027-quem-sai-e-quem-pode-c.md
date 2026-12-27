@@ -6,7 +6,7 @@ category: "transferencia"
 importance: 3
 source: "GE.Globo"
 sourceUrl: "https://ge.globo.com/futebol/times/vasco/noticia/2026/11/25/vasco-planeja-reformulacao-para-as-opcoes-nas-pontas-veja-quem-deve-sair.ghtml"
-imageUrl: "https://s2-ge.glbimg.com/xdmHjHUiZ5oO972IU5W-tAyWZx8=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/n/M/K5QTgFQhWgLb37mh72AQ/dur-3275.jpg"
+imageUrl: ""
 excerpt: "O Vasco quer contratar de dois a três atacantes de lado para a próxima temporada. Loide Augusto não fica, e Nuno Moreira, Adson e David são vistos como negociáveis. Um dos nomes no radar para reforçar o setor é Kaio César, do Al-Hilal, em empréstimo ao Corinthians."
 seoTitle: "Vasco planeja reformulação nas pontas para 2027"
 seoDescription: "Vasco quer de dois a três reforços nas pontas para 2027. Loide Augusto sai; Nuno Moreira, Adson e David são negociáveis. Kaio César está no radar."

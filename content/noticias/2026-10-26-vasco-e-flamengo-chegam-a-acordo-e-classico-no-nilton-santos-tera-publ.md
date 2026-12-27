@@ -6,7 +6,7 @@ category: "resultado"
 importance: 3
 source: "GE.Globo"
 sourceUrl: "https://ge.globo.com/futebol/times/vasco/noticia/2026/10/26/vasco-x-flamengo-no-nilton-santos-sera-com-publico-dividido-igualmente.ghtml"
-imageUrl: "https://s2-ge.glbimg.com/ZKtH9ICiaRX0XFY9Gk07vAKwq8U=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2025/t/d/X0gah3QXCTDfGJbcrDmA/whatsapp-image-2025-03-01-at-17.23.36.jpeg"
+imageUrl: ""
 excerpt: "A divisão de ingressos para o clássico de quinta-feira no Nilton Santos mudou após negociação entre os clubes com intermediação da Ferj. O Vasco havia planejado uma divisão de 90% a 10% para sua torcida, mas o acordo igualou as cotas. Uma reunião está marcada para esta terça-feira para definir mobilidade e segurança."
 seoTitle: "Vasco x Flamengo: público dividido igualmente no Nilton Santos"
 seoDescription: "Vasco e Flamengo acertam divisão igualitária de ingressos para o clássico de quinta-feira no Nilton Santos pela 33ª rodada do Brasileirão."

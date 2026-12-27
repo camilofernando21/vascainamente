@@ -6,7 +6,7 @@ category: "transferencia"
 importance: 4
 source: "LÉO LACERDA NTV (X)"
 sourceUrl: "https://x.com/leolacerdantv/status/2125407568386527244"
-imageUrl: "https://pbs.twimg.com/media/HX72cm5WUAArCXn.png"
+imageUrl: ""
 excerpt: "O Vasco voltou a negociar com o Zenit pela contratação do zagueiro Nino, de acordo com o setorista Léo Lacerda. O clube russo exige 12 milhões de euros pelo jogador, enquanto o Cruz-Maltino tenta fechar o negócio por 8 milhões de euros, o mesmo valor oferecido em agosto do ano passado."
 seoTitle: "Vasco retoma negociação com Zenit por Nino"
 seoDescription: "Segundo o setorista Léo Lacerda, Vasco retomou conversas com o Zenit por Nino. Russo pede 12 mi de euros; Cruz-Maltino oferece 8 mi."

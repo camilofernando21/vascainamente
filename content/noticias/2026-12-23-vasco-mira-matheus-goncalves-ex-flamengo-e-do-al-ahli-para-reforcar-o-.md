@@ -6,7 +6,7 @@ category: "transferencia"
 importance: 4
 source: "GE.Globo"
 sourceUrl: "https://ge.globo.com/futebol/times/vasco/noticia/2026/12/21/longe-de-kaio-cesar-vasco-mira-matheus-goncalves-ex-flamengo-para-reforcar-o-ataque.ghtml"
-imageUrl: "https://s2-ge.glbimg.com/MQBaA5oKbiVmj385IqlFrh0mveQ=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/P/Q/DsDBkvQm23HryIhc2PIg/242b4ee7-8b62-4611-bb7c-a9a891541f56alahli-20-matheus-goncalves-00015.png"
+imageUrl: ""
 excerpt: "Com as conversas por Kaio César sem evolução, o Vasco colocou Matheus Gonçalves, atacante de 21 anos do Al-Ahli, como alvo para o setor. PSV e Grêmio também têm interesse no jogador. As diretorias do Vasco e do Al-Ahli devem se reunir em janeiro para debater condições e valores."
 seoTitle: "Vasco mira Matheus Gonçalves, ex-Flamengo, no Al-Ahli"
 seoDescription: "Sem avanço por Kaio César, Vasco coloca Matheus Gonçalves, atacante de 21 anos do Al-Ahli, na mira para reforçar o ataque em 2027."

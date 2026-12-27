@@ -6,7 +6,7 @@ category: "elenco"
 importance: 2
 source: "GE.Globo"
 sourceUrl: "https://ge.globo.com/futebol/times/vasco/noticia/2026/10/31/voce-sabia-em-ascensao-no-vasco-marino-ja-trabalhou-com-abel-ferreira-e-fez-dupla-com-endrick-no-palmeiras.ghtml"
-imageUrl: "https://s2-ge.glbimg.com/wCmDBPgEH0XbO06pYv_xDvHMJdw=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2025/6/A/ldNxdcRieOkp5IzAN5HA/marino-hinestroza-palmeiras.jpg"
+imageUrl: ""
 excerpt: "Poucos torcedores sabem, mas Marino Hinestroza já vestiu outra camisa brasileira antes do Vasco. O colombiano foi contratado pelo Palmeiras em 2020, atuou no sub-20 ao lado de Endrick e treinou com o time profissional de Abel Ferreira. Agora, em sua melhor fase no Cruz-Maltino, ele reencontra o clube paulista na semifinal da Copa do Brasil."
 seoTitle: "Marino Hinestroza jogou no Palmeiras antes do Vasco"
 seoDescription: "Antes de chegar ao Vasco, Marino Hinestroza atuou no Palmeiras em 2020, treinou com Abel Ferreira e fez dupla com Endrick no sub-20."

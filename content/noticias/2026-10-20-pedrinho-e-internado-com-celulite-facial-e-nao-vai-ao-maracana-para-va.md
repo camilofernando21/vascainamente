@@ -6,7 +6,7 @@ category: "clube"
 importance: 3
 source: "GE.Globo"
 sourceUrl: "https://ge.globo.com/futebol/times/vasco/noticia/2026/10/20/pedrinho-e-internado-com-celulite-facial-e-nao-vai-ao-maracana-para-vasco-x-boca.ghtml"
-imageUrl: "https://s2-ge.glbimg.com/99sLg3m9hI_sRj2tAaz1avSt8Ng=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/A/E/tWpiodRtm2q0cmO2Whzw/agif26012919362586.jpg"
+imageUrl: ""
 excerpt: "O presidente do Vasco foi hospitalizado nesta terça-feira com um quadro de celulite facial. Por causa da internação, Pedrinho não acompanhará pessoalmente o duelo decisivo contra o Boca Juniors no Maracanã. A semifinal de volta da Copa Sul-Americana acontece nesta noite."
 seoTitle: "Pedrinho internado com celulite facial e fora do Maracanã"
 seoDescription: "Presidente do Vasco foi internado com celulite facial e não acompanha o duelo decisivo contra o Boca Juniors pelo Maracanã nesta terça-feira."

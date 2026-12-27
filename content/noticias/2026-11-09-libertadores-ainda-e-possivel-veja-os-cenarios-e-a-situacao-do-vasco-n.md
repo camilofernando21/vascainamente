@@ -6,7 +6,7 @@ category: "resultado"
 importance: 3
 source: "GE.Globo"
 sourceUrl: "https://ge.globo.com/futebol/times/vasco/noticia/2026/11/09/ainda-e-possivel-chegar-a-libertadores-entenda-os-cenarios-e-veja-situacao-do-vasco-no-brasileirao.ghtml"
-imageUrl: "https://s2-ge.glbimg.com/zYLKaiDYJJjBWr-QDJTuCbiOiBc=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/I/3/hefTSWSBycvzQHItjUHg/49.jpg"
+imageUrl: ""
 excerpt: "A eliminação na Copa do Brasil tirou do Vasco a rota mais direta à Libertadores de 2027, mas o clube ainda pode chegar à competição pelo Campeonato Brasileiro. Para isso, precisa vencer jogos em atraso e torcer por uma combinação de resultados nas outras competições. Com 41 pontos, o time está na 13ª posição e também ainda não está livre do risco de rebaixamento."
 seoTitle: "Vasco pode ir à Libertadores? Cenários no Brasileirão"
 seoDescription: "Eliminado na Copa do Brasil, Vasco ainda pode chegar à Libertadores de 2027 pelo Brasileirão. Veja cenários, situação na tabela e próximos jogos."

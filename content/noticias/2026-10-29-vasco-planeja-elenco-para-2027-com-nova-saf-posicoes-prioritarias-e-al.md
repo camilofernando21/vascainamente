@@ -6,7 +6,7 @@ category: "transferencia"
 importance: 4
 source: "GE.Globo"
 sourceUrl: "https://ge.globo.com/futebol/times/vasco/noticia/2026/10/29/com-nova-saf-vasco-comeca-a-planejar-elenco-para-2027-veja-quais-posicoes-terao-reforcos.ghtml"
-imageUrl: "https://s2-ge.glbimg.com/G_qeklNnVnyXGIrw3c8lT7NKEsw=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/2/N/6WAW4MRhCccoPXhIC4cg/saveclip.app-864936819-18020504582944656-6720664967379909406-n.jpg"
+imageUrl: ""
 excerpt: "Com o orçamento inicial da Almirante Participações já sinalizado, o Vasco acelerou o contato com reforços para 2027. Carlos Vinícius é um dos alvos, e o clube traçou prioridades em outras posições. A diretoria quer assumir mais controle no planejamento, com Admar Lopes, Pedrinho e Felipe Loureiro mantendo influência."
 seoTitle: "Vasco planeja elenco 2027: posições e alvos definidos"
 seoDescription: "Com nova SAF e orçamento sinalizado, Vasco já tem prioridades para 2027: volante, zagueiro, ponta e compras de Robert Renan e Cuiabano."

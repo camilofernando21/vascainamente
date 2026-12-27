@@ -6,7 +6,7 @@ category: "transferencia"
 importance: 3
 source: "GE.Globo"
 sourceUrl: "https://ge.globo.com/futebol/times/vasco/noticia/2026/12/21/apos-nao-renovar-com-o-vasco-daniel-fuzato-acerta-com-a-portuguesa.ghtml"
-imageUrl: "https://s2-ge.glbimg.com/LCKqJY0J9F6ajre5dMJE7Ruhf5A=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2025/j/9/7Ncir7R9eQfbRUV8b57g/agif25011701583367.jpg"
+imageUrl: ""
 excerpt: "O goleiro Daniel Fuzato deixa o Vasco após o término do contrato no fim de dezembro. Sem intenção de renovar por parte da diretoria, ele assinou com a Portuguesa até o fim de 2027. Com a saída definida, o clube busca um goleiro experiente na Série A para ser o substituto de Léo Jardim."
 seoTitle: "Fuzato deixa o Vasco e acerta com a Portuguesa"
 seoDescription: "Sem renovação, Daniel Fuzato assina com a Portuguesa até 2027. Vasco busca goleiro experiente na Série A para ser reserva de Léo Jardim."

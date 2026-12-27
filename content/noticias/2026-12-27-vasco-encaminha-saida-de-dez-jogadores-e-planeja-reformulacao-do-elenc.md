@@ -6,7 +6,7 @@ category: "elenco"
 importance: 4
 source: "GE.Globo"
 sourceUrl: "https://ge.globo.com/futebol/times/vasco/noticia/2026/12/27/vasco-encaminha-a-saida-de-dez-atletas-e-segue-reformulacao-para-enxugar-elenco.ghtml"
-imageUrl: "https://s2-ge.glbimg.com/BkB8bUmv5Cgjx6x2hPFQKrRwgzs=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/y/1/eVUN5BQZABR1OtbHiVpw/agif26101020000542.jpg"
+imageUrl: ""
 excerpt: "O Vasco já tem dez saídas encaminhadas para a próxima temporada, entre contratos encerrados, empréstimos e transferências definitivas. O clube, agora sob a nova SAF, quer enxugar o elenco e buscar reforços para reduzir a diferença entre titulares e reservas. A lista de saídas ainda pode crescer nas próximas semanas."
 seoTitle: "Vasco encaminha saída de dez jogadores para 2027"
 seoDescription: "Vasco tem dez saídas encaminhadas para 2027: contratos encerrados, empréstimos e transferências. Lista pode crescer nas próximas semanas."

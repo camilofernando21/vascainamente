@@ -6,7 +6,7 @@ category: "base"
 importance: 3
 source: "GE.Globo"
 sourceUrl: "https://ge.globo.com/futebol/times/vasco/noticia/2026/12/25/joia-2027-andrey-fernandes-o-baixinho-de-500-gols-que-se-inspira-em-romario-para-brilhar-no-vasco.ghtml"
-imageUrl: "https://s2-ge.glbimg.com/1Cv1_bW8bROvuwktReQkCIICIQ0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/T/i/MkBu2sSSmRUhxAN6FDGw/6-1-.jpg"
+imageUrl: ""
 excerpt: "Com 43 gols em 51 jogos e cinco títulos no sub-20 em 2026, Andrey Fernandes é a maior aposta da base vascaína para 2027. Baixinho como Romário, o atacante usa a inteligência para compensar o que não tem de físico e já tem o aval de Pedro Emanuel para ganhar espaço no profissional. A família saiu de Maringá quando ele tinha oito anos para realizar um sonho que está longe de terminar."
 seoTitle: "Andrey Fernandes: a joia do Vasco para 2027"
 seoDescription: "Com 500 gols na base e Romário como referência, Andrey Fernandes chega ao profissional do Vasco em 2027 com cinco títulos e aval de Pedro Emanuel."

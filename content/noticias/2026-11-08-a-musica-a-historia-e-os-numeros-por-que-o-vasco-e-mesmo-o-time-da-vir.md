@@ -6,7 +6,7 @@ category: "resultado"
 importance: 3
 source: "GE.Globo"
 sourceUrl: "https://ge.globo.com/futebol/times/vasco/noticia/2026/11/08/time-da-virada-como-musica-que-ecoa-nas-arquibancadas-serve-de-inspiracao-para-o-vasco.ghtml"
-imageUrl: "https://s2-ge.glbimg.com/EX41P2lwhOUj2w9m1qplEeqvh3o=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/h/U/6eQwcURDAGimZAYiHiGQ/2026-10-25t000043z-1717896034-up1emap00165r-rtrmadp-3-soccer-brazil-vas-cor.jpg"
+imageUrl: ""
 excerpt: "O cântico mais famoso das arquibancadas de São Januário nasceu em 1988 e virou identidade do clube. Em 2026, o Vasco comprova o apelido com oito vitórias de virada, mais do que qualquer outro time do futebol brasileiro. A semifinal contra o Palmeiras é a hora de provar tudo isso de novo."
 seoTitle: "Vasco: a música da virada e os números em 2026"
 seoDescription: "O cântico nasceu em 1988 e virou identidade. Em 2026, o Vasco tem oito vitórias de virada, mais do que qualquer rival. Agora é a vez do Palmeiras."

@@ -6,7 +6,7 @@ category: "resultado"
 importance: 3
 source: "GE.Globo"
 sourceUrl: "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/10/19/paredes-treina-e-anima-torcida-do-boca-antes-de-duelo-com-o-vasco-o-show-tem-que-continuar.ghtml"
-imageUrl: "https://s2-ge.glbimg.com/PE7NX6RzvPPoYXezP3J2NyZedFU=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/h/z/eIQofKS7e8OnadspKYNw/paredesss.jpg"
+imageUrl: ""
 excerpt: "O volante Leandro Paredes apareceu sem limitações no treino do Boca Juniors nesta segunda-feira, véspera da semifinal de volta da Sul-Americana. O técnico Arruabarrena não descartou sua utilização, mas admitiu que há risco. O Boca até ilustrou o vídeo com a música 'O show tem que continuar'."
 seoTitle: "Paredes treina e pode jogar contra o Vasco no Maracanã"
 seoDescription: "Volante do Boca aparece sem limitações no CT do Flamengo véspera da semifinal. Técnico não descarta sua utilização contra o Vasco na Sul-Americana."

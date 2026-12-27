@@ -6,7 +6,7 @@ category: "resultado"
 importance: 3
 source: "GE.Globo"
 sourceUrl: "https://ge.globo.com/es/futebol/noticia/2026/12/27/ingresso-para-jogo-do-vasco-no-kleber-andrade-custa-r-190-e-vendas-abrem-nesta-segunda.ghtml"
-imageUrl: "https://s2-ge.glbimg.com/0-nWWJLjrOducV3_0-UlYdgt7-M=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2024/7/3/QwXKVWQY2AvJFOtoWLZw/whatsapp-image-2024-03-01-at-17.47.38.jpeg"
+imageUrl: ""
 excerpt: "O Vasco volta a Cariacica para enfrentar o Americano no dia 31 de janeiro de 2027. Os ingressos custam R$ 190 e a venda online começa nesta segunda-feira, às 8h, pelo site Meu Bilhete. Pela ação Meia Solidária, qualquer torcedor paga meia mediante a doação de 1 kg de alimento não perecível."
 seoTitle: "Ingressos Vasco x Americano no Kleber Andrade: R$ 190"
 seoDescription: "Ingressos para Vasco x Americano no Kleber Andrade custam R$ 190. Venda online abre nesta segunda (28), às 8h, pelo site Meu Bilhete."

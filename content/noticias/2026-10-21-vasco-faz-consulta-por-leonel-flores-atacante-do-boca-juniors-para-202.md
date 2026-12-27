@@ -6,7 +6,7 @@ category: "transferencia"
 importance: 2
 source: "LÉO LACERDA NTV (X)"
 sourceUrl: "https://x.com/leolacerdantv/status/2111293643164107256"
-imageUrl: "https://pbs.twimg.com/media/HUzSRsdW8AASDsw.jpg"
+imageUrl: ""
 excerpt: "Segundo o setorista Léo Lacerda, do NTV, o Vasco buscou informações sobre Leonel Flores, jovem atacante do Boca Juniors. A nova diretoria cruzmaltina já começa a movimentar os bastidores pensando na temporada de 2027."
 seoTitle: "Vasco faz consulta por Leonel Flores, do Boca Juniors"
 seoDescription: "Segundo o setorista Léo Lacerda, do NTV, o Vasco buscou informações sobre Leonel Flores, jovem atacante do Boca Juniors, para a temporada de 2027."

@@ -6,7 +6,7 @@ category: "resultado"
 importance: 3
 source: "GE.Globo"
 sourceUrl: "https://ge.globo.com/futebol/times/vasco/noticia/2026/11/06/contra-melhor-ataque-da-copa-do-brasil-pedro-emanuel-tem-desafios-e-pontos-de-atencao-na-defesa-do-vasco.ghtml"
-imageUrl: "https://s2-ge.glbimg.com/MKq2ej_TyDF1dU2rgpfOm50VS1k=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/Q/K/NQztLkS0O52tuWDnXDAQ/4.jpg"
+imageUrl: ""
 excerpt: "Com Saldivia suspenso e Cuesta fora da temporada, Gabriel Pereira deve ser o titular na zaga ao lado de Robert Renan. Paulo Henrique deve retornar ao time e Léo Jardim terá pela frente o melhor ataque da Copa do Brasil. A defesa vascaína chega ao jogo decisivo em momento de instabilidade, com 12 gols sofridos nos últimos seis jogos."
 seoTitle: "Desafios de Pedro Emanuel na defesa do Vasco contra o Palmeiras"
 seoDescription: "Saldivia suspenso, Cuesta fora e 12 gols sofridos nos últimos seis jogos: veja os pontos de atenção na defesa do Vasco para o duelo decisivo contra o Palmeiras."

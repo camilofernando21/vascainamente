@@ -6,7 +6,7 @@ category: "resultado"
 importance: 3
 source: "GE.Globo"
 sourceUrl: "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/10/16/com-time-titular-boca-vence-talleres-antes-de-enfrentar-o-vasco-na-sul-americana.ghtml"
-imageUrl: "https://s2-ge.glbimg.com/unw88TLoIjWCC5GQLQgzz1_5RBw=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/X/F/PmHJXsSlOtyBi6RhNxPQ/afp-20261017-d3jw6bp-v1-midres-fblargbocatalleres.jpg"
+imageUrl: ""
 excerpt: "O Boca Juniors bateu o Talleres por 2 a 1, de virada, na Bombonera, nesta sexta-feira, pelo Torneio Clausura. O técnico Arruabarrena poupou a maioria dos titulares que enfrentaram o Vasco na semana passada. Paredes não jogou, mas viajará ao Brasil com esperança de reforçar o time na terça."
 seoTitle: "Boca vence Talleres antes da decisão contra o Vasco"
 seoDescription: "Boca bateu o Talleres por 2 a 1 na Bombonera com time misto. Paredes não jogou, mas deve viajar para enfrentar o Vasco no Maracanã na terça."

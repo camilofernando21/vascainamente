@@ -7,7 +7,7 @@ importance: 4
 matchEvent: "resultado"
 source: "GE.Globo"
 sourceUrl: "https://ge.globo.com/futebol/times/vasco/noticia/2026/10/17/atuacoes-do-vasco-puma-gomez-e-tche-tche-sao-os-piores-em-derrota-de-suas-notas.ghtml"
-imageUrl: "https://s2-ge.glbimg.com/iZsv7oJcWXg4G0adgNBRs1vJoe4=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/W/V/3dInzBQASHD8mJWb8sEg/rib4779.jpg"
+imageUrl: ""
 excerpt: "O Vasco perdeu por 1 a 0 para o São Paulo pelo Brasileirão e teve atuações abaixo do esperado de alguns titulares. Puma Rodríguez, Gómez e Tchê Tchê foram os nomes mais criticados no jogo. O resultado deixa o Cruz-Maltino em situação delicada no campeonato."
 seoTitle: "Piores do Vasco contra o São Paulo: Puma, Gómez e Tchê Tchê"
 seoDescription: "Vasco perdeu por 1 a 0 para o São Paulo no Brasileirão. Puma, Gómez e Tchê Tchê foram os nomes mais criticados na derrota."
