@@ -4,6 +4,7 @@
 import feedparser
 import json
 import hashlib
+import html
 import re
 import os
 import sys
@@ -30,6 +31,13 @@ RSS_SOURCES = [
     {"name": "UOL Esporte",        "url": "https://rss.uol.com.br/feed/esporte.xml"},
     {"name": "Trivela",            "url": "https://trivela.com.br/feed/"},
     {"name": "Gazeta Esportiva",   "url": "https://www.gazetaesportiva.com/rss/"},
+    # Ligadas em 27/12/2026. third_party: aproveitam apuração de outros, então a escrita é obrigada a dar o crédito
+    # (THIRD_PARTY_NOTE). since: o que já estava no feed antes de ligar não vira notícia velha.
+    # O feed geral do ENM mistura todos os clubes, por isso lê mais entradas.
+    {"name": "Esporte News Mundo", "url": "https://esportenewsmundo.com.br/feed/",
+     "limit": 30, "third_party": True, "since": "2026-12-27T15:00:00-03:00"},
+    {"name": "Rádio Tupi",         "url": "https://tupi.fm/tag/vasco/feed/",
+     "third_party": True, "no_development": True, "since": "2026-12-27T18:45:00-03:00"},
     # Lance! e Goal Brasil descontinuaram seus feeds RSS públicos (404/410
     # em todas as URLs conhecidas testadas em 2026-08-28). Reativar se/quando
     # publicarem um feed novamente.
@@ -127,6 +135,22 @@ def extract_image(entry) -> str:
             return link["href"]
 
     return ""
+
+def full_text(entry, limit: int = 2500) -> str:
+    """Texto limpo da matéria no feed: é nele que aparece quem apurou a informação."""
+    content = entry.get("content")
+    raw = content[0].get("value", "") if content else ""
+    raw = raw or entry.get("summary", "")
+    raw = re.sub(r"(?is)<(script|style|blockquote|figure)[^>]*>.*?</\1>", " ", raw)
+    text = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", raw))).strip()
+    # rodapé padrão do WordPress ("O post ... apareceu primeiro em ...")
+    text = re.split(r"\bO post .{0,200}? apareceu primeiro", text)[0].strip()
+    return text[:limit]
+
+def published_before(entry, since: str) -> bool:
+    """Sem data também conta como antiga: melhor perder uma do que publicar notícia velha."""
+    t = entry.get("published_parsed") or entry.get("updated_parsed")
+    return not t or calendar.timegm(t) < datetime.fromisoformat(since).timestamp()
 
 def fingerprint(title: str) -> str:
     return hashlib.md5(title.lower().strip().encode()).hexdigest()[:12]
@@ -306,6 +330,14 @@ X_NOTE = (
     "que não estão no post.\n"
 )
 
+THIRD_PARTY_NOTE = (
+    "\nATENÇÃO: este veículo aproveita apuração de outros. Se o trecho disser quem apurou ou revelou a informação "
+    "(um jornalista, o ge, a ESPN etc.), diga no primeiro parágrafo que a informação é dele (\"segundo ...\"). "
+    "Se não disser, atribua ao veículo da linha Fonte. Em negociação (contratação, saída, empréstimo, venda, "
+    "proposta), só afirme como fechado se o trecho disser que o Vasco anunciou oficialmente. Caso contrário, "
+    "o título e o texto tratam como negociação, sem \"acerta\", \"fecha\" ou \"confirma\" como fato do clube.\n"
+)
+
 LINEUP_FIELD = (
     "\n- \"lineup\": SOMENTE quando matchEvent for \"escalacao\" e o texto ou a imagem do post trouxerem os 11 titulares "
     "do Vasco com nomes legíveis: {\"formation\": a formação como \"4-2-3-1\" ou null, \"starters\": os 11 titulares, "
@@ -380,7 +412,7 @@ def usage_summary() -> str:
     return "Uso da API nesta execução (estimativa):\n" + "\n".join(lines) + f"\n  total ~US$ {total:.4f}"
 
 
-def process_with_ai(client: anthropic.Anthropic, title: str, desc: str, source: str, videos: list, recent: list | None = None, from_x: bool = False, official: bool = False, photos: list | None = None, feedback: list | None = None, context: dict | None = None, cache: bool = False) -> dict:
+def process_with_ai(client: anthropic.Anthropic, title: str, desc: str, source: str, videos: list, recent: list | None = None, from_x: bool = False, official: bool = False, photos: list | None = None, feedback: list | None = None, context: dict | None = None, cache: bool = False, third_party: bool = False) -> dict:
     recent = recent or []
     context = context or {}
     fix_note = (
@@ -422,7 +454,7 @@ Ao receber a notícia, retorne SOMENTE um JSON (sem markdown) com:
 Título: {title}
 Trecho: {desc}
 Fonte: {source}
-{(OFFICIAL_NOTE if official else X_NOTE) if from_x else ""}{fix_note}{extras}"""
+{(OFFICIAL_NOTE if official else X_NOTE) if from_x else ""}{THIRD_PARTY_NOTE if third_party else ""}{fix_note}{extras}"""
     # photos from the official account carry the lineup or the score: the model reads them
     content = [{"type": "image", "source": {"type": "url", "url": u}} for u in (photos or [])]
     content.append({"type": "text", "text": prompt})
@@ -483,10 +515,13 @@ def write_checked(client, item: dict, videos: list, recent: list, context: dict,
         article = process_with_ai(
             client, item["title"], item["desc"], item["name"], videos, recent,
             from_x=item["from_x"], official=item.get("official", False), photos=item.get("photos"),
-            feedback=feedback, context=context, cache=cache,
+            feedback=feedback, context=context, cache=cache, third_party=item.get("third_party", False),
         )
         if article.get("skip"):
             return article
+        # veículo que reconta o ge: fato já publicado nunca vira segunda matéria, no máximo uma atualização
+        if item.get("no_development"):
+            article["development"] = False
         # a repeated fact publishes nothing new: only the appended update needs checking
         if article["duplicateOf"] and not article["development"]:
             texts = [article.get("update")]
@@ -671,7 +706,7 @@ def main():
     for src in ([] if only_x else RSS_SOURCES):
         try:
             feed = feedparser.parse(src["url"])
-            entries = feed.entries[:15]
+            entries = feed.entries[:src.get("limit", 15)]
             matched = 0
             for entry in entries:
                 title = entry.get("title", "").strip()
@@ -679,10 +714,14 @@ def main():
                 if not title or not is_vasco(title, desc):
                     continue
                 matched += 1
+                if src.get("since") and published_before(entry, src["since"]):
+                    continue
                 items.append({
                     "name": src["name"],
                     "title": title,
-                    "desc": desc,
+                    "desc": full_text(entry) if src.get("third_party") else desc,
+                    "third_party": src.get("third_party", False),
+                    "no_development": src.get("no_development", False),
                     "link": entry.get("link", ""),
                     "image": extract_image(entry),
                     "from_x": False,

@@ -258,3 +258,12 @@ Motivo: depois de um jogo ou de uma manhã parada, o robô não achava notícia 
 - Testes: `scripts/test_sensitive.py` e `scripts/test_robot_watch.py`.
 
 **Resumo do período parado**: matéria escrita à mão, com fatos conferidos em mais de um veículo.
+
+## Fontes novas e página inicial (27/12/2026)
+
+- Página inicial: "Últimas" passou para logo abaixo da manchete; o segundo destaque usa matéria de hoje sempre que houver outra além da manchete.
+- Fontes ligadas: Esporte News Mundo (feed geral, 30 entradas) e Rádio Tupi (tag Vasco). As duas reaproveitam apuração de outros, então a escrita é obrigada a dizer quem apurou e não trata negociação como fechada sem anúncio do Vasco (`THIRD_PARTY_NOTE`).
+- A Tupi nunca gera segunda matéria de fato já publicado (`no_development`).
+- Conferir por volta de 03/01/2027: se a Tupi trouxe algo que o ge não trouxe (se não, desligar) e quanto o gasto da API subiu.
+- Descartadas: Vasco Notícias e NetVasco (agregadores; crédito errado e rumor como fato).
+- O ramo `teste-feeds` foi usado em testes e pode ser apagado no GitHub (a exclusão por aqui é recusada).
