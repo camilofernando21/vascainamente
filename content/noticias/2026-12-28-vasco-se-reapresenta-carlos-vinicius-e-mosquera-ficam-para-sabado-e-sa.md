@@ -10,7 +10,7 @@ imageUrl: ""
 excerpt: "O elenco do Vasco voltou ao CT Moacyr Barbosa nesta segunda-feira para o início da pré-temporada. Carlos Vinicius e Henry Mosquera só se juntam ao grupo no próximo sábado. A Anresf abriu prazo para o clube apresentar plano de remediação sobre possível conflito de interesses na nova SAF."
 seoTitle: "Vasco se reapresenta: novidades e desafios para 2027"
 seoDescription: "Elenco volta ao CT Moacyr Barbosa, Carlos Vinicius e Mosquera chegam sábado e Anresf abre prazo sobre conflito de interesses na nova SAF do Vasco."
-updated: "2026-12-28T12:01:05-03:00"
+updated: "2026-12-28T13:46:00-03:00"
 ---
 
 A temporada 2027 começou oficialmente para o Vasco nesta segunda-feira, com a reapresentação do elenco no CT Moacyr Barbosa. O primeiro dia será dedicado a avaliações físicas e exames para entender como os atletas retornam após o período de férias. Pedro Emanuel terá pela primeira vez tempo para trabalhar o grupo sem o ritmo de competições: o técnico assumiu após a Copa do Mundo e praticamente não teve semanas livres para treinamentos.
@@ -22,3 +22,5 @@ No campo institucional, funcionários da Almirante Participações estarão no C
 **Atualização em 28/12 às 11:46:** Marino também ficou de fora da reapresentação: segundo Tutinha, o atacante colombiano recebeu autorização para retornar somente no dia 3 por problemas particulares. ([Gustavo Tutinha (X)](https://x.com/gustavotutinha/status/2137558537970553294))
 
 **Atualização em 28/12 às 12:01:** Nuno, Spinelli e Adson foram liberados e não se reapresentaram: segundo Tutinha, os três devem deixar o clube. Brenner recebe sondagens da MLS, mas as conversas ainda estão em estágio inicial. ([Gustavo Tutinha (X)](https://x.com/gustavotutinha/status/2137561195657695472))
+
+**Atualização em 28/12 às 13:46:** Cuiabano, contratado junto ao Nottingham Forest, se apresentou ao CT Cruz-Maltino para exames médicos. A ausência de Mosquera tem origem documental: o Vasco aguarda um documento do RB Bragantino para concluir o processo. ([leia a matéria](/2026-12-28-cuiabano-se-apresenta-ao-vasco-para-exames-mosquera-tem-pendencia-docu))
