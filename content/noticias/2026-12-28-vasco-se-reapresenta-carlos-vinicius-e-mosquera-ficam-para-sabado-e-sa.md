@@ -10,7 +10,7 @@ imageUrl: ""
 excerpt: "O elenco do Vasco voltou ao CT Moacyr Barbosa nesta segunda-feira para o início da pré-temporada. Carlos Vinicius e Henry Mosquera só se juntam ao grupo no próximo sábado. A Anresf abriu prazo para o clube apresentar plano de remediação sobre possível conflito de interesses na nova SAF."
 seoTitle: "Vasco se reapresenta: novidades e desafios para 2027"
 seoDescription: "Elenco volta ao CT Moacyr Barbosa, Carlos Vinicius e Mosquera chegam sábado e Anresf abre prazo sobre conflito de interesses na nova SAF do Vasco."
-updated: "2026-12-28T11:46:05-03:00"
+updated: "2026-12-28T12:01:05-03:00"
 ---
 
 A temporada 2027 começou oficialmente para o Vasco nesta segunda-feira, com a reapresentação do elenco no CT Moacyr Barbosa. O primeiro dia será dedicado a avaliações físicas e exames para entender como os atletas retornam após o período de férias. Pedro Emanuel terá pela primeira vez tempo para trabalhar o grupo sem o ritmo de competições: o técnico assumiu após a Copa do Mundo e praticamente não teve semanas livres para treinamentos.
@@ -20,3 +20,5 @@ Carlos Vinicius e Henry Mosquera não estarão disponíveis nesta segunda. O ata
 No campo institucional, funcionários da Almirante Participações estarão no CT para se apresentar ao elenco e expor os objetivos do clube. Marcos Lamacchia, dono da empresa, não deve estar presente: a Anresf, agência reguladora da CBF, abriu prazo para o Vasco apresentar plano de remediação sobre possível conflito de interesses, já que Lamacchia é enteado de Leila Pereira, presidente do Palmeiras. Internamente, o clube não vê risco no processo, mas o empresário permanecerá afastado até que a análise seja concluída e a venda autorizada.
 
 **Atualização em 28/12 às 11:46:** Marino também ficou de fora da reapresentação: segundo Tutinha, o atacante colombiano recebeu autorização para retornar somente no dia 3 por problemas particulares. ([Gustavo Tutinha (X)](https://x.com/gustavotutinha/status/2137558537970553294))
+
+**Atualização em 28/12 às 12:01:** Nuno, Spinelli e Adson foram liberados e não se reapresentaram: segundo Tutinha, os três devem deixar o clube. Brenner recebe sondagens da MLS, mas as conversas ainda estão em estágio inicial. ([Gustavo Tutinha (X)](https://x.com/gustavotutinha/status/2137561195657695472))
