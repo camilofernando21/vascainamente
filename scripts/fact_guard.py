@@ -207,8 +207,10 @@ def recent_results(days: int = 3, fetch=None) -> list | None:
 
 def check_result(generated: list, results: list | None) -> list:
     """Matéria de resultado: o placar citado e quem ganhou têm de bater com o último jogo do Vasco na ESPN."""
-    if not results:
+    if results is None:  # ESPN fora do ar: sem agenda não há com o que comparar
         return []
+    if not results:  # agenda respondeu e não há jogo: é vídeo ou texto antigo voltando como novo
+        return ["matéria de resultado, mas a agenda da ESPN não tem jogo do Vasco nos últimos 3 dias: notícia antiga"]
     game = results[-1]
     texts = [t for t in generated if isinstance(t, str)]
     text = "\n".join(texts)

@@ -126,7 +126,10 @@ class Resultado(unittest.TestCase):
 
     def test_sem_agenda_nao_barra(self):
         self.assertEqual(fg.check_result(["Vasco perde por 2 a 0"], None), [])
-        self.assertEqual(fg.check_result(["Vasco perde por 2 a 0"], []), [])
+
+    def test_resultado_sem_jogo_recente_e_noticia_velha(self):
+        problemas = fg.check_result(["Adson marca e Vasco vence o Boca na Bombonera"], [])
+        self.assertTrue(problemas and "antiga" in problemas[0])
 
     def agenda(self, state, date, vasco, outro):
         return {"events": [{"date": date, "competitions": [{"status": {"type": {"state": state}}, "competitors": [

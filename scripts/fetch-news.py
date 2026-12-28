@@ -750,6 +750,9 @@ def main():
                 matched += 1
                 if src.get("since") and published_before(entry, src["since"]):
                     continue
+                # página de vídeo é acervo: volta ao feed com data nova (gol de outubro publicado em dezembro)
+                if "/videos/" in entry.get("link", ""):
+                    continue
                 items.append({
                     "name": src["name"],
                     "title": title,
