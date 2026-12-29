@@ -1,0 +1,19 @@
+---
+title: "Vasco entende que fez tudo por Lucas Rodrigues, mas Goiás prefere fechar com o Bragantino"
+slug: "2026-12-29-vasco-entende-que-fez-tudo-por-lucas-rodrigues-mas-goias-prefere-fecha"
+date: "2026-12-29T12:46:04-03:00"
+category: "transferencia"
+importance: 4
+source: "GE.Globo"
+sourceUrl: "https://ge.globo.com/futebol/times/vasco/noticia/2026/12/29/bastidores-vasco-entende-que-fez-tudo-por-lucas-rodrigues-mas-goias-prefere-venda-para-o-bragantino.ghtml"
+imageUrl: ""
+excerpt: "As negociações entre Vasco e Goiás por Lucas Rodrigues se arrastam há mais de um mês e o Bragantino surge como forte concorrente. O Goiás enfrenta dificuldades financeiras e prefere uma venda ao clube paulista por envolver menos parcelas. O lado do jogador mantém a palavra com o Vasco e ainda tentará viabilizar o negócio."
+seoTitle: "Goiás prefere Bragantino a Vasco por Lucas Rodrigues"
+seoDescription: "Negociações entre Vasco e Goiás por Lucas Rodrigues se arrastam há mais de um mês. Bragantino surge como favorito por oferecer menos parcelas ao clube goiano."
+---
+
+A novela Lucas Rodrigues segue sem desfecho. Vasco e Goiás têm um acordo pela negociação, mas a situação financeira delicada dos goianos, com salários atrasados e risco de transfer ban, complica a conclusão do negócio. O Goiás quer adiantar os valores parcelados junto a uma instituição financeira, mas não tem conseguido encontrar um parceiro que aceite as condições, e a diretoria esmeraldina enxerga mais facilidade em negociar com o Bragantino pelos mesmos valores, porém em menos parcelas.
+
+O Vasco, segundo o ge, entende que fez de tudo na negociação. O clube chegou a colocar o CFO Raphael Vianna à disposição do Goiás na busca por bancos parceiros e apresentou uma lista de jogadores que poderia emprestar aos goianos, entre eles Samuel e JV Mutano. Admar Lopes, diretor de futebol do Vasco, chegou a viajar a Goiás no início de dezembro para avançar nas tratativas.
+
+O estafe de Lucas Rodrigues mantém a palavra com o Cruz-Maltino e deve insistir nas próximas horas pelo acerto com o Vasco. O negócio envolve pagamento parcelado ao longo de três anos, com todas as garantias apresentadas pela Almirante Participações.
