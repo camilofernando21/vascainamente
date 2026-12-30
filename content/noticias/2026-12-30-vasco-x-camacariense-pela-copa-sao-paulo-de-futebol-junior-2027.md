@@ -10,6 +10,9 @@ imageUrl: ""
 excerpt: "O Vasco enfrenta o Camaçariense pela Copa São Paulo de Futebol Júnior 2027. Acompanhe tudo sobre a partida pelo GE."
 seoTitle: "Vasco x Camaçariense: Copinha 2027"
 seoDescription: "Vasco enfrenta o Camaçariense pela Copa São Paulo de Futebol Júnior 2027. Acompanhe tudo sobre o jogo da base cruz-maltina."
+updated: "2026-12-30T19:46:13-03:00"
 ---
 
 O Vasco da Gama mede forças com o Camaçariense pela Copa São Paulo de Futebol Júnior 2027. A cobertura completa do jogo está disponível no GE, com escalação e informações sobre a partida.
+
+**Atualização em 30/12 às 19:46:** O Vasco divulgou os 30 atletas inscritos para a Copinha de 2027. A primeira fase será em Mogi das Cruzes, no Grupo 21, com estreia no dia 3 de janeiro diante do Camaçariense. ([leia a matéria](/2026-12-30-vasco-divulga-lista-de-30-inscritos-para-a-copa-sao-paulo-de-2027))
