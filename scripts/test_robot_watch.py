@@ -61,5 +61,21 @@ class Sync(unittest.TestCase):
         self.assertFalse(w.proven("Uso da API\n" + CREDIT))
 
 
+class ListaVelha(unittest.TestCase):
+    AGORA = w.parse_time("2026-12-30T14:16:00Z")
+    VELHA = [{"status": "completed", "conclusion": "success", "created_at": "2026-12-29T16:00:00Z"}]
+    NOVA = [{"status": "completed", "conclusion": "success", "created_at": "2026-12-30T14:15:00Z"}]
+
+    def test_le_de_novo_quando_a_lista_vem_velha(self):
+        respostas = [self.VELHA, self.NOVA]
+        self.assertEqual(w.recent_runs(self.AGORA, True, lambda: respostas.pop(0), lambda s: None), self.NOVA)
+
+    def test_chamado_pelo_robo_nunca_acusa_parada(self):
+        self.assertIsNone(w.recent_runs(self.AGORA, True, lambda: self.VELHA, lambda s: None))
+
+    def test_parada_de_verdade_continua_avisando(self):
+        self.assertEqual(w.recent_runs(self.AGORA, False, lambda: self.VELHA, lambda s: None), self.VELHA)
+
+
 if __name__ == "__main__":
     unittest.main()

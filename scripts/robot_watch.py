@@ -11,8 +11,10 @@ Roda depois de cada execução do robô e também por horário (para o caso de o
 Nunca há dois avisos iguais abertos. Testes: python3 -m unittest scripts/test_robot_watch.py
 """
 
+import os
 import re
 import sys
+import time
 import urllib.error
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -115,12 +117,28 @@ def last_news(folder: Path = Path("content/noticias")) -> datetime | None:
     return max(dates, default=None)
 
 
+def recent_runs(now: datetime, robot_just_ran: bool, fetch=None, wait=time.sleep) -> list | None:
+    """Execuções concluídas, da mais nova para a mais antiga. A API do GitHub às vezes devolve uma lista velha
+    (em 30/12/2026 ela escondeu 22 horas de execuções e o vigia acusou parada que não houve): lista velha é
+    lida de novo, e se o vigia foi chamado pelo fim do próprio robô, ela não vale como prova de parada."""
+    fetch = fetch or (lambda: gh_issues.call("GET", f"/actions/workflows/{WORKFLOW}/runs?per_page=30")["workflow_runs"])
+    for attempt in range(3):
+        runs = [r for r in fetch() if r.get("status") == "completed" and r["conclusion"] not in ("cancelled", "skipped")]
+        if runs and now - parse_time(runs[0]["created_at"]) <= MAX_SILENCE:
+            return runs
+        if attempt < 2:
+            wait(20)
+    return None if robot_just_ran else runs
+
+
 def main() -> int:
     if not gh_issues.available():
         print("Sem GITHUB_TOKEN: nada a fazer")
         return 1
-    runs = gh_issues.call("GET", f"/actions/workflows/{WORKFLOW}/runs?status=completed&per_page=20")["workflow_runs"]
-    runs = [r for r in runs if r["conclusion"] not in ("cancelled", "skipped")]
+    runs = recent_runs(datetime.now(timezone.utc), os.environ.get("GITHUB_EVENT_NAME") == "workflow_run")
+    if runs is None:
+        print("Lista de execuções desatualizada: nada a concluir nesta rodada")
+        return 0
     log = log_of(runs[0]) if runs else ""  # só o registro da mais nova é usado
     problems = diagnose(runs, last_news(), datetime.now(timezone.utc), lambda run: log)
     back = bool(runs) and runs[0]["conclusion"] == "success" and proven(log)
